@@ -1,6 +1,6 @@
 # Stage 1. Discovery
 
-Find the recurring strengths, interests, values, and ways of working behind a person's choices, form a brand core, and connect it to a reader it would help. It can run on its own within `personal-branding`. Input: the evidence ledger from Intake ([intake](intake.md); run it first if there is none). Output: Gate 1. Step IDs match the [flow map](flow-map.md).
+Find the recurring strengths, interests, values, and ways of working behind a person's choices, form a brand core, and connect it to a reader it would help. It can run on its own within `personal-branding`. Input: the evidence ledger from Intake ([intake](intake.md); run it first if there is none). For full-stage Discovery, return 1.1 through 1.4 at Gate 1. For a brand-core-only request, stop at 1.2. If there is no ledger, record the supplied moments as evidence rows using Intake before 1.1. Step IDs match the [flow map](flow-map.md).
 
 In Read-only mode, ask nothing: describe visible patterns, label inferences `inferred from E#`, leave private motives open, and list the questions you would ask.
 

@@ -69,7 +69,7 @@ Both clients can select the skill when the request matches its description. To t
 
 ### Grok Bot
 
-A public `personal-branding-bot` template is planned as another way to use this workflow. Once published, you’ll be able to add a copy from Grok Bot and start with your own work. This repository is the source for the template’s workflow and language files.
+A public `personal-branding-bot` template is planned as another way to use this workflow. Once published, you’ll be able to add a copy from Grok Bot and start with your own work. The template maintainer syncs `SKILL.md`, `references/`, and `locales/` from this repository. Keep their relative paths so the Bot can find the stage guides and output templates.
 
 ## Case studies and evaluation
 

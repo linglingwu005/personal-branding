@@ -8,10 +8,10 @@ Use the name, language, and account or brand already supplied. Default to the us
 
 **Deliverable:** run header with name, language, scope, mode, and any topics the user has asked to leave out.
 
-**Lands in:** progress file for a full workflow. Reuse the existing record for scoped work if the user has one.
+**Lands in:** the progress file. Create it at G.1 for every new run, including scoped work. Reuse the existing record for the same brand. If the client cannot write files, return the progress record in chat.
 
 **Acceptance:** the header reflects the request and no question repeats information the user has already supplied.
 
 ## Then
 
-In a full workflow, go to [Intake](intake.md). In a scoped run, load available inputs and complete only the dependencies and output in scope. If scope is Discovery and the user has already shared enough material, begin with the first useful Discovery decision.
+If the progress file names a next step within the requested scope, resume there. Skip completed source collection and answered intake handoffs. In a new full workflow, go to [Intake](intake.md). In a scoped run, load available inputs and complete only the dependencies and output in scope. If scope is Discovery and the user has already shared enough material, record the supplied moments as evidence rows, then begin with the first unresolved Discovery decision.

@@ -85,4 +85,4 @@ Stop asking when the frontier is empty: every node is `evidence`, `decided`, or 
 
 ## Read-only mode
 
-No questions and no confirmations: skip every gate confirmation and C.1. For each node, take the decision the evidence best supports, label it `inferred from E#`, and list the question you would have asked as `Open question`. Run Stage 4 directly on ideas already in the ledger or backlog, labelling any starter ideas *proposed*. For a full workflow, run C.2 and write C.3. For a scoped run, return the requested output only. Read-only output must still name its weakest fields.
+No questions and no confirmations: skip every gate confirmation and C.1. For each node, take the decision the evidence best supports, label it `inferred from E#`, and list the question you would have asked as `Open question`. For a full workflow, run Stage 4 on ideas already in the ledger or backlog, labelling any starter ideas *proposed*. For a scoped workflow, run the stages needed for the requested output. For a full workflow, run C.2 and write C.3. For a scoped run, return the requested output only. Read-only output must still name its weakest fields.

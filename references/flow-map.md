@@ -33,7 +33,7 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 | **4.1** Idea dump ([stage 4](content-strategy.md)) | Raw ideas in the user's words (or 5 to 8 *proposed* starters) | nothing merged or judged yet | Backlog | 4.2 |
 | **4.2** Consolidation | Deduped ideas with platform and format (no angles yet); flags; gaps | every flag says why; gaps listed | Backlog, §9 (flags, gaps) | 4.3, 4.4 |
 | **4.3** Content angles | 4 to 6 angles in 2 or 3 content lines, each with one reader panic; optional umbrella narrative | each angle traces to the 1.4 difference; proof or real view per angle | §9 | 4.4, 4.6, 4.7 |
-| **4.4** Idea backlog | Backlog table with IDs, angle, priority, status | every dumped idea present, deduped, tied to an angle; nothing deleted | Backlog, §9 (top priorities) | 4.7 |
+| **4.4** Idea backlog | Backlog table with IDs, angle, priority, status | original ideas traceable through entries or merge notes; angles may stay open in scoped work; nothing deleted | Backlog, §9 (top priorities) | 4.7 |
 | **4.5** Two-layer ICP | Reader ICP, paying ICP (hypothesis), reach audience | paying ICP labelled hypothesis; reach audience kept separate; the target reader would recognise themselves | §5 | 4.6 |
 | **4.6** Monetization | Path to payment and desire levers; types chosen; one hypothesis per content line; money rungs (offer, cheapest test, pass bar, timebox, energy check) | types compared on fit, hours, energy; every rung has all five fields | §11 | C.2 |
 | **4.7** First series and pieces | Series plan, or "none"; first 3 to 5 pieces from high-priority rows | pieces cite backlog IDs; episode titles only if a series exists | §9 | C.3 |
@@ -49,7 +49,7 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 | Request | Minimum input | Handoff and stopping point |
 |---|---|---|
 | Intake / audit | Profiles, work, or stories supplied or available | Evidence ledger, bio drift where applicable, and gaps. Stop after the audit summary in a scoped run. |
-| Discovery | Concrete moments from work or life | Evidence-backed traits, brand core, and a proposed reader. Stop after returning Discovery in a scoped run. |
+| Discovery | Concrete moments from work or life, recorded as evidence rows | Discovery runs through 1.4 and stops at Gate 1. A brand-core-only request stops after 1.2. |
 | Positioning | Brand core or supplied position, reader situation, and relevant proof | Promise, difference, and supported claims. Leave an owned concept or trade-off open if evidence or a decision is missing. |
 | Messaging / one bio | Position and any proof used in copy. For one bio, use the named platform or ask in guided mode if needed. | Return the requested copy. A single bio needs a core message and applicable platform constraints. Skip other bios, slogan sets, and channels unless requested. |
 | Content Strategy / sort ideas | Existing ideas and enough context to judge fit. A supplied position is enough to begin. | Return a deduped backlog with useful groupings and priorities. Treat missing reader, channel, and angle decisions as provisional. Only extend into paying audiences, monetization, or series when in scope. |

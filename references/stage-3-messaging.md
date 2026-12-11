@@ -63,7 +63,7 @@ Three or four blocks every platform recombines:
 
 ## 3.5 Bios
 
-Build every bio from the same blocks in the same order; vary only language and length. Respect current limits (verify; typical: X 160 characters, Instagram and Threads 150, TikTok 80, LinkedIn headline 220). Add a CTA where there is room. Mark temporary status text (such as "currently ...") for later removal.
+For a single bio, use the 3.1 core message, supported proof if available, and the named platform’s constraints. Use any already confirmed slogan that fits. Return the requested bio and flag gaps. For a unified set, use the same blocks in the same order and vary language and length. Respect current limits (verify; typical: X 160 characters, Instagram and Threads 150, TikTok 80, LinkedIn headline 220). Add a CTA where there is room. Mark temporary status text (such as "currently ...") for later removal.
 
 | Platform | Current bio (verbatim) | Proposed bio (blocks used) | Core block present | Name used | CTA target |
 |---|---|---|---|---|---|
@@ -100,4 +100,4 @@ Then show how the brand impression shapes the copy: for each adjective from Gate
 
 The deliverables of 3.1 to 3.7: message hierarchy and key narrative, voice and POV, platform roles, core slogans and one-liner, bios with short bio and consistency verdict, past shifts and revisit trigger, priority asset.
 
-For a scoped Messaging request, stop after the requested output. In a full guided workflow, on confirmation, hand off straight to [Stage 4: content strategy](content-strategy.md) without asking whether to continue. In Read-only mode there is no confirmation: run Stage 4 directly and mark every deliverable *inferred*. The one-pager is assembled after Gate 4 (see Closing in [the skill instructions](../SKILL.md)).
+For a scoped Messaging request, stop after the requested output. In a full guided workflow, on confirmation, hand off straight to [Stage 4: content strategy](content-strategy.md) without asking whether to continue. In a full Read-only workflow, run Stage 4 directly without confirmation and mark every deliverable *inferred*. The one-pager is assembled after Gate 4 (see Closing in [the skill instructions](../SKILL.md)).

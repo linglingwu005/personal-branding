@@ -65,6 +65,8 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 
 ## 0.4 Hand-off
 
+On resume, reuse the recorded summary and skip any handoff question that already has a recorded answer.
+
 Summarise in a few lines: sources used, the strongest patterns, inconsistencies found, the weakest fields, and the missing detail most likely to change your reading. Treat early interpretations as tentative.
 
 - In guided mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]." Then end the message with exactly one numbered question, so the turn never ends with nothing to answer:

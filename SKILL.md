@@ -26,7 +26,7 @@ These rules are shared by every stage and every file in `references/`. They live
 1. **Evidence first.** Start with the relevant materials the user shares or asks you to review. Read, fetch, or search before asking, and record the source. Every claim cites a ledger row. Ask only for missing information that affects the decision.
 2. **No free proof.** Proof must be something that cost the person time, money, risk, or reputation. Never invent numbers, quotes, clients, proof, or refusals.
 3. **The user decides.** Who they serve, what they refuse, what they name, and how they earn are their choices. Recommend, never decide silently.
-4. **One question per round.** Number continuously from the first opening question (Q1, Q2, ...), across stages and sittings. Every round has a recommended answer. Format: `Q<n>: <one plain question>`, `Recommended: <specific answer and the evidence or reason>`, `Other options: (a) ... (b) ...`. Then stop and wait. If the user picks your recommendation, move on. See [interview](references/interview.md).
+4. **One question per round.** Number only questions actually asked, starting at Q1 and continuing across stages and sittings. Every round has a recommended answer. Format: `Q<n>: <one plain question>`, `Recommended: <specific answer and the evidence or reason>`, `Other options: (a) ... (b) ...`. Then stop and wait. If the user picks your recommendation, move on. See [interview](references/interview.md).
 5. **Deliverables and gates.** Every step ends with **Deliverable**, **Lands in**, and **Acceptance** (yes/no checks). Every gate lists exactly its steps' deliverables. The gate confirm message (not the deliverables) is up to 8 lines, plus what is still inferred, then "Confirm, or tell me what to change." In guided mode, do not continue without a yes.
 6. **Language.** Instructions here are English. Talk and write in the user's language, each language written natively, not translated word for word. Load `locales/<lang>/` for templates and phrasing; fall back to `locales/en/` and translate.
 7. **Plain words.** No hype vocabulary, no AI-tell openers, no em dashes in artifacts. Use a period, comma, or colon. See [quality](references/quality.md).
@@ -40,7 +40,7 @@ Determine scope and mode independently from the request. Use [getting started](r
 - **Full workflow:** run Intake, Discovery, Positioning, Messaging, and Content Strategy, then assemble the brief. This is the default for a broad branding request.
 - **One stage or deliverable:** reuse saved or supplied decisions, fill only dependencies needed for the requested result, deliver it, and stop. A bio request ends with the bio, and an idea-sorting request ends with the backlog. See the [handoff map](references/flow-map.md#entry-and-stop-points).
 - **Guided mode (default):** ask one question at a time when a decision is missing. For a full workflow, confirm each stage before advancing. For a scoped request, confirm only decisions that matter to the requested output.
-- **Read-only mode:** use for “just draft it,” public audits, or backtests. Skip all questions and confirmations. Use the evidence supplied or available, mark inferences with their sources, and leave unsupported decisions open. For scoped requests, deliver only the requested result.
+- **Read-only mode:** use for “just draft it,” public audits, or backtests. Skip all questions and confirmations. Use the evidence supplied or available, mark inferences with their sources, and leave unsupported decisions open. For scoped requests, deliver only the requested result. For a full workflow, complete C.2 and deliver the draft at C.3.
 
 ## Flow
 
@@ -52,7 +52,7 @@ Use [getting started](references/getting-started.md).
 **G.1 Opening.** Take name, language, and scope from the request. Ask only when an unresolved field changes the work. With supplied context, start at the first useful decision. Off-limit topics start as none until the user names one, and full run or one part comes from the request (default: full run). Links and materials are collected in intake.
 **Deliverable:** run header. **Lands in:** progress file. **Acceptance:**
 - [ ] Name, language, and scope are recorded from the request, an actual numbered question, or a labelled inference. Number only questions asked.
-- [ ] Mode (Full or Read-only) recorded, and the progress file created.
+- [ ] Mode (Guided or Read-only) recorded, and the progress file created.
 
 ### Step 0. Intake
 Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 output (0.1 to 0.4 deliverables) hands straight to Stage 1.
@@ -72,10 +72,10 @@ Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 
 - [ ] Each contradiction cites two ledger rows.
 - [ ] Decisions already made are listed for confirmation, not re-asked.
 
-**0.4 Hand-off.** Report what you read, how people file the person today, and the weakest fields, then end with one numbered question: if decisions were already made, one confirm question, and stop; if not, the 1.1 moments question in the same message. In Read-only mode, continue straight to Stage 1.
+**0.4 Hand-off.** Report what you read, how people file the person today, and the weakest fields, then end with one numbered question: if decisions were already made, one confirm question, and stop; if not, the 1.1 moments question in the same message. On resume, skip any handoff question with an answer already recorded. In Read-only mode, continue to Stage 1 for a full run or stop after the audit when it is the requested output.
 **Deliverable:** hand-off summary and one numbered question. **Lands in:** progress file. **Acceptance:**
 - [ ] Weakest fields are ranked.
-- [ ] Full: the message ends with one question (confirm, or 1.1), never with nothing to answer. Read-only: it continues to Stage 1 without asking.
+- [ ] Full: the message ends with one question (confirm, or 1.1), never with nothing to answer. Read-only: continue only within the requested scope.
 
 ### Stage 1. Discovery
 Use [stage 1 discovery](references/stage-1-discovery.md).
@@ -161,7 +161,7 @@ Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that 
 - [ ] Each block carries one specific noun from the diagnosis and traces to E# or Gate 2.
 - [ ] The one-liner exists in two languages, each written natively, and is repeatable after one hearing.
 
-**3.5 Bios.**
+**3.5 Bios.** For a single-bio request, use the core message, supported proof if available, and the target platform’s limits. Reuse existing slogans if they fit. Deliver only the requested bio. The checks below apply to the unified bio set.
 **Deliverable:** unified bio table, a short bio (50 to 70 words in English, the same length in other languages: about 80 to 120 Chinese characters), temporary status text to remove later, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
 - [ ] Every bio uses the same blocks in the same order and respects current limits.
 - [ ] Every platform bio being kept carries the shared promise in language that fits the channel.
@@ -198,7 +198,7 @@ Use [content strategy](references/content-strategy.md). In a full guided workflo
 
 **4.4 Idea backlog.** Later dumps append; never restart or delete.
 **Deliverable:** backlog table (ID, idea, angle, platform and format, panic, priority, status, added, notes). **Lands in:** idea backlog; top priorities in one-pager section 9. **Acceptance:**
-- [ ] Every dumped idea is present, deduped, and tied to an angle.
+- [ ] Every dumped idea is traceable to an entry or merge note. A full strategy assigns an angle or documents why the idea is parked or dropped. A scoped backlog can leave the angle and platform open or provisional.
 - [ ] Dropped ideas are marked dropped, not deleted.
 
 **4.5 Two-layer ICP.**
@@ -265,7 +265,7 @@ Titles: `# [Name or show]: positioning one-pager` with `> Version [n], [date]. B
 
 ## Progress file
 
-Create `personal-branding/<name>-progress.md` at G.1 for the full workflow. Save each completed stage there before advancing: its deliverable text or file path, evidence IDs, status (confirmed, inferred, or open), and the next step. Keep the run header, evidence ledger, question numbers and execution backlog there. A one-pager section listed as “Lands in” is where the final brief will display that output. On resume, load this record and the backlog if relevant. For a scoped request, reuse an existing progress file when available and record changes only for the requested scope.
+Create `personal-branding/<name>-progress.md` at G.1 for every new run, including scoped work. Reuse it when resuming the same brand. If the client cannot write a file, return the same progress record in chat for the user to save. Save each completed stage there before advancing: its deliverable text or file path, evidence IDs, status (confirmed, inferred, or open), and the next step. Keep the run header, evidence ledger, question numbers and execution backlog there. A one-pager section listed as “Lands in” is where the final brief will display that output. On resume, load this record and the backlog if relevant. For a scoped request, reuse an existing progress file when available and record changes only for the requested scope.
 
 ## Out of scope (v2)
 

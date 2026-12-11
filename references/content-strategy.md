@@ -2,7 +2,7 @@
 
 Take every content idea the user has thought of, however rough, and consolidate it into an idea backlog tied to the position and the audience's worries, with content angles, the reader and paying ICP, money rungs, the first pieces, and an optional series. Input: Gates 1 to 3 and the ledger (or a position the user supplies). Step IDs match the [flow map](flow-map.md). Output: Gate 4, which fills one-pager sections 5, 9 and 11, and a backlog file the user keeps adding to.
 
-**When it runs.** In a full guided workflow, start right after Gate 3 in [Stage 3](stage-3-messaging.md) is confirmed; no extra prompt. In Read-only mode there are no questions or confirmations: run this stage directly on the ideas already in the ledger, mark every deliverable *inferred* (`inferred from E#`), and list open questions. For a scoped idea-sorting request, do 4.1, 4.2, and 4.4, grouping by provisional angle where useful. Use a supplied position, keep missing platform or audience data open, and stop after delivering the backlog. Add 4.3 and 4.5–4.7 only where needed for what the user asked for.
+**When it runs.** In a full guided workflow, start right after Gate 3 in [Stage 3](stage-3-messaging.md) is confirmed; no extra prompt. In a full Read-only workflow, run this stage on the available ideas without questions or confirmations. Inference and open questions are labelled. For a scoped idea-sorting request, do 4.1, 4.2, and 4.4, grouping by provisional angle where useful. Use a supplied position, keep missing platform or audience data open, and stop after delivering the backlog. Add 4.3 and 4.5 to 4.7 only where needed for what the user asked for.
 
 Shared house rules live in [SKILL.md](../SKILL.md).
 
@@ -28,7 +28,7 @@ If the user has no ideas yet, propose 5 to 8 starter ideas from the ledger, audi
 
 **Deliverable:** deduped ideas with platform and format; flags; gaps. **Lands in:** `personal-branding/<name>-idea-backlog.md`; flags and gaps in one-pager section 9. **Acceptance:**
 - [ ] No two rows are the same piece; merges are noted.
-- [ ] Every idea has a platform or format.
+- [ ] In a full strategy, assign a platform or format to each active idea. In a scoped backlog, an unconfirmed platform or format can be open or proposed.
 - [ ] Each flag says why and offers a reframe or a park.
 
 ## 4.3 Content angles
@@ -130,4 +130,4 @@ A series is optional: plan one only for a long arc worth telling, same beats per
 
 The deliverables of 4.1 to 4.7: idea dump; consolidation with flags and gaps; content angles in content lines; idea backlog with top priorities; two-layer ICP with reach audience; monetization (path to payment, chosen monetization types, a hypothesis per content line, money rungs with energy check); first series and pieces.
 
-For a scoped run, return the requested output and stop. For the full workflow, confirm in guided mode, then return to [the skill instructions](../SKILL.md) for the closing. In Read-only mode, mark them *inferred* and go straight to the closing.
+For a scoped run, return the requested output and stop. For the full workflow, confirm in guided mode, then return to [the skill instructions](../SKILL.md) for the closing. In a full Read-only workflow, mark inferences and go straight to C.2 and C.3.
