@@ -21,7 +21,9 @@ A pull request breaks this check when, after the change:
 
 A prompt is a line inside a section that asks for its own output: a line with a bold label (`- **Gap:** [...]`, `**Brand core:** [...]`), a plain labeled line (`Short bio (50 to 70 words): [text]`, `Difference line: "..."`, `Axis type: [...]`), or a bracketed slot that stands alone (`[One specific person: ...]`). Prompts match across locales by meaning and position, not by wording: `**Gap:**` and `**落差：**` are the same prompt, and so are `**[Language 1]:**` and `**中文：**`.
 
-A pull request satisfies this check when every locale's template has the same keys, sections, columns, and prompts in the same order, and each one maps to an output a stage produces. Translated wording, native example lines, and language-specific length limits (for example, "50 to 70 words" in `en` and "80 到 120 字" in `zh-TW`) may differ. Do not ask for literal translation.
+One line can hold several prompts. Each labeled slot inside a line (`Label: [...]`) is its own prompt, including in numbered items, such as `Challenges: [convention]` and `Can say it because: [proof]` in the POV items. Compare these inline slots one by one, in order, just like whole lines. For example, the `en` persona line `- **Tone of voice:** [three words]. Never sounds like: [three things]. Relationship to reader: [peer / guide / analyst / ...]` has three prompts, and the `zh-TW` line must keep all three (`語氣`, `絕不會聽起來像`, `和讀者的關係`). Deleting `和讀者的關係：[...]` breaks this check even though the `**語氣：**` line is still there.
+
+A pull request satisfies this check when every locale's template has the same keys, sections, columns, and prompts (including inline slots) in the same order, and each one maps to an output a stage produces. Translated wording, native example lines, and language-specific length limits (for example, "50 to 70 words" in `en` and "80 到 120 字" in `zh-TW`) may differ. Do not ask for literal translation.
 
 ## Why it matters
 
