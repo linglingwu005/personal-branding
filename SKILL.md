@@ -71,17 +71,17 @@ Use [stage 3 messaging](references/stage-3-assets.md) for detailed checks and ex
 - Communication strategy: a message hierarchy (core message, support, give, call to action), a key narrative a reader could retell, voice and tone (three words, never-sounds-like, style dials, relationship to the reader), POV (3 or 4 beliefs, the convention each challenges, why this person can say it), and platform roles (job, message levels carried, language, CTA target). Turn each voice word into an editing rule and show one before/after edit.
 - Core slogans: three or four short blocks every platform recombines (identity line, what-you-do line, what-you-give tagline, optional newsletter or stance line). Punchy, few words, concrete nouns, one block per round. Join them into a two-language one-liner (use the requested pair, or the output language plus English, with Traditional Chinese as the second language for English output).
 - Unified bio table: every bio built from the same blocks in the same order, varying only language and length, with a consistency verdict.
-- Priority asset: draft one asset in full for the channel that matters most now (a pinned post, about page, newsletter welcome, or profile header), built from the core slogans, and show how the brand impression shapes the copy.
+- Priority asset: pick the one channel that matters most now (usually the home base) and draft one complete asset for it (the bio plus a pinned post, an about page, or a newsletter welcome) from the core slogans in hierarchy order. Show how each brand adjective shaped a line, with one before/after.
 - Positioning over time: past shifts and a revisit trigger (a date, default 90 days, or an event) that reopens Stage 2.
 
-Gate 3: message hierarchy, key narrative, voice and POV, platform roles, core slogans and one-liner, bio table and consistency verdict, priority asset, time notes.
+Gate 3: message hierarchy, key narrative, voice and POV, platform roles, core slogans and one-liner, bio table and consistency verdict, time notes, priority asset.
 
 ### Stage 4. Content strategy (`content-strategy`)
 Use [content strategy](references/content-strategy.md) for detailed checks and examples. Starts automatically once Gate 3 is confirmed, with no extra prompt. It can also run alone later, whenever the user brings new ideas.
 - Invite a dump of every content idea the user has, however rough, then consolidate it: dedupe, group into angles, map platform and format, flag what does not fit, and find gaps. Save it as an idea backlog the user keeps adding to (default `personal-branding/<name>-idea-backlog.md`). Later dumps append to it; they never restart it.
 - Content angles: each a repeatable way of looking at one shared reader panic, traced to the Stage 1 difference and grouped into 2 or 3 content lines.
 - Two-layer ICP: reader ICP (primary) and paying ICP (hypothesis), plus the reach audience.
-- Path to payment and money rungs: resonance, trust, desire, pay. Compare the monetization types that could fit (ads, email, sponsorships, online courses, digital products, coaching, consulting, or services) on fit, effort, and energy. For each money rung kept: the offer, the cheapest test, a pass bar, a timebox, and an energy check (drop or reshape a rung that drains the person). Likes are not demand.
+- Path to payment and money rungs: resonance, trust, desire, pay. Compare the monetization types that could fit (ads, email, sponsorships, online courses, digital products, coaching, consulting, or services) on fit, effort, and energy. For each money rung kept: the offer, the cheapest test, a pass bar, a timebox, and an energy check (would they still want to do this weekly in 6 months? Drop or redesign rungs that drain them). Likes are not demand.
 - First series and the first 3 to 5 pieces from high-priority backlog rows.
 
 Gate 4: backlog summary (counts per angle, top priorities), flags and gaps, angle and panic table, ICP table with reach audience, path to payment, monetization types and money rungs, first series and pieces.
