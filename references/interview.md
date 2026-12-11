@@ -34,7 +34,7 @@ Stage 4  Content strategy
   4.2 Idea backlog (dedupe, flags, gaps, priorities)
   4.3 Content angles and shared panics
   4.4 Two-layer ICP (reader, paying) and reach audience
-  4.5 Path to payment and money rungs (offer, test, pass bar, timebox, energy check)
+  4.5 Path to payment and money rungs (offer, test, pass bar, timebox)
   4.6 First series and first pieces
 ```
 

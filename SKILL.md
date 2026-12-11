@@ -10,7 +10,7 @@ description: >-
   For standalone proofreading, company branding, logos, or ads, use other workflows.
 license: MIT
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Personal Branding
@@ -70,7 +70,7 @@ Gate 2: brand description and evidence, filed-as vs. needed and the gap, legible
 Use [stage 3 messaging](references/stage-3-assets.md) for detailed checks and examples. Rewrite any line that could predate the diagnosis.
 - Communication strategy: a message hierarchy (core message, support, give, call to action), a key narrative a reader could retell, voice and tone (three words, never-sounds-like, style dials, relationship to the reader), POV (3 or 4 beliefs, the convention each challenges, why this person can say it), and platform roles (job, message levels carried, language, CTA target). Turn each voice word into an editing rule and show one before/after edit.
 - Core slogans: three or four short blocks every platform recombines (identity line, what-you-do line, what-you-give tagline, optional newsletter or stance line). Punchy, few words, concrete nouns, one block per round. Join them into a two-language one-liner (use the requested pair, or the output language plus English, with Traditional Chinese as the second language for English output).
-- Unified bio table: every bio built from the same blocks in the same order, varying only language and length, with a consistency verdict. Draft one priority-channel asset in full that shows how the brand impression shapes the copy.
+- Unified bio table: every bio built from the same blocks in the same order, varying only language and length, with a consistency verdict.
 - Positioning over time: past shifts and a revisit trigger (a date, default 90 days, or an event) that reopens Stage 2.
 
 Gate 3: message hierarchy, key narrative, voice and POV, platform roles, core slogans and one-liner, bio table and consistency verdict, time notes.
@@ -80,7 +80,7 @@ Use [content strategy](references/content-strategy.md) for detailed checks and e
 - Invite a dump of every content idea the user has, however rough, then consolidate it: dedupe, group into angles, map platform and format, flag what does not fit, and find gaps. Save it as an idea backlog the user keeps adding to (default `personal-branding/<name>-idea-backlog.md`). Later dumps append to it; they never restart it.
 - Content angles: each a repeatable way of looking at one shared reader panic, traced to the Stage 1 difference and grouped into 2 or 3 content lines.
 - Two-layer ICP: reader ICP (primary) and paying ICP (hypothesis), plus the reach audience.
-- Path to payment: for each money rung kept, the offer, the cheapest test, a pass bar, a timebox, and an energy check. Likes are not demand.
+- Path to payment: for each money rung kept, the offer, the cheapest test, a pass bar, and a timebox. Likes are not demand.
 - First series and the first 3 to 5 pieces from high-priority backlog rows.
 
 Gate 4: backlog summary (counts per angle, top priorities), flags and gaps, angle and panic table, ICP table with reach audience, path to payment, first series and pieces.
