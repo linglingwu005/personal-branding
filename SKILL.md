@@ -71,7 +71,7 @@ Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 
 **0.4 Hand-off.** Report what you read, how people file the person today, and the weakest fields, then end with one numbered question: if decisions were already made, one confirm question, and stop; if not, the 1.1 moments question in the same message. In Read-only mode, continue straight to Stage 1.
 **Deliverable:** hand-off summary and one numbered question. **Lands in:** progress file. **Acceptance:**
 - [ ] Weakest fields are ranked.
-- [ ] Full: the message ends with one question (confirm, or 1.1), never with nothing to answer.
+- [ ] Full: the message ends with one question (confirm, or 1.1), never with nothing to answer. Read-only: it continues to Stage 1 without asking.
 
 ### Stage 1. Discovery (`brand-discovery`)
 Use [stage 1 discovery](references/stage-1-discovery.md).
@@ -158,7 +158,7 @@ Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that 
 - [ ] The one-liner exists in two languages, each written natively, and is repeatable after one hearing.
 
 **3.5 Bios.**
-**Deliverable:** unified bio table, a short bio (50 to 70 words in English, the same length in other languages), temporary status text to remove later, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
+**Deliverable:** unified bio table, a short bio (50 to 70 words in English, the same length in other languages: about 80 to 120 Chinese characters), temporary status text to remove later, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
 - [ ] Every bio uses the same blocks in the same order and respects current limits.
 - [ ] Every platform bio being kept carries the shared promise in language that fits the channel.
 

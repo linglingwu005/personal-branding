@@ -1,6 +1,6 @@
 # Stage 4. Content strategy: idea backlog, angles, ICP
 
-Take every content idea the user has thought of, however rough, and consolidate it into an idea backlog tied to the position and the audience's worries, with content angles, the reader and paying ICP, money rungs, and a first series. Input: Gates 1 to 3 and the ledger (or a position the user supplies). Step IDs match the [flow map](flow-map.md). Output: Gate 4, which fills one-pager sections 5, 9 and 11, and a backlog file the user keeps adding to.
+Take every content idea the user has thought of, however rough, and consolidate it into an idea backlog tied to the position and the audience's worries, with content angles, the reader and paying ICP, money rungs, the first pieces, and an optional series. Input: Gates 1 to 3 and the ledger (or a position the user supplies). Step IDs match the [flow map](flow-map.md). Output: Gate 4, which fills one-pager sections 5, 9 and 11, and a backlog file the user keeps adding to.
 
 **When it runs.** In Full mode, automatically right after Gate 3 in [Stage 3](stage-3-messaging.md) is confirmed; no extra prompt. In Read-only mode there are no questions or confirmations: run this stage directly on the ideas already in the ledger, mark every deliverable *inferred* (`inferred from E#`), and list open questions. It can also run alone later, whenever the user brings new ideas.
 
@@ -8,14 +8,14 @@ Shared house rules live in [SKILL.md](../SKILL.md).
 
 ## 4.1 Idea dump
 
-Open with the idea dump invitation in `locales/<lang>/phrasing.md`: a numbered question with a recommendation, inviting every idea in any form (raw list, half sentences, titles, links, screenshots, things already made).
+In Read-only mode, ask nothing: take the ideas already in the ledger. In Full mode, open with the idea dump invitation in `locales/<lang>/phrasing.md`: a numbered question with a recommendation, inviting every idea in any form (raw list, half sentences, titles, links, screenshots, things already made).
 
 Split the dump into single ideas in the user's own words; do not judge or merge yet.
 
 If the user has no ideas yet, propose 5 to 8 starter ideas from the ledger, audience worries, and best work, labelled *proposed*.
 
 **Deliverable:** raw ideas in the user's words, tagged with the dump number (or 5 to 8 *proposed* starters). **Lands in:** `personal-branding/<name>-idea-backlog.md`. **Acceptance:**
-- [ ] Every item in the dump appears as its own idea, in the user's words.
+- [ ] Every item in the dump, if there is one, appears as its own idea, in the user's words.
 - [ ] Nothing is merged or judged yet; starter ideas, if any, are labelled *proposed*.
 
 ## 4.2 Consolidation

@@ -7,7 +7,7 @@ Ask one at a time, each with a recommendation. Links and files come later, in th
 Q1: What should I call you?
 Recommended: [name from the request or profile].
 Q2: Which language should we work in?
-Recommended: [the language you wrote in]. Other options: (a) [second language] (b) both, with the one-liner in two languages.
+Recommended: [the language you wrote in]. The one-liner is always written in two languages (for English output, the second is Traditional Chinese). Other options: (a) [second language] (b) both languages for the whole run.
 Q3: Which account or brand is this work for?
 Recommended: [main account]. Other options: (a) [second account] (b) both, with [main account] leading.
 ```
@@ -45,7 +45,11 @@ The 8-line limit is for this confirm message only, not for the deliverables.
 "That closes [stage]. Here is what we decided: [up to 8 lines]. Still inferred: [list]. Confirm, or tell me what to change."
 
 ## Core slogan round
-"Next block: your [identity line / what-you-do line / what-you-give tagline / newsletter or stance line]. Options: (a) [...] (b) [...] (c) [...]. I recommend (a) because [E# or Gate 2 reason]. Pick one or rewrite it in your own words."
+```
+Q[n]: Which line works as your [identity line / what-you-do line / what-you-give tagline / newsletter or stance line]? Pick one or rewrite it in your own words.
+Recommended: (a) [...]. Why: [E# or Gate 2 reason].
+Other options: (b) [...] (c) [...]
+```
 
 If a line is rejected: "What feels wrong about it: too vague, too long, not how you talk, or something else?" Then offer two options that differ on that axis.
 
@@ -63,7 +67,10 @@ If they have none yet: "No problem. Here are [5 to 8] starter ideas from your re
 "I added [n] new ideas (I[x] to I[y], dump [n]). Merged: [list]. New or reshaped angles: [list]. New flags and gaps: [list]. Nothing was deleted; dropped ideas stay marked dropped."
 
 ## Monetization round
-"Six ways creators earn: (a) ad-network ads, (b) a paid newsletter or membership, (c) sponsorships, (d) online courses, (e) digital products, (f) coaching, consulting, or services. I recommend [types] because [E# or reader evidence]. Which fit you, and which would you rule out?"
+```
+Q[n]: Six ways creators earn: (a) ad-network ads, (b) a paid newsletter or membership, (c) sponsorships, (d) online courses, (e) digital products, (f) coaching, consulting, or services. Which of these fit you?
+Recommended: [types]. Why: [E# or reader evidence].
+```
 
 Energy check, per rung kept: "Would you still want to do this weekly 6 months from now?"
 

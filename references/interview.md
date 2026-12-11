@@ -77,7 +77,7 @@ At the end of each stage, send a gate message instead of a question:
 - anything still `inferred`
 - "Confirm, or tell me what to change."
 
-Do not start the next stage until the user confirms. Once Gate 3 is confirmed, start Stage 4 right away without asking whether to continue: its first round invites the idea dump.
+In Full mode, do not start the next stage until the user confirms. Once Gate 3 is confirmed, start Stage 4 right away without asking whether to continue: its first round invites the idea dump.
 
 ## Stopping rule
 

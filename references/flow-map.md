@@ -4,7 +4,7 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 
 | Step | Deliverable | Acceptance (short) | Lands in | Consumed by |
 |---|---|---|---|---|
-| **G.1** Opening ([getting started](getting-started.md)) | Run header: name, language, scope (account or brand; off-limit topics, none until named; full run or one part, from the request), mode | three single questions, each with a recommendation; mode set | Progress | all steps (language, scope); 0.1 |
+| **G.1** Opening ([getting started](getting-started.md)) | Run header: name, language, scope (account or brand; off-limit topics, none until named; full run or one part, from the request), mode | Full: three single questions, each with a recommendation; Read-only: none asked; mode set | Progress | all steps (language, scope); 0.1 |
 | **0.1** Sources ([intake](intake.md)) | Source list: every URL, handle, file, and work, fetched or marked missing | one request only; each source dated | Progress | 0.2 |
 | **0.2** Evidence ledger | Ledger rows E1... with source, date, cost, type | every row has a source; proof rows name a cost | Progress | every later step; C.2 |
 | **0.3** Bio drift and patterns | Drift table per platform; repeated words, costly thread, energy signal, decisions already made | each contradiction cites two rows | Progress | 2.2, 2.5 (repeated words), 3.5, 4.3 (content-line candidates) |
