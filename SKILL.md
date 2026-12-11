@@ -45,7 +45,7 @@ Run in order, passing the ledger and decisions forward. Step IDs match the [flow
 ### Opening
 Use [getting started](references/getting-started.md).
 
-**G.1 Opening.** Ask only for name, language, and scope (accounts in and out, off-limit topics, full run or one part). Links and materials are collected in intake.
+**G.1 Opening.** Ask only for name, language, and scope: Q3 asks which account or brand this is for. Off-limit topics start as none until the user names one, and full run or one part comes from the request (default: full run). Links and materials are collected in intake.
 **Deliverable:** run header. **Lands in:** progress file. **Acceptance:**
 - [ ] Name, language, and scope recorded as Q1 to Q3, each asked with a recommended answer.
 - [ ] Mode (Full or Read-only) recorded.
@@ -68,10 +68,10 @@ Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 
 - [ ] Each contradiction cites two ledger rows.
 - [ ] Decisions already made are listed for confirmation, not re-asked.
 
-**0.4 Hand-off.**
-**Deliverable:** strongest observations, weakest fields, and the first Discovery question. **Lands in:** progress file. **Acceptance:**
+**0.4 Hand-off.** A summary only: report what you read, how people file the person today, and the weakest fields, and confirm any decisions already made. The moments question belongs to 1.1.
+**Deliverable:** hand-off summary: strongest observations, filed-as today, weakest fields ranked, and decisions already made confirmed. **Lands in:** progress file. **Acceptance:**
 - [ ] Weakest fields are ranked.
-- [ ] The next question targets step 1.1.
+- [ ] Decisions already made are confirmed, not re-asked; no Discovery question is asked here.
 
 ### Stage 1. Discovery (`brand-discovery`)
 Use [stage 1 discovery](references/stage-1-discovery.md).
@@ -87,7 +87,7 @@ Use [stage 1 discovery](references/stage-1-discovery.md).
 - [ ] The user corrected or confirmed it (Full), or it is marked *inferred*.
 
 **1.3 Reader and axis.** A real reader's situation the core helps with, and a subject or a lens that shows the traits.
-**Deliverable:** reader, situation, axis type, one example piece. **Lands in:** one-pager section 5. **Acceptance:**
+**Deliverable:** reader, situation, axis type, one example work. **Lands in:** one-pager section 5. **Acceptance:**
 - [ ] The axis type (subject or lens) is backed by evidence.
 - [ ] The reader is concrete enough to name one real person.
 
@@ -158,7 +158,7 @@ Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that 
 - [ ] The one-liner exists in two languages, each written natively, and is repeatable after one hearing.
 
 **3.5 Bios.**
-**Deliverable:** unified bio table, a 50 to 70 word short bio, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
+**Deliverable:** unified bio table, a short bio (50 to 70 words in English, the same length in other languages), and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
 - [ ] Every bio uses the same blocks in the same order and respects current limits.
 - [ ] Each primary bio carries the shared promise in language that fits the channel.
 
@@ -179,7 +179,7 @@ Use [content strategy](references/content-strategy.md). In Full mode it starts a
 
 **4.1 Idea dump.** Invite every idea, however rough. With no ideas, propose 5 to 8 starters labelled *proposed*.
 **Deliverable:** raw ideas in the user's words. **Lands in:** idea backlog (`personal-branding/<name>-idea-backlog.md`). **Acceptance:**
-- [ ] The dump opened right after Gate 3.
+- [ ] In Full mode, the dump opened right after Gate 3.
 - [ ] Ideas are split one per line, nothing merged or judged yet.
 
 **4.2 Consolidation.**
@@ -241,13 +241,13 @@ Each line: **en heading** / **zh-TW heading**, then contents and producing steps
 
 1. **How you are filed vs. how you need to be repeated** / **別人現在怎麼歸類你 vs. 你需要被怎麼轉述**: brand description (2.1); filed-as, needed, gap (2.2); legible/desirable/inevitable (2.3).
 2. **One-liner and core slogans** / **一句話介紹與核心 slogan**: one-liner per language and slogan blocks (3.4); message hierarchy and key narrative (3.1); platform roles (3.3).
-3. **Bios and consistency check** / **各平台簡介與一致性檢查**: bio table, short bio, verdict (3.5).
+3. **Bios and consistency check** / **各平台簡介與一致性檢查**: bio table, short bio, temporary status text, verdict (3.5).
 4. **Persona** / **人設**: proof (2.3); voice, style dials, editing rules, POV (3.2).
-5. **Target audience** / **目標受眾**: brand core (1.2); axis type (1.3); reader ICP, paying ICP, reach audience (4.5).
+5. **Target audience** / **目標受眾**: brand core (1.2); axis type and example work (1.3); reader ICP, paying ICP, reach audience (4.5).
 6. **Refuse list** / **不做清單**: refusals, costs, revisit rules, income conflicts (2.4).
 7. **Owned concept** / **你擁有的概念**: meaning, test, source (2.5).
 8. **Reference creators** / **參考創作者**: creator table and difference line (1.4).
-9. **Content lines and idea backlog** / **內容線與點子清單**: lines and angles (4.3); top backlog priorities (4.4); flags and gaps (4.2); first series and pieces (4.7).
+9. **Content lines and idea backlog** / **內容線與點子清單**: lines and angles, with the panic and the difference each expresses (4.3); top backlog priorities (4.4); flags and gaps (4.2); first series and pieces (4.7).
 10. **Brand container** / **品牌掛在誰身上**: whose name leads, where, new projects (2.6).
 11. **Monetization and desirability** / **變現與渴望**: path to payment, types chosen, hypotheses, money rungs with energy check (4.6).
 12. **Priority asset** / **優先渠道文案**: ready copy for one channel and how the brand impression shaped it (3.7).

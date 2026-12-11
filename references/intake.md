@@ -67,14 +67,15 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 
 Summarise in a few lines: sources used, the strongest patterns, inconsistencies found, the weakest fields, and the missing detail most likely to change your reading. Treat early interpretations as tentative.
 
-- In Full mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]. Let's start there." Then ask the first open Discovery question with the next question number.
+- In Full mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]. Let's start there." Confirm any decisions already made (prices, refusals, a show name) instead of re-asking them. The moments question is asked in [1.1](stage-1-discovery.md), with the next question number.
 - In Read-only mode, return the ledger, the drift table, and the open questions. Do not draft positioning or assets until a brand core exists.
 
-**Deliverable:** hand-off summary: strongest observations, weakest fields ranked, and the first Discovery question (for 1.1).
+**Deliverable:** hand-off summary: strongest observations, filed-as today, weakest fields ranked, and decisions already made confirmed.
 **Lands in:** `personal-branding/<name>-progress.md` (open frontier).
 **Acceptance:**
 - [ ] The weakest fields are ranked.
-- [ ] The first Discovery question continues the numbering from G.1 (Full), or open questions are listed (Read-only).
+- [ ] Decisions already made are confirmed, not re-asked (Full), or open questions are listed (Read-only).
+- [ ] No Discovery question is asked here; 1.1 asks it.
 
 ## Step 0 output
 
@@ -83,4 +84,4 @@ No confirmation gate; intake hands straight to Discovery.
 - 0.1 Source list
 - 0.2 Evidence ledger
 - 0.3 Bio drift table and candidate list
-- 0.4 Hand-off summary and first Discovery question
+- 0.4 Hand-off summary

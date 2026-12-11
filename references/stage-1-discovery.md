@@ -37,7 +37,7 @@ Put the strongest two or three traits from 1.1 together. Explain what this perso
 - If publishing is part of the task, use available audience and performance evidence. Ask about publishing barriers only when they affect a decision.
 
 **Deliverable:** reader, situation, axis type (subject or lens), and one example piece.
-**Lands in:** one-pager section 5 (Axis type). The reader and situation seed the reader ICP in 4.5.
+**Lands in:** one-pager section 5 (Axis type and example work). The reader and situation seed the reader ICP in 4.5.
 **Acceptance:**
 - [ ] The reader is a specific person in a specific situation, not "everyone".
 - [ ] The axis type is backed by evidence and an example piece.

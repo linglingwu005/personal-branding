@@ -8,15 +8,15 @@ Q1: What should I call you?
 Recommended: [name from the request or profile].
 Q2: Which language should we work in?
 Recommended: [the language you wrote in]. Other options: (a) [second language] (b) both, with the one-liner in two languages.
-Q3: What is in scope: which accounts, which topics stay off-limits, and do you want the full run or one part?
-Recommended: [main account], nothing off-limits yet, full run. Other options: (a) audit only (b) messaging only (c) sort content ideas only.
+Q3: Which account or brand is this work for?
+Recommended: [main account]. Other options: (a) [second account] (b) both, with [main account] leading.
 ```
 
 ## Intake message (step 0.1)
-"Before I ask you anything, let me read what already exists. Send me whatever you have: CV or LinkedIn, your site, every handle you post from, 3 to 10 pieces you are proud of or that did best, and any notes from earlier attempts. I will read it all, draft a position, and then only ask about the gaps."
+"Before I ask you anything else, let me read what already exists. Send me whatever you have: CV or LinkedIn, your site, every handle you post from, 3 to 10 pieces you are proud of or that did best, and any notes from earlier attempts. I will read it all and then only ask about the gaps."
 
 ## After intake (step 0.4)
-"I read: [list]. People currently file you as '[filed-as]' and you need them to say '[needed]'. The weakest parts are [1], [2], [3]. Let's start there."
+"I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]. Let's start there."
 
 ## Question format
 ```

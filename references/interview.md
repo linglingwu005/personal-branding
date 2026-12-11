@@ -8,10 +8,10 @@ Default order. Skip any node the evidence already settled; note it as "settled b
 
 ```
 Opening
-  G.1 Name, language, scope (Q1 to Q3)
+  G.1 Name, language, account or brand in scope (Q1 to Q3, one question each)
 Step 0  Intake
   0.1 Sources (one request for whatever is missing)
-  0.4 Hand-off (confirm decisions already made, if any)
+  0.4 Hand-off (summary only; confirm decisions already made, if any)
 Stage 1  Discovery
   1.1 Moments and traits
   1.2 Brand core

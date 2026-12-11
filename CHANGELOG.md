@@ -14,6 +14,7 @@ Seven-skill split: `getting-started` opens a run, `personal-branding` orchestrat
 - Every final check in `references/quality.md` names the one step that produces what it checks.
 - Shared house rules live once in `SKILL.md`, including a new scope guard that parks execution-layer topics in an execution backlog.
 - The axis type is "subject or lens" everywhere.
+- Audit fixes: the opening's Q3 is one question (which account or brand); 0.4 is a summary that confirms existing decisions, and 1.1 asks the first Discovery question; 4.2 no longer assigns angles (4.3 does); the section 9 table gains a "Difference it expresses" column; section 5 names the example work; quality checks name their real producers (interview rule, gates, C.1, C.2); the short bio states equivalent lengths per language.
 - Add brand analysis and asset examples for Chloe Shih and Tina Huang.
 - Replace the early niche exercise with a trait-first Discovery guide.
 - Describe the brand’s category, focus areas, promise, and impression before drafting positioning.

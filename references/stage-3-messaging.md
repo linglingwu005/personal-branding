@@ -68,7 +68,7 @@ Build every bio from the same blocks in the same order; vary only language and l
 
 Same promise everywhere; wording may differ, identities may not. Mark undecided or unchanged bios as such.
 
-Also write one short bio (50 to 70 words) from the same blocks, for about pages, speaker intros, and guest posts.
+Also write one short bio from the same blocks (50 to 70 words in English; the same length in other languages, about 80 to 120 Chinese characters), for about pages, speaker intros, and guest posts.
 
 **Deliverable:** unified bio table, short bio, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
 - [ ] Every kept platform has a row, and each bio fits its current limit.

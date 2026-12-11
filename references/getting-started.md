@@ -10,7 +10,9 @@ Ask three questions, one per round, in the house format from [SKILL.md](../SKILL
 
 1. **Q1: What should I call you?** Recommended: the name on their main account, if one is visible.
 2. **Q2: Which language should we work in?** Recommended: the language they wrote their first message in.
-3. **Q3: What is in scope?** Which accounts or brands this is for and which stay out, anything they do not want to discuss (topics, projects, private matters), and whether they want the full guided run or one part (audit, discovery, positioning, messaging, content strategy). Recommended: the full run for their main account, with nothing off limits until they name it.
+3. **Q3: Which account or brand is this work for?** Recommended: their main account, if one is visible.
+
+Do not bundle more into Q3. Record off-limit topics as none until the user names one (the scope guard and 4.2 park them when they come up). Take full run or one part (audit, discovery, positioning, messaging, content strategy) from the request; default to the full run, and if the request is unclear, ask it later as its own numbered question with a recommendation.
 
 Set the mode from the request: Read-only if they asked for a quick audit or "just draft it", otherwise Full. In Read-only mode, ask nothing and take name, language, and scope from the request.
 

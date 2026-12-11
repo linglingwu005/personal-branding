@@ -19,10 +19,10 @@ In zh-TW and other languages, apply the same intent: no hype adjectives, no moti
 
 ## Final checklist (step C.2, run silently)
 
-Run after the shared-understanding check (Full mode) and before writing the one-pager. Each check names the one step that produces what it checks; see the [flow map](flow-map.md). Fix any failure before delivering, or mark it open.
+Run after the shared-understanding check (Full mode) and before writing the one-pager. Each check names the step, gate, or rule that produces what it checks; see the [flow map](flow-map.md). Fix any failure before delivering, or mark it open.
 
-- **G.1** Is every decision in the progress file logged with its question number, and did each round offer a recommended answer?
-- **G.1** Are execution-layer topics only in the execution backlog?
+- **Interview** Is every decision in the progress file logged with its question number, and did each round offer a recommended answer?
+- **C.2** Are execution-layer topics (noted by the scope guard) only in the execution backlog, carried into Open questions?
 - **0.1** Was everything findable found before asking?
 - **1.3** Is the axis type (subject or lens) stated with its evidence?
 - **1.4** Were the reference creators researched online, and is the difference line written?
@@ -40,4 +40,5 @@ Run after the shared-understanding check (Full mode) and before writing the one-
 - **4.4** Is every dumped idea in the backlog, deduped and tied to an angle?
 - **4.5** Would the target reader recognise themselves in the doc?
 - **4.6** Were the monetization types compared on fit, effort, and energy, and does each money rung have a test, pass bar, timebox, and energy check (still want to do it weekly 6 months from now)?
-- **C.1** In Full mode, were all four gates confirmed and the shared-understanding check answered yes? In Read-only mode, are open decisions marked?
+- **Gates 1 to 4** In Full mode, was each gate confirmed? In Read-only mode, are open decisions marked?
+- **C.1** In Full mode, was the shared-understanding check answered yes?

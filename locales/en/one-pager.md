@@ -54,7 +54,7 @@ Every bio uses the same blocks in the same order; only language and length chang
 |---|---|---|---|---|---|
 | [platform] | [bio today] | [bio] ([blocks]) | yes/no | [name] | [link target] |
 
-Short bio (50 to 70 words): [text]
+Short bio (50 to 70 words in English; the same length in other languages, about 80 to 120 Chinese characters): [text]
 Temporary status text to remove later: [line, or none]
 Consistency verdict: [one line; mark undecided or unchanged bios]
 
@@ -74,7 +74,7 @@ Steps 3.2 and 2.3 (proof).
 Steps 1.2, 1.3, and 4.5.
 **Brand core:** [2 to 4 recurring traits or tensions with examples, and one sentence explaining what they enable together].
 
-Axis type: [subject / lens].
+Axis type: [subject / lens]. Example work: [title of the piece that shows it].
 
 | | Reader ICP (primary) | Paying ICP (hypothesis) |
 |---|---|---|
@@ -113,9 +113,9 @@ Difference line: "Unlike [A], [B], [C], you [difference]."
 Steps 4.2 to 4.4 and 4.7.
 **Umbrella narrative (optional):** [one sentence naming the shared feeling and the move you make]
 
-| Content line | Angle | Shared panic (reader's words) | Ideas in backlog | Why you (E#) |
-|---|---|---|---|---|
-| [line] | [angle] | "[panic]" | [I#, I#] | [E#] |
+| Content line | Angle | Shared panic (reader's words) | Difference it expresses | Ideas in backlog | Why you (E#) |
+|---|---|---|---|---|---|
+| [line] | [angle] | "[panic]" | [from the 1.4 difference line] | [I#, I#] | [E#] |
 
 <!-- field: idea_backlog -->
 ### Idea backlog
@@ -144,7 +144,7 @@ Step 2.6.
 Step 4.6.
 **Path to payment:** resonance [hooks that voice the panic], trust [evidence-based long-form], desire [what makes readers want this way of seeing], pay [the packaged offer]. Desire levers: [signature ritual / ongoing story / takeaway tools].
 
-**Types chosen:** [from ads, email (newsletter or sequences), sponsorships, online courses, digital products, coaching, consulting, or services; one line each on why it fits]
+**Types chosen:** [from ads, email (newsletter or sequences), sponsorships, online courses, digital products, coaching, consulting, or services; one line each on its fit, effort, and energy]
 
 **Hypotheses:** [one line per content line]
 

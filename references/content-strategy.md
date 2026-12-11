@@ -19,14 +19,14 @@ If the user has no ideas yet, propose 5 to 8 starter ideas from the ledger, audi
 ## 4.2 Consolidation
 
 1. **Dedupe:** merge ideas that are the same piece; note near-duplicates as variants or a series.
-2. **Group into angles:** assign each idea to a content angle (see 4.3). Create a new angle only when several ideas share a worry that no angle covers; propose it, do not adopt it silently.
+2. **Note candidate angles:** where an idea clearly belongs with others, note it; 4.3 decides the angles. Propose a new angle only when several ideas share a worry that no angle covers.
 3. **Map platform and format:** suggest where and how each idea lives (short post, newsletter essay, video, thread, carousel, podcast, tool), using the platform roles from [Stage 3](stage-3-messaging.md).
 4. **Flag:** ideas that do not fit the position or tone boundaries (say why, and offer a reframe); ideas missing proof; sensitive or off-limit topics the user named (park them without asking why).
 5. **Find gaps:** angles or audience worries with no ideas, platforms with nothing mapped, and ideas the user clearly has energy for.
 
-**Deliverable:** deduped ideas with angle, platform and format; flags; gaps. **Lands in:** `personal-branding/<name>-idea-backlog.md`; flags and gaps in one-pager section 9. **Acceptance:**
+**Deliverable:** deduped ideas with platform and format; flags; gaps. **Lands in:** `personal-branding/<name>-idea-backlog.md`; flags and gaps in one-pager section 9. **Acceptance:**
 - [ ] No two rows are the same piece; merges are noted.
-- [ ] Every idea has an angle and a platform or format.
+- [ ] Every idea has a platform or format.
 - [ ] Each flag says why and offers a reframe or a park.
 
 ## 4.3 Content angles
@@ -81,6 +81,7 @@ Status: idea, shortlisted, drafting, published, parked, dropped. Priority: can o
 - [ ] The reader ICP worry matches a panic from 4.3.
 - [ ] The paying ICP is marked as a hypothesis, with a way to validate it.
 - [ ] The reach audience is named separately from both ICPs.
+- [ ] The target reader would recognise themselves.
 
 ## 4.6 Monetization: path to payment and money rungs
 
