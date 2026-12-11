@@ -2,15 +2,18 @@
 
 ## 1.2.0 (2026-12-11)
 
-Seven-skill split: `personal-branding` orchestrates `brand-audit`, `brand-discovery`, `brand-positioning`, `brand-messaging`, and `content-strategy`, and each also runs alone.
-- Four gated stages: discovery, positioning, messaging, and a new content strategy stage that starts automatically once Gate 3 is confirmed. The one-pager follows Gate 4.
-- Stage 3 becomes messaging: message hierarchy, key narrative, voice and POV, platform roles, core slogans, a unified bio table with a 50 to 70 word short bio, and a priority asset (Part E): one channel drafted in full, showing how each brand adjective shaped the copy.
-- Stage 4 (`references/content-strategy.md`): an idea dump consolidated into an idea backlog the user keeps adding to, content angles from shared reader panics, a two-layer ICP, path to payment, and a first series. Content angles and lines replace content pillars. Section 6 becomes path to payment and money rungs: a monetization types table (ads, email, sponsorships, online courses, digital products, coaching, consulting, or services), an earning hypothesis per content line, and a money rungs table with offer, cheapest test, pass bar, timebox, and energy check.
+Seven-skill split: `getting-started` opens a run, `personal-branding` orchestrates `brand-audit`, `brand-discovery`, `brand-positioning`, `brand-messaging`, and `content-strategy`, and each also runs alone.
+- One flow, in order: opening (G.1), intake (0.1 to 0.4), four gated stages (discovery, positioning, messaging, content strategy with monetization), shared-understanding check (C.1), final quality check (C.2), and the one-pager (C.3).
+- Every step ends with a **Deliverable**, where it **Lands in** (a one-pager section, the progress file, or the idea backlog), and yes/no **Acceptance** checks. Every gate lists exactly its steps' deliverables. Add `references/flow-map.md`: each step's deliverable, acceptance, landing spot, and consumer, plus every one-pager field mapped to its producing step.
+- The opening asks only name, language, and scope; links go to intake. Questions are numbered continuously from Q1, and every round has a recommended answer.
+- Stage 2 describes the brand before filed-as vs. needed; the needed sentence is drafted from the internal statement. The fork test is removed.
+- Stage 3 becomes messaging (`references/stage-3-messaging.md`, renamed from `stage-3-assets.md`): message hierarchy and narrative, voice and POV, platform roles, core slogans and one-liner, bios with a 50 to 70 word short bio, positioning over time, and a priority asset. Gate 3 includes the one-liner.
+- Stage 4 is new (`references/content-strategy.md`): idea dump, consolidation, content angles, an idea backlog the user keeps adding to, a two-layer ICP, monetization (types, one hypothesis per content line, money rungs with an energy check: still want to do it weekly 6 months from now), and a first series. Content angles and lines replace content pillars. It starts automatically after Gate 3.
+- Read-only mode asks nothing and confirms nothing: Stage 4 runs directly and every deliverable is marked inferred.
+- The one-pager has 13 sections (12 Priority asset, 13 Positioning over time) plus Open questions; each names its producing steps. zh-TW section 11 is 變現與渴望.
+- Every final check in `references/quality.md` names the one step that produces what it checks.
 - Shared house rules live once in `SKILL.md`, including a new scope guard that parks execution-layer topics in an execution backlog.
-- Stage 1 records each reference creator's main axis, where they win, and what to borrow, plus a difference line.
 - The axis type is "subject or lens" everywhere.
-- Add `references/getting-started.md` for opening a new conversation.
-- One-pager templates (including the energy check column and types chosen), phrasing (a monetization round), interview tree (priority asset, monetization types, money rungs), and final checklist updated to match. Every field in the one-pager and every final check now has a stage that produces it.
 - Add brand analysis and asset examples for Chloe Shih and Tina Huang.
 - Replace the early niche exercise with a trait-first Discovery guide.
 - Describe the brand’s category, focus areas, promise, and impression before drafting positioning.

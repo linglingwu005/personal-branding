@@ -8,7 +8,7 @@ Bring a few projects you’ve worked on and decisions you’ve made. This Agent 
 
 ## How it works
 
-The agent first asks three things: what to call you, which language to use, and what is in scope. Then it reads what you share and what it can find publicly, records each fact in an evidence ledger, and flags where your profiles disagree. Then it runs four stages, each closed by a gate where you confirm or change what was decided.
+The agent first asks three things: what to call you, which language to use, and what is in scope, and saves them as the run header. Then, in intake, it reads what you share and what it can find publicly, records each fact in an evidence ledger, and flags where your profiles disagree; this Step 0 output needs no confirmation. Then it runs four stages, each closed by a gate where you confirm or change what was decided.
 
 1. **Discovery.** Look for strengths, interests, and habits that recur across your work. Put them together into a brand core, then use it to choose who you want to reach, whether you lead with a subject or a lens, and how you differ from nearby creators.
 2. **Positioning.** Decide how you want people to describe your work when they recommend it. Pin down the promise you can support, what you’re willing to turn down to keep it, the one concept you want to own, and which name leads.

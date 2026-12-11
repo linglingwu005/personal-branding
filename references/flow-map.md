@@ -9,14 +9,15 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 | **0.2** Evidence ledger | Ledger rows E1... with source, date, cost, type | every row has a source; proof rows name a cost | Progress | every later step; C.2 |
 | **0.3** Bio drift and patterns | Drift table per platform; repeated words, costly thread, energy signal, decisions already made | each contradiction cites two rows | Progress | 2.2, 3.5 |
 | **0.4** Hand-off | Strongest observations, weakest fields, first Discovery question | gaps ranked; Q for 1.1 drafted | Progress | 1.1 |
+| **Step 0 output** | 0.1 to 0.4 deliverables | no confirmation gate | Progress | Stage 1 |
 | **1.1** Moments and traits ([stage 1](stage-1-discovery.md)) | 2 to 4 traits or tensions, each from two contexts | each trait cites moments (E#); alternative reading noted | Progress | 1.2 |
 | **1.2** Brand core | One-sentence brand core | uses the 1.1 traits; user corrected or confirmed it | §5 | 1.3, 2.1, 3.1 |
 | **1.3** Reader and axis | Reader, situation, axis type (subject or lens), one example piece | axis backed by evidence; reader named concretely | §5 | 1.4, 4.5 |
 | **1.4** Reference creators | Creator table (main axis, where they win, how this person differs, what to borrow) and a difference line | 2 or 3 real creators researched online; difference line written | §8 | 4.3 |
 | **Gate 1** | 1.1 to 1.4 deliverables | confirmed (Full) or marked inferred (Read-only) | Progress | Stage 2 |
 | **2.1** Brand description ([stage 2](stage-2-positioning.md)) | Category and role, 3 to 5 focus areas, promise and method, 2 to 4 adjectives | each adjective tied to an observable choice; multi-source | §1 | 2.2, 3.2, 3.7 |
-| **2.2** Filed-as vs. needed | Filed-as, needed, and the gap | filed-as written from current bios; needed sayable in one breath | §1 | 2.3, 3.1 |
-| **2.3** Test and proof | Legible/desirable/inevitable verdict; internal statement; 3+ costly proof points or "provisional" | first failure fixed first; proof rows cited | §1 (verdict), §4 (proof) | 3.1, 3.5 |
+| **2.2** Filed-as vs. needed | Filed-as, needed (drafted from the internal statement), and the gap | filed-as written from current bios; needed sayable in one breath | §1 | 2.3, 3.1 |
+| **2.3** Test and proof | Legible/desirable/inevitable verdict; 3 to 5 costly proof points or "provisional" | first failure fixed first; proof rows cited | §1 (verdict), §4 (proof) | 3.1, 3.5 |
 | **2.4** Refuse list | Refusals that hurt, with costs and revisit rules; incentive-conflict scan | user chose each refusal; every income conflict refused or disclosed | §6 | 4.2, 4.6 |
 | **2.5** Owned concept | One named concept with meaning, test, source | passes explain, compress, or provoke; fans can use it unexplained | §7 | 3.4 |
 | **2.6** Brand container | Which name leads, where, rule for new projects | choice recorded per platform | §10 | 3.5 |

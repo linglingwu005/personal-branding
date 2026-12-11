@@ -51,7 +51,7 @@ Use [getting started](references/getting-started.md).
 - [ ] Mode (Full or Read-only) recorded.
 
 ### Step 0. Intake (`brand-audit`)
-Use [intake](references/intake.md). No gate; the hand-off opens Stage 1.
+Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 output (0.1 to 0.4 deliverables) hands straight to Stage 1.
 
 **0.1 Sources.** One request for whatever is missing (CV or LinkedIn, site, every handle, 3 to 10 proud or best works, earlier notes), then fetch it all.
 **Deliverable:** source list. **Lands in:** progress file. **Acceptance:**
@@ -106,13 +106,13 @@ Use [stage 2 positioning](references/stage-2-positioning.md).
 - [ ] Each adjective is tied to an observable choice in the work.
 - [ ] Single-source readings are marked provisional.
 
-**2.2 Filed-as vs. needed.**
+**2.2 Filed-as vs. needed.** Draft the needed sentence from the internal statement: `[Name] is the [what] who [why it matters] for [reader], unlike [substitute], because [why now or proof].` Then cut it to one breath.
 **Deliverable:** filed-as, needed, and the gap. **Lands in:** one-pager section 1. **Acceptance:**
 - [ ] Filed-as is written from current bios and top posts, not intentions.
 - [ ] Needed is sayable by someone else in one breath.
 
-**2.3 Test and proof.** Legible, desirable, inevitable, in that order; then the internal statement and the proof gate.
-**Deliverable:** verdict for each test, the internal statement, and 3 or more costly proof points (or the label "provisional"). **Lands in:** one-pager section 1 (verdict) and section 4 (proof). **Acceptance:**
+**2.3 Test and proof.** Test the needed sentence: legible, desirable, inevitable, in that order; then the proof gate.
+**Deliverable:** verdict for each test (yes, weak, or no, with a reason) and 3 to 5 costly proof points (or the label "provisional"). **Lands in:** one-pager section 1 (verdict) and section 4 (proof). **Acceptance:**
 - [ ] The first failing test was fixed first.
 - [ ] Every proof point cites a ledger row.
 - [ ] A stranger could repeat the needed sentence after one read.
@@ -132,7 +132,7 @@ Use [stage 2 positioning](references/stage-2-positioning.md).
 - [ ] The choice is recorded per platform.
 - [ ] The rule for new projects is one line.
 
-**Gate 2:** brand description (2.1), filed-as vs. needed (2.2), verdict, statement, and proof (2.3), refuse list (2.4), owned concept (2.5), brand container (2.6).
+**Gate 2:** brand description (2.1), filed-as vs. needed (2.2), verdict and proof (2.3), refuse list (2.4), owned concept (2.5), brand container (2.6).
 
 ### Stage 3. Messaging (`brand-messaging`)
 Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that could predate the diagnosis.
