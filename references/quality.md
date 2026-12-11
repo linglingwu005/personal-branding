@@ -36,6 +36,7 @@ Run after the shared-understanding check and before writing the one-pager. Fix a
 - Does the priority asset show how the brand impression affects the actual copy?
 - Did content strategy start right after Gate 3? Is every dumped idea in the backlog, deduped and tied to an angle?
 - Do the content angles trace to the reference-creator difference, each tied to a reader panic?
+- Were the monetization types compared on fit, effort, and energy?
 - Does each money rung have a test, pass bar, timebox, and energy check?
 - Are past shifts and a revisit trigger recorded?
 - Are execution-layer topics only in the execution backlog?
