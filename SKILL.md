@@ -27,7 +27,7 @@ These rules are shared by every stage and every file in `references/`. They live
 2. **No free proof.** Proof must be something that cost the person time, money, risk, or reputation. Never invent numbers, quotes, clients, proof, or refusals.
 3. **The user decides.** Who they serve, what they refuse, what they name, and how they earn are their choices. Recommend, never decide silently.
 4. **One question per round.** Number continuously from the first opening question (Q1, Q2, ...), across stages and sittings. Every round has a recommended answer. Format: `Q<n>: <one plain question>`, `Recommended: <specific answer and the evidence or reason>`, `Other options: (a) ... (b) ...`. Then stop and wait. If the user picks your recommendation, move on. See [interview](references/interview.md).
-5. **Deliverables and gates.** Every step ends with **Deliverable**, **Lands in**, and **Acceptance** (yes/no checks). Every gate lists exactly its steps' deliverables, in up to 8 lines, plus what is still inferred, then "Confirm, or tell me what to change." In Full mode, do not continue without a yes.
+5. **Deliverables and gates.** Every step ends with **Deliverable**, **Lands in**, and **Acceptance** (yes/no checks). Every gate lists exactly its steps' deliverables. The gate confirm message (not the deliverables) is up to 8 lines, plus what is still inferred, then "Confirm, or tell me what to change." In Full mode, do not continue without a yes.
 6. **Language.** Instructions here are English. Talk and write in the user's language, each language written natively, not translated word for word. Load `locales/<lang>/` for templates and phrasing; fall back to `locales/en/` and translate.
 7. **Plain words.** No hype vocabulary, no AI-tell openers, no em dashes in artifacts. Use a period, comma, or colon. See [quality](references/quality.md).
 8. **Reference creators.** When suggesting creators to compare against, research online for real creators who match this person's positioning and style. Never reuse example names from any built-in list, including `examples/`.
@@ -36,7 +36,7 @@ These rules are shared by every stage and every file in `references/`. They live
 ## Modes
 
 - **Full (default):** opening, intake, interview, four gated stages, shared-understanding check, quality check, one-pager.
-- **Read-only:** no questions and no confirmations. Take name, language, and scope from the request, skip every gate confirmation and the shared-understanding check, and run Stage 4 directly on ideas already in the ledger. Label every deliverable *inferred* (`inferred from E#`), mark unsupported decisions as open, list the questions you would ask next, and name the weakest fields. The user can limit this mode to the fields they want audited. Use for backtests, a quick audit, or when the user says "just draft it".
+- **Read-only:** no questions and no confirmations. Take name, language, and scope from the request, skip every gate confirmation and the shared-understanding check, and run Stage 4 directly on ideas already in the ledger. Label every deliverable *inferred* (`inferred from E#`), mark unsupported decisions as open, list the questions you would ask next, and name the weakest fields. The user can limit this mode to the fields they want audited; a field-scoped run only runs the [flow map](references/flow-map.md) steps that produce those fields. Use for backtests, a quick audit, or when the user says "just draft it".
 
 ## Flow
 
@@ -47,8 +47,8 @@ Use [getting started](references/getting-started.md).
 
 **G.1 Opening.** Ask only for name, language, and scope: Q3 asks which account or brand this is for. Off-limit topics start as none until the user names one, and full run or one part comes from the request (default: full run). Links and materials are collected in intake.
 **Deliverable:** run header. **Lands in:** progress file. **Acceptance:**
-- [ ] Name, language, and scope recorded as Q1 to Q3, each asked with a recommended answer.
-- [ ] Mode (Full or Read-only) recorded.
+- [ ] Full: name, language, and scope recorded as Q1 to Q3, each asked with a recommended answer. Read-only: taken from the request, with guesses marked *inferred*.
+- [ ] Mode (Full or Read-only) recorded, and the progress file created.
 
 ### Step 0. Intake (`brand-audit`)
 Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 output (0.1 to 0.4 deliverables) hands straight to Stage 1.
@@ -68,16 +68,16 @@ Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 
 - [ ] Each contradiction cites two ledger rows.
 - [ ] Decisions already made are listed for confirmation, not re-asked.
 
-**0.4 Hand-off.** A summary only: report what you read, how people file the person today, and the weakest fields, and confirm any decisions already made. The moments question belongs to 1.1.
-**Deliverable:** hand-off summary: strongest observations, filed-as today, weakest fields ranked, and decisions already made confirmed. **Lands in:** progress file. **Acceptance:**
+**0.4 Hand-off.** Report what you read, how people file the person today, and the weakest fields, then end with one numbered question: if decisions were already made, one confirm question, and stop; if not, the 1.1 moments question in the same message. In Read-only mode, continue straight to Stage 1.
+**Deliverable:** hand-off summary and one numbered question. **Lands in:** progress file. **Acceptance:**
 - [ ] Weakest fields are ranked.
-- [ ] Decisions already made are confirmed, not re-asked; no Discovery question is asked here.
+- [ ] Full: the message ends with one question (confirm, or 1.1), never with nothing to answer.
 
 ### Stage 1. Discovery (`brand-discovery`)
 Use [stage 1 discovery](references/stage-1-discovery.md).
 
 **1.1 Moments and traits.** Concrete moments of initiative, hard choices, or recurring questions; the strengths, interests, values, ways of working, and tensions they suggest.
-**Deliverable:** 2 to 4 traits or tensions. **Lands in:** progress file. **Acceptance:**
+**Deliverable:** 2 to 4 traits or tensions. **Lands in:** progress file; summarised with the brand core in one-pager section 5. **Acceptance:**
 - [ ] Each trait cites moments (E#) from at least two contexts.
 - [ ] Each interpretation notes another plausible reading.
 
@@ -92,7 +92,7 @@ Use [stage 1 discovery](references/stage-1-discovery.md).
 - [ ] The reader is concrete enough to name one real person.
 
 **1.4 Reference creators.** Two or three real creators a reader might turn to for the same problem.
-**Deliverable:** creator table (main axis, where they win, how this person differs, what to borrow) and a difference line. **Lands in:** one-pager section 8. **Acceptance:**
+**Deliverable:** creator table (main axis, where they win, how this person differs, what to borrow, source) and a difference line. **Lands in:** one-pager section 8. **Acceptance:**
 - [ ] Creators were researched online, not taken from a built-in list.
 - [ ] The difference line is written: "Unlike [A], [B], [C], you [difference]."
 
@@ -139,7 +139,7 @@ Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that 
 
 **3.1 Hierarchy and narrative.**
 **Deliverable:** four-level message hierarchy (core message, support, give, call to action) and the key narrative. **Lands in:** one-pager section 2. **Acceptance:**
-- [ ] Each level cites an E# or Gate 2.
+- [ ] Each level cites an E# or Gate 2; the call to action may be "no channel yet".
 - [ ] The narrative uses ledger rows and Gate 1 moments only.
 
 **3.2 Voice and POV.**
@@ -149,7 +149,7 @@ Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that 
 
 **3.3 Platform roles.**
 **Deliverable:** per kept platform: job, message levels, language, CTA target. **Lands in:** one-pager section 2. **Acceptance:**
-- [ ] Every kept platform is listed with its language.
+- [ ] Every kept platform is listed with its language, or "not yet" with the evidence marked weak.
 - [ ] CTAs point to one owned channel or offer unless the user decided otherwise.
 
 **3.4 Core slogans and one-liner.** One block per round.
@@ -158,9 +158,9 @@ Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that 
 - [ ] The one-liner exists in two languages, each written natively, and is repeatable after one hearing.
 
 **3.5 Bios.**
-**Deliverable:** unified bio table, a short bio (50 to 70 words in English, the same length in other languages), and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
+**Deliverable:** unified bio table, a short bio (50 to 70 words in English, the same length in other languages), temporary status text to remove later, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
 - [ ] Every bio uses the same blocks in the same order and respects current limits.
-- [ ] Each primary bio carries the shared promise in language that fits the channel.
+- [ ] Every platform bio being kept carries the shared promise in language that fits the channel.
 
 **3.6 Positioning over time.**
 **Deliverable:** past shifts and a revisit trigger. **Lands in:** one-pager section 13. **Acceptance:**
@@ -185,7 +185,7 @@ Use [content strategy](references/content-strategy.md). In Full mode it starts a
 **4.2 Consolidation.**
 **Deliverable:** deduped ideas with platform and format, flags, and gaps. **Lands in:** idea backlog; flags and gaps in one-pager section 9. **Acceptance:**
 - [ ] Every flag says why and offers a reframe.
-- [ ] Gaps list angles, worries, or platforms with no ideas.
+- [ ] Gaps list reader worries or platforms with no ideas.
 
 **4.3 Content angles.**
 **Deliverable:** 4 to 6 angles grouped into 2 or 3 content lines, each with one reader panic; optional umbrella narrative. **Lands in:** one-pager section 9. **Acceptance:**
@@ -203,16 +203,16 @@ Use [content strategy](references/content-strategy.md). In Full mode it starts a
 - [ ] The reach audience is kept separate from both ICPs.
 - [ ] The target reader would recognise themselves.
 
-**4.6 Monetization.** Path to payment (resonance, trust, desire, pay) and its levers. Compare the monetization types (ads, email, sponsorships, online courses, digital products, coaching, consulting, or services) on fit, effort, and energy. Likes are not demand.
-**Deliverable:** types chosen, one earning hypothesis per content line, and money rungs (offer, cheapest test, pass bar, timebox, energy check: would they still want to do it weekly 6 months from now?). **Lands in:** one-pager section 11. **Acceptance:**
-- [ ] The types were compared on fit, effort, and energy.
+**4.6 Monetization.** Path to payment (resonance, trust, desire, pay) and its desire levers. Compare the monetization types (ad-network ads, paid newsletter or membership, sponsorships, online courses, digital products, coaching, consulting, or services) on fit, hours, and energy. Likes are not demand.
+**Deliverable:** path to payment and desire levers, types chosen, one earning hypothesis per content line, and money rungs (offer, cheapest test, pass bar, timebox, energy check: would they still want to do it weekly 6 months from now?). **Lands in:** one-pager section 11. **Acceptance:**
+- [ ] The types were compared on fit, hours, and energy.
 - [ ] Every rung has all five fields, with the pass bar set before the test.
 - [ ] Rungs that fail the energy check are dropped or redesigned.
 
 **4.7 First series and pieces.**
-**Deliverable:** a series plan and the first 3 to 5 pieces. **Lands in:** one-pager section 9. **Acceptance:**
+**Deliverable:** a series plan (optional; write "none" if there is no series) and the first 3 to 5 pieces (always). **Lands in:** one-pager section 9. **Acceptance:**
 - [ ] Pieces cite high-priority backlog IDs.
-- [ ] Each episode can stand on its own title.
+- [ ] If a series exists, each episode has its own title.
 
 **Gate 4:** idea dump (4.1), consolidation with flags and gaps (4.2), content angles (4.3), idea backlog (4.4), two-layer ICP (4.5), monetization (4.6), first series and pieces (4.7).
 
@@ -243,24 +243,24 @@ Each line: **en heading** / **zh-TW heading**, then contents and producing steps
 2. **One-liner and core slogans** / **一句話介紹與核心 slogan**: one-liner per language and slogan blocks (3.4); message hierarchy and key narrative (3.1); platform roles (3.3).
 3. **Bios and consistency check** / **各平台簡介與一致性檢查**: bio table, short bio, temporary status text, verdict (3.5).
 4. **Persona** / **人設**: proof (2.3); voice, style dials, editing rules, POV (3.2).
-5. **Target audience** / **目標受眾**: brand core (1.2); axis type and example work (1.3); reader ICP, paying ICP, reach audience (4.5).
+5. **Target audience** / **目標受眾**: traits (1.1) and brand core (1.2); axis type and example work (1.3); reader ICP, paying ICP, reach audience (4.5).
 6. **Refuse list** / **不做清單**: refusals, costs, revisit rules, income conflicts (2.4).
 7. **Owned concept** / **你擁有的概念**: meaning, test, source (2.5).
-8. **Reference creators** / **參考創作者**: creator table and difference line (1.4).
+8. **Reference creators** / **參考創作者**: creator table with sources and difference line (1.4).
 9. **Content lines and idea backlog** / **內容線與點子清單**: lines and angles, with the panic and the difference each expresses (4.3); top backlog priorities (4.4); flags and gaps (4.2); first series and pieces (4.7).
 10. **Brand container** / **品牌掛在誰身上**: whose name leads, where, new projects (2.6).
-11. **Monetization and desirability** / **變現與渴望**: path to payment, types chosen, hypotheses, money rungs with energy check (4.6).
-12. **Priority asset** / **優先渠道文案**: ready copy for one channel and how the brand impression shaped it (3.7).
+11. **Monetization and desirability** / **變現與渴望**: path to payment and desire levers, types chosen, hypotheses, money rungs with energy check (4.6).
+12. **Priority asset** / **優先渠道文案**: ready copy for one channel, how the brand impression shaped it, and one before/after of the same sentence (3.7).
 13. **Positioning over time** / **定位會隨時間改變**: past shifts, revisit trigger (3.6).
 
 **Open questions** / **待決問題**: deferred items, failures marked open, execution backlog (C.2).
 
-Titles: `# [Name or show]: positioning one-pager` with `> Version [n], [date]. Built with the personal-branding skill.`; `# [名字或節目名]：定位一頁紙` with `> 第 [n] 版，[日期]。以 personal-branding skill 產出。` Phrasing rules per language are in `locales/<lang>/phrasing.md`.
+Titles: `# [Name or show]: positioning one-pager` with `> Version [n], [date]. Built with the personal-branding skill.`; `# 【名字或節目名】：定位一頁紙` with `> 第【n】版，【日期】。以 personal-branding skill 產出。` Phrasing rules per language are in `locales/<lang>/phrasing.md`.
 
 ## Progress file
 
-For anything longer than one sitting, keep `personal-branding/<name>-progress.md`: run header, evidence ledger, decisions made (with question numbers), gate confirmations, open frontier, current step, and the "Execution backlog" heading from the scope guard. Read it first when the user returns.
+Create `personal-branding/<name>-progress.md` at G.1 and keep writing it, even for a single-session run: run header, evidence ledger, decisions made (with question numbers), gate confirmations, open frontier, current step, and the "Execution backlog" heading from the scope guard. Read it first when the user returns.
 
 ## Out of scope (v2)
 
-Full competitor map, 90-day launch plan, network map, visual identity, ad strategy. Mention the competitor map as v2 when the user asks for it; do not build it.
+Full competitor map, 90-day launch plan, network map, visual identity, ad strategy. Mention the competitor map as v2 only when the user asks for it; do not build it.

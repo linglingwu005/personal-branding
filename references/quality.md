@@ -21,7 +21,7 @@ In zh-TW and other languages, apply the same intent: no hype adjectives, no moti
 
 Run after the shared-understanding check (Full mode) and before writing the one-pager. Each check names the step, gate, or rule that produces what it checks; see the [flow map](flow-map.md). Fix any failure before delivering, or mark it open.
 
-- **Interview** Is every decision in the progress file logged with its question number, and did each round offer a recommended answer?
+- **Interview** Is every decision in the progress file logged with its question number, and did each round offer a recommended answer? In Read-only mode, are the questions you would have asked in Open questions?
 - **C.2** Are execution-layer topics (noted by the scope guard) only in the execution backlog, carried into Open questions?
 - **0.1** Was everything findable found before asking?
 - **1.3** Is the axis type (subject or lens) stated with its evidence?
@@ -32,13 +32,13 @@ Run after the shared-understanding check (Full mode) and before writing the one-
 - **2.4** Does the refuse list hurt, did the user choose it, and was the incentive-conflict scan run? Is an inferred refusal clearly marked?
 - **2.5** Is there one owned concept, tested for explain, compress, or provoke?
 - **3.4** Is the one-liner present in two languages, each written natively, and are the core slogans punchy, each carrying one specific noun from the diagnosis?
-- **3.5** Does each primary bio convey the shared promise in language that fits the channel?
+- **3.5** Does every platform bio being kept convey the shared promise in language that fits the channel?
 - **3.6** Are past shifts and a revisit trigger recorded?
 - **3.7** Does the priority asset show how the brand impression affects the actual copy?
 - **4.1** Did content strategy start right after Gate 3 (Full mode)?
 - **4.3** Do the content angles trace to the reference-creator difference, each tied to a reader panic?
 - **4.4** Is every dumped idea in the backlog, deduped and tied to an angle?
 - **4.5** Would the target reader recognise themselves in the doc?
-- **4.6** Were the monetization types compared on fit, effort, and energy, and does each money rung have a test, pass bar, timebox, and energy check (still want to do it weekly 6 months from now)?
+- **4.6** Were the monetization types compared on fit, hours, and energy, and does each money rung have a test, pass bar, timebox, and energy check (still want to do it weekly 6 months from now)?
 - **Gates 1 to 4** In Full mode, was each gate confirmed? In Read-only mode, are open decisions marked?
 - **C.1** In Full mode, was the shared-understanding check answered yes?

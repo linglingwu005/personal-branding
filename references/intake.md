@@ -6,8 +6,8 @@ Shared house rules live in [SKILL.md](../SKILL.md).
 
 ## Modes
 
-- **Read-only (standalone audit):** no questions, no gates. Work from available evidence. Label each inference `inferred from E#` and mark unsupported decisions as open. Finish with the questions you would ask next and the weakest fields. The user may limit it to the fields they want audited.
-- **Full (as Step 0):** same reading, with one request for missing materials. Then hand the first open Discovery decision to `brand-discovery` ([Stage 1](stage-1-discovery.md)) as the next numbered question.
+- **Read-only:** no questions, no gates. Work from available evidence. Label each inference `inferred from E#` and mark unsupported decisions as open. As a standalone audit (`brand-audit`), stop after intake with the questions you would ask next and the weakest fields; the user may limit it to the fields they want audited. As part of a Read-only full run, continue after 0.4 (see 0.4).
+- **Full (as Step 0):** same reading, with one request for missing materials. The 0.4 hand-off message ends with exactly one numbered question (see 0.4).
 
 ## 0.1 Sources
 
@@ -15,7 +15,7 @@ Start from what you already have: the run header from G.1 in [getting started](g
 
 In Full mode, ask once, as the next numbered question, for what is still missing: CV or LinkedIn URL; site, portfolio, newsletter, or blog URLs; every platform handle (IG, Threads, X, YouTube, TikTok, LinkedIn, Substack, podcast, others); 3 to 10 works they are proud of or that performed best; earlier positioning notes, about pages, or decks; numbers they are happy to share (optional). Offer to read public pages yourself.
 
-Suggested wording: "Before I ask you anything else, let me read what already exists. Send me whatever you have: CV or LinkedIn, your site, every handle you post from, 3 to 10 pieces you are proud of or that did best, and any notes from earlier attempts. I will read it all and then only ask about the gaps."
+Suggested wording, as a numbered round with a recommendation: the intake message in `locales/<lang>/phrasing.md`.
 
 **Deliverable:** source list: every URL, handle, file, and work, fetched or marked missing, with its date.
 **Lands in:** `personal-branding/<name>-progress.md`.
@@ -28,9 +28,9 @@ Suggested wording: "Before I ask you anything else, let me read what already exi
 
 - Fetch every URL. For each platform record: bio verbatim, display name, link in bio, follower count, posting cadence from the last 10 posts.
 - Read key works in full, not titles. Note which ones the person calls foundational.
-- If a page is inaccessible, mark it missing. In Full mode ask for a pasted excerpt only if the gap matters.
+- If a page is inaccessible, mark it missing. In Full mode ask for a pasted excerpt only if the gap matters; this is the only second ask allowed after 0.1.
 - Date every item. Old bios are evidence of past positions, not the current one.
-- If the person has no public brand yet, start from projects, actions, and choices.
+- If the person has no public brand yet, start from projects, actions, and choices. Record platforms and bios as "not yet" and mark that evidence weak; this is not a failure.
 
 One table, the source for every later claim:
 
@@ -43,7 +43,7 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 **Deliverable:** evidence ledger (E1, E2, ...).
 **Lands in:** `personal-branding/<name>-progress.md`; every E# cited in the one-pager points here.
 **Acceptance:**
-- [ ] Every platform in the source list has a `bio` row with the bio verbatim.
+- [ ] Every platform in the source list has a `bio` row with the bio verbatim, or the ledger says "not yet" (no platform), marked weak.
 - [ ] Every row has a source and a date.
 - [ ] Inaccessible sources are marked missing, not guessed.
 - [ ] `proof` rows name what the fact cost.
@@ -57,7 +57,7 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 - **Already-made decisions:** prices, refusals, a show name, a cadence. Treat as decided and confirm instead of re-asking.
 
 **Deliverable:** bio drift table, plus a candidate list (axis words or owned phrase, proof candidates, content-line candidates, already-made decisions), each with E#.
-**Lands in:** `personal-branding/<name>-progress.md`. Used by 2.2 (filed-as) and 3.5 (bios).
+**Lands in:** `personal-branding/<name>-progress.md`. Used by 2.2 (filed-as), 2.5 (repeated words), 3.5 (bios), and 4.3 (content-line candidates).
 **Acceptance:**
 - [ ] Every platform appears in the drift table.
 - [ ] Each contradiction cites two ledger rows.
@@ -67,15 +67,17 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 
 Summarise in a few lines: sources used, the strongest patterns, inconsistencies found, the weakest fields, and the missing detail most likely to change your reading. Treat early interpretations as tentative.
 
-- In Full mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]. Let's start there." Confirm any decisions already made (prices, refusals, a show name) instead of re-asking them. The moments question is asked in [1.1](stage-1-discovery.md), with the next question number.
-- In Read-only mode, return the ledger, the drift table, and the open questions. Do not draft positioning or assets until a brand core exists.
+- In Full mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]." Then end the message with exactly one numbered question, so the turn never ends with nothing to answer:
+  - If decisions were already made (prices, refusals, a show name), ask one confirm question that lists them, with "keep them as decided" as the recommendation, and stop.
+  - If there are none, do not stop: ask the [1.1](stage-1-discovery.md) moments question in the same message.
+- In Read-only mode, return the ledger, the drift table, and the open questions. As a standalone audit, stop here. In a Read-only full run, continue through Stage 1 to C.3 without asking; draft positioning only after the 1.2 brand core exists.
 
-**Deliverable:** hand-off summary: strongest observations, filed-as today, weakest fields ranked, and decisions already made confirmed.
+**Deliverable:** hand-off summary (strongest observations, filed-as today, weakest fields ranked) and one numbered question: a confirm question for decisions already made, or the 1.1 moments question.
 **Lands in:** `personal-branding/<name>-progress.md` (open frontier).
 **Acceptance:**
 - [ ] The weakest fields are ranked.
-- [ ] Decisions already made are confirmed, not re-asked (Full), or open questions are listed (Read-only).
-- [ ] No Discovery question is asked here; 1.1 asks it.
+- [ ] Full: the message ends with one numbered question (a confirm question if decisions exist, otherwise the 1.1 question). Read-only: open questions are listed.
+- [ ] Decisions already made are confirmed, not re-asked.
 
 ## Step 0 output
 

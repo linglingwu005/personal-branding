@@ -11,7 +11,12 @@ Shared house rules live in [SKILL.md](../SKILL.md). Ask only at the frontier and
 1. Collect real moments: a choice they made, a task people turn to them for, a skill they practise voluntarily, a project that joined two interests. In Full mode, if material is sparse, ask for one concrete episode. Audience size and publishing history are optional.
 2. Separate what happened from what it suggests. Record the action, a possible strength, interest, value, or way of working, and another plausible reading. Look for the pattern in a second context before calling it recurring.
 
-Starter question: "Tell me about one thing you did recently that felt especially like you. What did you notice first, and what did you do about it?"
+Starter question (asked at 0.4 when no decision needs confirming):
+
+```
+Q<n>: What is one thing you did recently that felt especially like you?
+Recommended: [a moment from the ledger, E#], if it still feels like you.
+```
 
 **Deliverable:** 2 to 4 traits or tensions, each from two contexts.
 **Lands in:** `personal-branding/<name>-progress.md`.
@@ -47,7 +52,7 @@ Put the strongest two or three traits from 1.1 together. Explain what this perso
 
 Research online for two or three real creators a reader might turn to for the same problem, matching this person's current positioning and style. Compare one representative piece from each with the person's work. For each creator record their main axis, where they honestly win, how this person approaches the problem differently, one thing worth borrowing, and the source showing it. Sum it up in a difference line: "Unlike [A], [B], [C], you [difference]." Content angles in 4.3 derive from this difference.
 
-**Deliverable:** creator table (main axis, where they win, how this person differs, what to borrow) and a difference line.
+**Deliverable:** creator table (main axis, where they win, how this person differs, what to borrow, source) and a difference line.
 **Lands in:** one-pager section 8.
 **Acceptance:**
 - [ ] Two or three real creators, researched online, none from a built-in list.

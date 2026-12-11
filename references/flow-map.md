@@ -8,25 +8,25 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 | **0.1** Sources ([intake](intake.md)) | Source list: every URL, handle, file, and work, fetched or marked missing | one request only; each source dated | Progress | 0.2 |
 | **0.2** Evidence ledger | Ledger rows E1... with source, date, cost, type | every row has a source; proof rows name a cost | Progress | every later step; C.2 |
 | **0.3** Bio drift and patterns | Drift table per platform; repeated words, costly thread, energy signal, decisions already made | each contradiction cites two rows | Progress | 2.2, 2.5 (repeated words), 3.5, 4.3 (content-line candidates) |
-| **0.4** Hand-off | Summary: strongest observations, filed-as today, weakest fields; decisions already made confirmed | weakest fields ranked; no Discovery question asked here | Progress | 1.1 |
+| **0.4** Hand-off | Summary: strongest observations, filed-as today, weakest fields; then one question (confirm decisions already made, or the 1.1 question) | weakest fields ranked; Full: ends with one question; Read-only: continues to Stage 1 | Progress | 1.1 |
 | **Step 0 output** | 0.1 to 0.4 deliverables | no confirmation gate | Progress | Stage 1 |
-| **1.1** Moments and traits ([stage 1](stage-1-discovery.md)) | 2 to 4 traits or tensions, each from two contexts | each trait cites moments (E#); alternative reading noted | Progress | 1.2 |
+| **1.1** Moments and traits ([stage 1](stage-1-discovery.md)) | 2 to 4 traits or tensions, each from two contexts | each trait cites moments (E#); alternative reading noted | Progress, §5 (with the brand core) | 1.2 |
 | **1.2** Brand core | One-sentence brand core | uses the 1.1 traits; user corrected or confirmed it | §5 | 1.3, 2.1, 3.1 |
 | **1.3** Reader and axis | Reader, situation, axis type (subject or lens), one example work | axis backed by evidence; reader named concretely | §5 | 1.4, 4.5 |
-| **1.4** Reference creators | Creator table (main axis, where they win, how this person differs, what to borrow) and a difference line | 2 or 3 real creators researched online; difference line written | §8 | 4.3 |
+| **1.4** Reference creators | Creator table (main axis, where they win, how this person differs, what to borrow, source) and a difference line | 2 or 3 real creators researched online; difference line written | §8 | 4.3 |
 | **Gate 1** | 1.1 to 1.4 deliverables | confirmed (Full) or marked inferred (Read-only) | Progress | Stage 2 |
 | **2.1** Brand description ([stage 2](stage-2-positioning.md)) | Category and role, 3 to 5 focus areas, promise and method, 2 to 4 adjectives | each adjective tied to an observable choice; multi-source | §1 | 2.2, 3.2, 3.7 |
 | **2.2** Filed-as vs. needed | Filed-as, needed (drafted from the internal statement), and the gap | filed-as written from current bios; needed sayable in one breath | §1 | 2.3, 3.1 |
 | **2.3** Test and proof | Legible/desirable/inevitable verdict; 3 to 5 costly proof points or "provisional" | first failure fixed first; proof rows cited | §1 (verdict), §4 (proof) | 3.1, 3.5 |
-| **2.4** Refuse list | Refusals that hurt, with costs and revisit rules; incentive-conflict scan | user chose each refusal; every income conflict refused or disclosed | §6 | 4.2, 4.6 |
+| **2.4** Refuse list | Refusals that hurt, with costs and revisit rules; incentive-conflict scan | user chose each refusal; every income conflict refused or disclosed | §6 | 4.2 |
 | **2.5** Owned concept | One named concept with meaning, test, source | passes explain, compress, or provoke; fans can use it unexplained | §7 | 3.4 |
 | **2.6** Brand container | Which name leads, where, rule for new projects | choice recorded per platform | §10 | 3.5 |
 | **Gate 2** | 2.1 to 2.6 deliverables | confirmed (Full) or marked inferred (Read-only) | Progress | Stage 3 |
-| **3.1** Hierarchy and narrative ([stage 3](stage-3-messaging.md)) | Four-level message hierarchy; key narrative | each level has an E#; narrative uses ledger rows only | §2 | 3.3, 3.4, 3.7 |
+| **3.1** Hierarchy and narrative ([stage 3](stage-3-messaging.md)) | Four-level message hierarchy; key narrative | each level has an E# or Gate 2; narrative uses ledger rows only | §2 | 3.3, 3.4, 3.7 |
 | **3.2** Voice and POV | Three voice words, never-sounds-like, style dials, relationship; an editing rule per word with a before/after; 3 or 4 POV beliefs | each belief cites an E#; one before/after shown | §4 | 3.5, 3.7 |
 | **3.3** Platform roles | Per platform: job, message levels, language, CTA target | every kept platform listed; one owned CTA unless the user decided otherwise | §2 | 3.5, 4.2 |
 | **3.4** Core slogans and one-liner | 3 or 4 slogan blocks; one-liner per language | each block traces to E# or Gate 2; one-liner repeatable after one hearing | §2 | 3.5, 3.7 |
-| **3.5** Bios | Unified bio table, 50 to 70 word short bio, consistency verdict | same blocks in the same order; current limits respected | §3 | 3.7 |
+| **3.5** Bios | Unified bio table, short bio (50 to 70 words; 80 to 120 Chinese characters), temporary status text, consistency verdict | same blocks in the same order; current limits respected | §3 | 3.7 |
 | **3.6** Positioning over time | Past shifts; revisit trigger | each shift dated; trigger is a date or event | §13 | revisit of Stage 2 |
 | **3.7** Priority asset | One complete asset for the main channel | built from 3.4 in hierarchy order; each adjective's effect shown with one before/after | §12 | C.3 |
 | **Gate 3** | 3.1 to 3.7 deliverables, including the one-liner | confirmed (Full) or marked inferred (Read-only) | Progress | Stage 4 (starts with no extra prompt) |
@@ -35,14 +35,14 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 | **4.3** Content angles | 4 to 6 angles in 2 or 3 content lines, each with one reader panic; optional umbrella narrative | each angle traces to the 1.4 difference; proof or real view per angle | §9 | 4.4, 4.6, 4.7 |
 | **4.4** Idea backlog | Backlog table with IDs, angle, priority, status | every dumped idea present, deduped, tied to an angle; nothing deleted | Backlog, §9 (top priorities) | 4.7 |
 | **4.5** Two-layer ICP | Reader ICP, paying ICP (hypothesis), reach audience | paying ICP labelled hypothesis; reach audience kept separate; the target reader would recognise themselves | §5 | 4.6 |
-| **4.6** Monetization | Path to payment and levers; types chosen; one hypothesis per content line; money rungs (offer, cheapest test, pass bar, timebox, energy check) | types compared on fit, effort, energy; every rung has all five fields | §11 | C.2 |
-| **4.7** First series and pieces | Series plan; first 3 to 5 pieces from high-priority rows | pieces cite backlog IDs | §9 | C.3 |
+| **4.6** Monetization | Path to payment and desire levers; types chosen; one hypothesis per content line; money rungs (offer, cheapest test, pass bar, timebox, energy check) | types compared on fit, hours, energy; every rung has all five fields | §11 | C.2 |
+| **4.7** First series and pieces | Series plan, or "none"; first 3 to 5 pieces from high-priority rows | pieces cite backlog IDs; episode titles only if a series exists | §9 | C.3 |
 | **Gate 4** | 4.1 to 4.7 deliverables | confirmed (Full) or marked inferred (Read-only) | Progress | C.1 |
 | **C.1** Shared-understanding check (Full only) | One line per section and the user's answer | answered yes; changes applied | Progress | C.2 |
 | **C.2** Final quality check ([quality](quality.md)) | Checklist result; open questions (deferred items, failures marked open, execution backlog) | every check passed or marked open | Open questions | C.3 |
 | **C.3** One-pager | `personal-branding/<name>-positioning.md` | sections 1 to 13 and open questions in order; confirmed decisions only, readings marked *inferred* | the file itself | the user |
 
-In Read-only mode there are no questions or confirmations: G.1 takes name, language, and scope from the request, 0.1 asks for nothing, gates and C.1 are skipped, Stage 4 runs directly on ideas already in the ledger, and every deliverable is marked *inferred*, with the questions you would have asked carried into C.2.
+A field-scoped run (Read-only, limited to some fields) only runs the steps that produce those fields in the table below. In Read-only mode there are no questions or confirmations: G.1 takes name, language, and scope from the request, 0.1 asks for nothing, gates and C.1 are skipped, Stage 4 runs directly on ideas already in the ledger, and every deliverable is marked *inferred*, with the questions you would have asked carried into C.2.
 
 ## One-pager fields by producing step
 
@@ -57,18 +57,19 @@ In Read-only mode there are no questions or confirmations: G.1 takes name, langu
 | 3 | Bio table, short bio, temporary status text, consistency verdict | 3.5 |
 | 4 | Proof | 2.3 |
 | 4 | Voice, style dials, editing rules, POV | 3.2 |
+| 5 | Traits | 1.1 |
 | 5 | Brand core | 1.2 |
 | 5 | Axis type, example work | 1.3 |
 | 5 | Reader ICP, paying ICP, reach audience | 4.5 |
 | 6 | Refusals, income conflicts | 2.4 |
 | 7 | Owned concept | 2.5 |
-| 8 | Reference creators, difference line | 1.4 |
+| 8 | Reference creators with sources, difference line | 1.4 |
 | 9 | Flags and gaps | 4.2 |
 | 9 | Umbrella narrative, content lines and angles | 4.3 |
 | 9 | Idea backlog (top priorities) | 4.4 |
 | 9 | First series and pieces | 4.7 |
 | 10 | Brand container | 2.6 |
-| 11 | Path to payment, types chosen, hypotheses, money rungs | 4.6 |
-| 12 | Priority asset | 3.7 |
+| 11 | Path to payment and desire levers, types chosen, hypotheses, money rungs | 4.6 |
+| 12 | Priority asset, one before/after of the same sentence | 3.7 |
 | 13 | Past shifts, revisit trigger | 3.6 |
 | Open questions | Deferred items, execution backlog | C.2 |

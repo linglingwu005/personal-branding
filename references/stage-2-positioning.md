@@ -37,7 +37,7 @@ Anchor in several independent pieces; mark single-source readings provisional. I
 **Deliverable:** filed-as sentence, needed sentence, and the gap.
 **Lands in:** one-pager section 1 (Filed-as, Needed, Gap).
 **Acceptance:**
-- [ ] Filed-as is written from current bios and posts, with E#.
+- [ ] Filed-as is written from current bios and posts, with E#; with no public page yet, it reads "not yet" and the evidence is marked weak.
 - [ ] Needed fits in one breath and names the reader.
 - [ ] The gap is stated in one line.
 
@@ -56,7 +56,7 @@ Then check proof. The needed sentence needs 3 or more ledger rows of costly proo
 **Acceptance:**
 - [ ] The first failing test was fixed before the next was run.
 - [ ] Desirable cites reader evidence, and Inevitable names a specific shift.
-- [ ] Every proof point is a `proof` row in the ledger with a source.
+- [ ] Every proof point is a `proof` row in the ledger with a source; with no public record yet, proof may come from private work, marked weak.
 - [ ] The position is labelled provisional when fewer than 3 rows qualify.
 
 ## 2.4 Refuse list and incentive scan
@@ -79,7 +79,7 @@ One named idea readers repeat. Look for: a phrase in 3 or more works or bios; a 
 **Deliverable:** one owned concept with its meaning, test result, and source.
 **Lands in:** one-pager section 7.
 **Acceptance:**
-- [ ] Exactly one concept, chosen by the user.
+- [ ] Exactly one concept, chosen by the user (Full), or one recommended concept marked *inferred* (Read-only).
 - [ ] It passes at least one of explain, compress, or provoke.
 - [ ] Its source is a repeated phrase, a method, or a belief with E#.
 

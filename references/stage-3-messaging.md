@@ -4,6 +4,8 @@ Adapted from the personal-brand skill in arnabbagxd/Brand-building-skills (brand
 
 Turn the confirmed position into the brand's communication strategy (3.1 to 3.3: what it says, in what order, how it sounds, and what each platform says), a few core slogans built as short blocks (3.4), which fill the unified bio table (3.5). Input: Gate 2 and the ledger. Step IDs match the [flow map](flow-map.md). Rewrite any line that could predate the diagnosis. In Read-only mode, ask nothing: return drafts with sources and open questions, marked *inferred*.
 
+Shared house rules live in [SKILL.md](../SKILL.md).
+
 ## 3.1 Hierarchy and narrative
 
 **Message hierarchy.** What the reader meets first, second, third:
@@ -21,7 +23,7 @@ Draw it from Gate 2 (needed sentence, owned concept, promise). Bios cite only th
 
 **Deliverable:** four-level message hierarchy and key narrative. **Lands in:** one-pager section 2. **Acceptance:**
 - [ ] Each level is one sentence with an E# or a Gate 2 decision behind it.
-- [ ] The call to action names one owned channel or offer.
+- [ ] The call to action names one owned channel or offer, or says "no channel yet".
 - [ ] The narrative uses ledger rows and Gate 1 moments only.
 
 ## 3.2 Voice and POV
@@ -38,7 +40,7 @@ Draw it from Gate 2 (needed sentence, owned concept, promise). Bios cite only th
 Per kept platform: job (reach, depth, professional trust, home base), which message levels it carries, its language, its CTA target. Ask which language each platform uses; languages may differ by platform.
 
 **Deliverable:** platform roles table. **Lands in:** one-pager section 2. **Acceptance:**
-- [ ] Every kept platform has a job, message levels, a language, and a CTA target.
+- [ ] Every kept platform has a job, message levels, a language, and a CTA target; with no platform yet, the table says "not yet" and the evidence is marked weak.
 - [ ] Every CTA points to one owned channel or offer, unless the user decided otherwise.
 
 ## 3.4 Core slogans and one-liner
@@ -52,7 +54,7 @@ Three or four blocks every platform recombines:
 - Punchy, low comprehension cost: few words, concrete nouns, no jargon, one idea per line.
 - Each line carries one specific noun from the diagnosis and traces to the ledger or Gate 2. Write each language natively. Keep the user's own phrasing when offered.
 - One block per round: 2 or 3 options, a recommendation, the reason; the user picks or rewrites. If they reject a line, ask what is wrong, then offer two options that differ on that axis.
-- **One-liner:** join the blocks into one sentence per language, or use `[Name or show]: [what] for [reader].` / `I help [reader] who [struggle] [do what] so they can [result].` / `[Concept]. [what they get], [cadence].`
+- **One-liner:** two languages: the requested pair, or the output language plus English; when the output is English, the second language is Traditional Chinese. Join the blocks into one sentence per language, or use `[Name or show]: [what] for [reader].` / `I help [reader] who [struggle] [do what] so they can [result].` / `[Concept]. [what they get], [cadence].`
 
 **Deliverable:** 3 or 4 slogan blocks and a one-liner per language. **Lands in:** one-pager section 2. **Acceptance:**
 - [ ] Each block is one idea in a few words and traces to an E# or Gate 2.
@@ -70,10 +72,10 @@ Same promise everywhere; wording may differ, identities may not. Mark undecided 
 
 Also write one short bio from the same blocks (50 to 70 words in English; the same length in other languages, about 80 to 120 Chinese characters), for about pages, speaker intros, and guest posts.
 
-**Deliverable:** unified bio table, short bio, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
+**Deliverable:** unified bio table, short bio, temporary status text to remove later, and a consistency verdict. **Lands in:** one-pager section 3. **Acceptance:**
 - [ ] Every kept platform has a row, and each bio fits its current limit.
 - [ ] Every proposed bio uses the same blocks in the same order.
-- [ ] The verdict says whether a reader gets the same promise on every primary platform.
+- [ ] The verdict says whether a reader gets the same promise on every platform being kept.
 
 ## 3.6 Positioning over time
 
@@ -85,7 +87,7 @@ Past shifts: dated positions in the ledger (old bios, offers), one line each on 
 
 ## 3.7 Priority asset
 
-Pick the one channel that matters most now (usually the home base from 3.3). Draft one complete asset for it: the bio plus a pinned post, an about page, or a newsletter welcome. Open with the reader's current problem in their words, then follow the hierarchy order with the core slogans, and end on the 3.1 call to action.
+Pick the one channel that matters most now (usually the home base from 3.3). With no channel yet, write it for the channel the user plans to start with, marked "not yet live" with the evidence marked weak. Draft one complete asset for it: the bio plus a pinned post, an about page, or a newsletter welcome. Open with the reader's current problem in their words, then follow the hierarchy order with the core slogans, and end on the 3.1 call to action.
 
 Then show how the brand impression shapes the copy: for each adjective from Gate 2, point to the line it changed and how (the opening, sentence length, level of challenge, kind of evidence). Add one before/after of the same line. Label proposed copy separately from observed copy.
 

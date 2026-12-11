@@ -13,10 +13,24 @@ Recommended: [main account]. Other options: (a) [second account] (b) both, with 
 ```
 
 ## Intake message (step 0.1)
-"Before I ask you anything else, let me read what already exists. Send me whatever you have: CV or LinkedIn, your site, every handle you post from, 3 to 10 pieces you are proud of or that did best, and any notes from earlier attempts. I will read it all and then only ask about the gaps."
+```
+Q[n]: Before I ask anything else, can you send what already exists? CV or LinkedIn, your site, every handle you post from, 3 to 10 pieces you are proud of or that did best, and any notes from earlier attempts. I will read it all and then only ask about the gaps.
+Recommended: [the links I can already see], plus 3 to 10 pieces you are proud of. Other options: (a) I read only what is public (b) you paste text instead of links.
+```
 
 ## After intake (step 0.4)
-"I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]. Let's start there."
+End with one question. If decisions were already made:
+```
+I read: [list]. People currently file you as "[filed-as]". The weakest parts are [1], [2], [3].
+Q[n]: You have already decided [decisions]. Keep them as decided?
+Recommended: keep them. Other options: (a) reopen [one of them]
+```
+If none were made, ask the 1.1 question in the same message:
+```
+I read: [list]. People currently file you as "[filed-as]". The weakest parts are [1], [2], [3].
+Q[n]: What is one thing you did recently that felt especially like you?
+Recommended: [a moment from the ledger, E#], if it still feels like you.
+```
 
 ## Question format
 ```
@@ -26,6 +40,8 @@ Other options: (a) [...] (b) [...]
 ```
 
 ## Gate message
+The 8-line limit is for this confirm message only, not for the deliverables.
+
 "That closes [stage]. Here is what we decided: [up to 8 lines]. Still inferred: [list]. Confirm, or tell me what to change."
 
 ## Core slogan round
@@ -36,7 +52,10 @@ If a line is rejected: "What feels wrong about it: too vague, too long, not how 
 ## Idea dump invitation
 Send right after Gate 3 is confirmed, without asking whether to continue:
 
-"Now let's gather your content ideas. Dump everything you have thought of making: a raw list, a voice-note style stream, half sentences, titles, links, screenshots of notes, things you already made and want to revisit. Order and polish do not matter; I will sort it."
+```
+Q[n]: What content ideas have you thought of making? Dump everything: a raw list, half sentences, titles, links, screenshots of notes, things you already made and want to revisit. Order and polish do not matter; I will sort it.
+Recommended: start with [ideas already seen in your record, E#], then add the rest. Other options: (a) I propose 5 to 8 starter ideas first
+```
 
 If they have none yet: "No problem. Here are [5 to 8] starter ideas from your record and your readers' worries, marked *proposed*. Keep, change, or drop any of them."
 
@@ -44,12 +63,12 @@ If they have none yet: "No problem. Here are [5 to 8] starter ideas from your re
 "I added [n] new ideas (I[x] to I[y], dump [n]). Merged: [list]. New or reshaped angles: [list]. New flags and gaps: [list]. Nothing was deleted; dropped ideas stay marked dropped."
 
 ## Monetization round
-"Six ways creators earn: (a) ads, (b) email (newsletter or sequences), (c) sponsorships, (d) online courses, (e) digital products, (f) coaching, consulting, or services. I recommend [types] because [E# or reader evidence]. Which fit you, and which would you rule out?"
+"Six ways creators earn: (a) ad-network ads, (b) a paid newsletter or membership, (c) sponsorships, (d) online courses, (e) digital products, (f) coaching, consulting, or services. I recommend [types] because [E# or reader evidence]. Which fit you, and which would you rule out?"
 
 Energy check, per rung kept: "Would you still want to do this weekly 6 months from now?"
 
 ## Execution topic noted
-"Noted in the execution backlog: [topic]. We'll stay on positioning and messaging for now; say so if you want to switch to execution."
+"Noted in the execution backlog: [topic]. We'll stay on positioning, messaging, and content strategy for now; say so if you want to switch to execution."
 
 ## Shared-understanding check
 "Here is the whole picture, one line per section: [...]. Is this you? Anything that feels off before I write the final page?"

@@ -17,7 +17,7 @@ Do not bundle more into Q3. Record off-limit topics as none until the user names
 Set the mode from the request: Read-only if they asked for a quick audit or "just draft it", otherwise Full. In Read-only mode, ask nothing and take name, language, and scope from the request.
 
 **Deliverable:** run header: name, language, scope (accounts in and out, off-limit topics, full run or one part), mode.
-**Lands in:** `personal-branding/<name>-progress.md`, or memory if the client has one.
+**Lands in:** `personal-branding/<name>-progress.md`, created now and written even for a single-session run.
 **Acceptance:**
 - [ ] At most three questions were asked, each with a Recommended answer.
 - [ ] No links, CV, or work samples were requested.

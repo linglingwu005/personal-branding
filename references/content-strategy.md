@@ -4,9 +4,11 @@ Take every content idea the user has thought of, however rough, and consolidate 
 
 **When it runs.** In Full mode, automatically right after Gate 3 in [Stage 3](stage-3-messaging.md) is confirmed; no extra prompt. In Read-only mode there are no questions or confirmations: run this stage directly on the ideas already in the ledger, mark every deliverable *inferred* (`inferred from E#`), and list open questions. It can also run alone later, whenever the user brings new ideas.
 
+Shared house rules live in [SKILL.md](../SKILL.md).
+
 ## 4.1 Idea dump
 
-Open with: "Now let's gather your content ideas. Dump everything you have thought of making: a raw list, a voice-note style stream, half sentences, titles, links, screenshots of notes, things you already made and want to revisit. Order and polish do not matter; I will sort it."
+Open with the idea dump invitation in `locales/<lang>/phrasing.md`: a numbered question with a recommendation, inviting every idea in any form (raw list, half sentences, titles, links, screenshots, things already made).
 
 Split the dump into single ideas in the user's own words; do not judge or merge yet.
 
@@ -22,7 +24,7 @@ If the user has no ideas yet, propose 5 to 8 starter ideas from the ledger, audi
 2. **Note candidate angles:** where an idea clearly belongs with others, note it; 4.3 decides the angles. Propose a new angle only when several ideas share a worry that no angle covers.
 3. **Map platform and format:** suggest where and how each idea lives (short post, newsletter essay, video, thread, carousel, podcast, tool), using the platform roles from [Stage 3](stage-3-messaging.md).
 4. **Flag:** ideas that do not fit the position or tone boundaries (say why, and offer a reframe); ideas missing proof; sensitive or off-limit topics the user named (park them without asking why).
-5. **Find gaps:** angles or audience worries with no ideas, platforms with nothing mapped, and ideas the user clearly has energy for.
+5. **Find gaps:** reader worries with no ideas and platforms with nothing mapped; note ideas the user clearly has energy for.
 
 **Deliverable:** deduped ideas with platform and format; flags; gaps. **Lands in:** `personal-branding/<name>-idea-backlog.md`; flags and gaps in one-pager section 9. **Acceptance:**
 - [ ] No two rows are the same piece; merges are noted.
@@ -33,7 +35,7 @@ If the user has no ideas yet, propose 5 to 8 starter ideas from the ledger, audi
 
 An angle is a repeatable way this person looks at one audience worry, backed by their record. Use decided angles; otherwise draft 4 to 6 from the audience's recurring worries, group into 2 or 3 content lines, and let the dumped ideas confirm or reshape them. Each angle maps to two things: the Stage 1 difference sentence (how this person helps differently) and one reader panic.
 
-| Content line | Angle | Shared panic (reader's words) | Difference it expresses (Stage 1) | Ideas in backlog | Why this person (E#) |
+| Content line | Angle | Shared panic (reader's words) | Difference it expresses (Stage 1) | Ideas (original wording) | Why this person (E#) |
 |---|---|---|---|---|---|
 
 Tests: one panic per angle in the reader's words; it traces to the difference sentence; it hosts many pieces; the person has proof or a real view.
@@ -43,7 +45,7 @@ Tests: one panic per angle in the reader's words; it traces to the difference se
 **Deliverable:** 4 to 6 angles in 2 or 3 content lines, each with one reader panic, and the umbrella narrative if chosen. **Lands in:** one-pager section 9. **Acceptance:**
 - [ ] Each angle names one panic in the reader's words.
 - [ ] Each angle maps to the Stage 1 difference sentence and an E#.
-- [ ] Each angle has at least one idea in the backlog, or is listed as a gap.
+- [ ] Each angle has at least one dumped idea, quoted in its original wording (I# numbers come in 4.4), or is listed as a gap.
 
 ## 4.4 Idea backlog
 
@@ -53,16 +55,18 @@ Save to `personal-branding/<name>-idea-backlog.md` unless told otherwise.
 |---|---|---|---|---|---|---|---|---|
 | I1 | | | | | high / med / low | idea | [date], dump 1 | flag or merge note |
 
-Status: idea, shortlisted, drafting, published, parked, dropped. Priority: can only be made now, ties to the core belief or paying ICP, and the user's own plan or energy (their plan wins). Show the backlog grouped by angle, then the flags and gaps in a few lines. The user sets the final priorities.
+Status: idea, shortlisted, drafting, published, parked, dropped. Priority: speaks to the 1.3 reader's worry, can only be made now, and the user has energy for it (their own plan wins). Show the backlog grouped by angle, then the flags and gaps in a few lines. The user sets the final priorities.
 
 **Append mode (later dumps).** Load the existing backlog first. Give new ideas the next IDs and the next dump number, merge them with existing ideas instead of restarting, keep earlier statuses and the user's decisions, and report only what changed: new ideas, merges, new or reshaped angles, new flags and gaps. Never delete an idea; mark it dropped.
 
 **Deliverable:** backlog table with IDs, angle, priority, status, and a summary (counts per angle, top priorities). **Lands in:** `personal-branding/<name>-idea-backlog.md`; top priorities in one-pager section 9. **Acceptance:**
 - [ ] Every dumped idea has a row with ID, angle, priority, status, and dump number.
-- [ ] Final priorities are the user's.
+- [ ] Final priorities are the user's (Full), or proposed and marked *inferred* (Read-only).
 - [ ] On a later dump, earlier rows and statuses are kept and only changes are reported.
 
 ## 4.5 Two-layer ICP
+
+The reader ICP's who and situation are copied from 1.3; this step adds worry, wants, and where they meet you.
 
 | | Reader ICP (primary) | Paying ICP (hypothesis) |
 |---|---|---|
@@ -89,10 +93,10 @@ Resonance (hooks voice the panic), then trust (evidence-based long-form), then d
 
 ### Monetization types
 
-| Type | What it is | Fits (audience stage or size) | Effort and energy |
+| Type | What it is | Fits (audience stage or size) | Hours and energy |
 |---|---|---|---|
-| Ads | Ad networks or placement ads, paid by views | Large, steady traffic | Low per piece; pays little until traffic is big |
-| Email (newsletter or sequences) | Paid tier or sales emails to your own list | Small but engaged list | Steady writing rhythm; you own the channel |
+| Ad-network ads | Network ads beside your posts or videos, paid by views | Large, steady traffic | Few hours per piece; pays little until traffic is big |
+| Paid newsletter or membership | Readers pay monthly or yearly for the letter, archive, or community | Small but engaged list | Steady writing hours; you own the channel |
 | Sponsorships | A brand pays to reach your readers | Clear niche, a few thousand engaged | Sales and fit checks; disclose each one to keep trust |
 | Online courses | A structured path to one result | Proven demand on one topic | Heavy to build, then launch cycles |
 | Digital products | Templates, guides, tools sold as files | Repeated "how do you do X" asks | Build once; light upkeep |
@@ -102,7 +106,7 @@ Resonance (hooks voice the panic), then trust (evidence-based long-form), then d
 
 **Hypotheses:** one line per content line on whether and how it could earn. They stay hypotheses until a rung's test passes.
 
-The person picks types from the table; each kept type becomes a rung with one row.
+The person picks types from the table (in Read-only mode, recommend types and mark them *inferred*); each kept type becomes a rung with one row.
 
 | Rung | Offer | Cheapest test | Pass bar | Timebox | Energy check |
 |---|---|---|---|---|---|
@@ -110,17 +114,17 @@ The person picks types from the table; each kept type becomes a rung with one ro
 **Energy check:** would you still want to do it weekly 6 months from now? Drop or redesign rungs that drain you. Set the pass bar before running the test, and prefer signals that cost the buyer something (pre-orders, deposits, booked calls).
 
 **Deliverable:** path to payment with desire levers, chosen monetization types, one hypothesis per content line, and the money rungs table. **Lands in:** one-pager section 11. **Acceptance:**
-- [ ] Each chosen type has one line on why it fits this audience now.
+- [ ] Each chosen type has one line on its fit, hours, and energy.
 - [ ] Every content line has a hypothesis.
 - [ ] Every rung has an offer, cheapest test, pass bar set before the test, timebox, and energy check.
 
 ## 4.7 First series and pieces
 
-For a long arc worth telling, plan a series from the backlog and ledger, same beats per episode; title each episode on its own. Then shortlist the first 3 to 5 pieces from high-priority rows. Shape each piece: (1) name the shared panic; (2) dig to the real stuck point, with evidence; (3) leave one open thread, no forced conclusion.
+A series is optional: plan one only for a long arc worth telling, same beats per episode, each episode titled on its own; otherwise write "Series: none". Then shortlist the first 3 to 5 pieces from high-priority rows. Shape each piece: (1) name the shared panic; (2) dig to the real stuck point, with evidence; (3) leave one open thread, no forced conclusion.
 
-**Deliverable:** series plan (if any) and the first 3 to 5 pieces. **Lands in:** one-pager section 9; their rows move to `shortlisted` in `personal-branding/<name>-idea-backlog.md`. **Acceptance:**
+**Deliverable:** series plan, or "none", and the first 3 to 5 pieces (required either way). **Lands in:** one-pager section 9; their rows move to `shortlisted` in `personal-branding/<name>-idea-backlog.md`. **Acceptance:**
 - [ ] Each first piece is a high-priority backlog row, cited by ID.
-- [ ] Each series episode has its own title and the same beats.
+- [ ] If a series exists, each episode has its own title and the same beats.
 
 ## Gate 4
 

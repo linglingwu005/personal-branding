@@ -21,7 +21,7 @@ Steps 3.1, 3.3, and 3.4.
 ### Core slogans
 | Block | [Language 1] | [Language 2] | Traces to |
 |---|---|---|---|
-| Identity line | [who you are, often the owned concept] | | [E# or Gate 2] |
+| Identity line | [who you are, often the owned concept] | | [E# (evidence number in the ledger) or Gate 2] |
 | What-you-do line | [the craft or field in a few words] | | |
 | What-you-give tagline | [what the reader gets from following] | | |
 | Newsletter or stance line (optional) | [home channel promise, or how the work is made] | | |
@@ -71,12 +71,12 @@ Steps 3.2 and 2.3 (proof).
 
 <!-- field: audience -->
 ## 5. Target audience
-Steps 1.2, 1.3, and 4.5.
+Steps 1.1, 1.2, 1.3, and 4.5.
 **Brand core:** [2 to 4 recurring traits or tensions with examples, and one sentence explaining what they enable together].
 
 Axis type: [subject / lens]. Example work: [title of the piece that shows it].
 
-| | Reader ICP (primary) | Paying ICP (hypothesis) |
+| | Reader ICP (ideal reader profile, primary) | Paying ICP (hypothesis) |
 |---|---|---|
 | Who | [role, stage, field] | [role that buys] |
 | Situation | [what is going on] | [problem blocking them] |
@@ -102,9 +102,9 @@ Step 2.5.
 <!-- field: reference_creators -->
 ## 8. Reference creators
 Step 1.4.
-| Creator | Main axis | Where they win | How you differ | What to borrow |
-|---|---|---|---|---|
-| [name] | [axis] | [honest win] | [your open axis] | [one thing] |
+| Creator | Main axis | Where they win | How you differ | What to borrow | Source |
+|---|---|---|---|---|---|
+| [name] | [axis] | [honest win] | [your open axis] | [one thing] | [URL of the compared piece] |
 
 Difference line: "Unlike [A], [B], [C], you [difference]."
 
@@ -128,10 +128,10 @@ Full backlog: `personal-branding/<name>-idea-backlog.md` ([n] ideas from [n] dum
 Status: idea, shortlisted, drafting, published, parked, dropped.
 
 - **Flags:** [ideas off-position or missing proof, with the reframe offered]
-- **Gaps:** [angles or worries with no ideas, platforms with nothing mapped]
+- **Gaps:** [reader worries with no ideas, platforms with nothing mapped]
 
 ### First series and first pieces
-- **Series:** [title]. Same beats per episode: [beats]. Episodes: [titles]
+- **Series:** [title, or none]. If a series exists: same beats per episode: [beats]. Episodes: [titles]
 - **First pieces:** [3 to 5 backlog IDs and titles]
 
 <!-- field: container -->
@@ -142,9 +142,9 @@ Step 2.6.
 <!-- field: monetization -->
 ## 11. Monetization and desirability
 Step 4.6.
-**Path to payment:** resonance [hooks that voice the panic], trust [evidence-based long-form], desire [what makes readers want this way of seeing], pay [the packaged offer]. Desire levers: [signature ritual / ongoing story / takeaway tools].
+**Path to payment and desire levers:** resonance [hooks that voice the panic], trust [evidence-based long-form], desire [what makes readers want this way of seeing], pay [the packaged offer]. Desire levers: [signature ritual / ongoing story / takeaway tools].
 
-**Types chosen:** [from ads, email (newsletter or sequences), sponsorships, online courses, digital products, coaching, consulting, or services; one line each on its fit, effort, and energy]
+**Types chosen:** [from ad-network ads, paid newsletter or membership, sponsorships, online courses, digital products, coaching, consulting, or services; one line each on its fit, hours, and energy]
 
 **Hypotheses:** [one line per content line]
 
@@ -159,6 +159,8 @@ Likes are not demand.
 Step 3.7.
 [Ready-to-use copy for one channel. State the reader’s current problem, how the brand impression shaped the editing choices, and the next action.]
 
+Before: "[one sentence]" After: "[the same sentence, edited]"
+
 <!-- field: evolution -->
 ## 13. Positioning over time
 Step 3.6.
@@ -171,4 +173,4 @@ Step 3.6.
 Step C.2.
 - [anything deferred]
 - **Execution backlog:** [execution-layer topics noted during the run, one line each, or none]
-- Full competitor map: v2.
+- [Only if the user asked for one:] Full competitor map: v2.
