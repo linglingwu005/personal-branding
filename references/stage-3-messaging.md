@@ -100,4 +100,4 @@ Then show how the brand impression shapes the copy: for each adjective from Gate
 
 The deliverables of 3.1 to 3.7: message hierarchy and key narrative, voice and POV, platform roles, core slogans and one-liner, bios with short bio and consistency verdict, past shifts and revisit trigger, priority asset.
 
-In Full mode, on confirmation, hand off straight to [Stage 4: content strategy](content-strategy.md) without asking whether to continue. In Read-only mode there is no confirmation: run Stage 4 directly and mark every deliverable *inferred*. The one-pager is assembled after Gate 4 (see Closing in [the skill instructions](../SKILL.md)).
+For a scoped Messaging request, stop after the requested output. In a full guided workflow, on confirmation, hand off straight to [Stage 4: content strategy](content-strategy.md) without asking whether to continue. In Read-only mode there is no confirmation: run Stage 4 directly and mark every deliverable *inferred*. The one-pager is assembled after Gate 4 (see Closing in [the skill instructions](../SKILL.md)).

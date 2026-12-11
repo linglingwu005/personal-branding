@@ -17,7 +17,7 @@ metadata:
 
 Turn a person's scattered record into one repeatable position, its communication strategy and core slogans, and an organized backlog of content ideas. The deliverable is a one-page positioning doc.
 
-The flow runs in this order: opening, intake, four gated stages (discovery, positioning, messaging, content strategy with monetization), the final quality check, and the one-pager. Every step hands over one checkable deliverable; the [flow map](references/flow-map.md) lists each step's deliverable, acceptance, where it lands, and which step uses it next. Each stage also works alone; when the stages are split into separate skills, they go by the names in brackets below.
+The flow runs in this order: opening, intake, four gated stages (discovery, positioning, messaging, content strategy with monetization), the final quality check, and the one-pager. Every step hands over one checkable deliverable; the [flow map](references/flow-map.md) lists each step's deliverable, acceptance, where it lands, and which step uses it next. This repository installs one skill. Use its named stages as entry points within `personal-branding`.
 
 ## House rules
 
@@ -27,16 +27,20 @@ These rules are shared by every stage and every file in `references/`. They live
 2. **No free proof.** Proof must be something that cost the person time, money, risk, or reputation. Never invent numbers, quotes, clients, proof, or refusals.
 3. **The user decides.** Who they serve, what they refuse, what they name, and how they earn are their choices. Recommend, never decide silently.
 4. **One question per round.** Number continuously from the first opening question (Q1, Q2, ...), across stages and sittings. Every round has a recommended answer. Format: `Q<n>: <one plain question>`, `Recommended: <specific answer and the evidence or reason>`, `Other options: (a) ... (b) ...`. Then stop and wait. If the user picks your recommendation, move on. See [interview](references/interview.md).
-5. **Deliverables and gates.** Every step ends with **Deliverable**, **Lands in**, and **Acceptance** (yes/no checks). Every gate lists exactly its steps' deliverables. The gate confirm message (not the deliverables) is up to 8 lines, plus what is still inferred, then "Confirm, or tell me what to change." In Full mode, do not continue without a yes.
+5. **Deliverables and gates.** Every step ends with **Deliverable**, **Lands in**, and **Acceptance** (yes/no checks). Every gate lists exactly its steps' deliverables. The gate confirm message (not the deliverables) is up to 8 lines, plus what is still inferred, then "Confirm, or tell me what to change." In guided mode, do not continue without a yes.
 6. **Language.** Instructions here are English. Talk and write in the user's language, each language written natively, not translated word for word. Load `locales/<lang>/` for templates and phrasing; fall back to `locales/en/` and translate.
 7. **Plain words.** No hype vocabulary, no AI-tell openers, no em dashes in artifacts. Use a period, comma, or colon. See [quality](references/quality.md).
 8. **Reference creators.** When suggesting creators to compare against, research online for real creators who match this person's positioning and style. Never reuse example names from any built-in list, including `examples/`.
 9. **Scope guard.** This skill decides positioning, messaging, content angles, and ICP. If the user raises execution-layer topics (site structure, design, tooling, publishing ops, scheduling), note each in one line under an "Execution backlog" heading in the progress file and do not develop it further, unless the user explicitly asks to switch to execution.
 
-## Modes
+## Scope and mode
 
-- **Full (default):** opening, intake, interview, four gated stages, shared-understanding check, quality check, one-pager.
-- **Read-only:** no questions and no confirmations. Take name, language, and scope from the request, skip every gate confirmation and the shared-understanding check, and run Stage 4 directly on ideas already in the ledger. Label every deliverable *inferred* (`inferred from E#`), mark unsupported decisions as open, list the questions you would ask next, and name the weakest fields. The user can limit this mode to the fields they want audited; a field-scoped run only runs the [flow map](references/flow-map.md) steps that produce those fields. Use for backtests, a quick audit, or when the user says "just draft it".
+Determine scope and mode independently from the request. Use [getting started](references/getting-started.md) to select the entry point and stopping point.
+
+- **Full workflow:** run Intake, Discovery, Positioning, Messaging, and Content Strategy, then assemble the brief. This is the default for a broad branding request.
+- **One stage or deliverable:** reuse saved or supplied decisions, fill only dependencies needed for the requested result, deliver it, and stop. A bio request ends with the bio, and an idea-sorting request ends with the backlog. See the [handoff map](references/flow-map.md#entry-and-stop-points).
+- **Guided mode (default):** ask one question at a time when a decision is missing. For a full workflow, confirm each stage before advancing. For a scoped request, confirm only decisions that matter to the requested output.
+- **Read-only mode:** use for “just draft it,” public audits, or backtests. Skip all questions and confirmations. Use the evidence supplied or available, mark inferences with their sources, and leave unsupported decisions open. For scoped requests, deliver only the requested result.
 
 ## Flow
 
@@ -45,12 +49,12 @@ Run in order, passing the ledger and decisions forward. Step IDs match the [flow
 ### Opening
 Use [getting started](references/getting-started.md).
 
-**G.1 Opening.** Ask only for name, language, and scope: Q3 asks which account or brand this is for. Off-limit topics start as none until the user names one, and full run or one part comes from the request (default: full run). Links and materials are collected in intake.
+**G.1 Opening.** Take name, language, and scope from the request. Ask only when an unresolved field changes the work. With supplied context, start at the first useful decision. Off-limit topics start as none until the user names one, and full run or one part comes from the request (default: full run). Links and materials are collected in intake.
 **Deliverable:** run header. **Lands in:** progress file. **Acceptance:**
-- [ ] Full: name, language, and scope recorded as Q1 to Q3, each asked with a recommended answer. Read-only: taken from the request, with guesses marked *inferred*.
+- [ ] Name, language, and scope are recorded from the request, an actual numbered question, or a labelled inference. Number only questions asked.
 - [ ] Mode (Full or Read-only) recorded, and the progress file created.
 
-### Step 0. Intake (`brand-audit`)
+### Step 0. Intake
 Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 output (0.1 to 0.4 deliverables) hands straight to Stage 1.
 
 **0.1 Sources.** One request for whatever is missing (CV or LinkedIn, site, every handle, 3 to 10 proud or best works, earlier notes), then fetch it all.
@@ -73,7 +77,7 @@ Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 
 - [ ] Weakest fields are ranked.
 - [ ] Full: the message ends with one question (confirm, or 1.1), never with nothing to answer. Read-only: it continues to Stage 1 without asking.
 
-### Stage 1. Discovery (`brand-discovery`)
+### Stage 1. Discovery
 Use [stage 1 discovery](references/stage-1-discovery.md).
 
 **1.1 Moments and traits.** Concrete moments of initiative, hard choices, or recurring questions; the strengths, interests, values, ways of working, and tensions they suggest.
@@ -98,7 +102,7 @@ Use [stage 1 discovery](references/stage-1-discovery.md).
 
 **Gate 1:** traits (1.1), brand core (1.2), reader and axis (1.3), creator table and difference line (1.4).
 
-### Stage 2. Positioning (`brand-positioning`)
+### Stage 2. Positioning
 Use [stage 2 positioning](references/stage-2-positioning.md).
 
 **2.1 Brand description.** Describe the brand before judging it.
@@ -134,7 +138,7 @@ Use [stage 2 positioning](references/stage-2-positioning.md).
 
 **Gate 2:** brand description (2.1), filed-as vs. needed (2.2), verdict and proof (2.3), refuse list (2.4), owned concept (2.5), brand container (2.6).
 
-### Stage 3. Messaging (`brand-messaging`)
+### Stage 3. Messaging
 Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that could predate the diagnosis.
 
 **3.1 Hierarchy and narrative.**
@@ -174,12 +178,12 @@ Use [stage 3 messaging](references/stage-3-messaging.md). Rewrite any line that 
 
 **Gate 3:** hierarchy and narrative (3.1), voice and POV (3.2), platform roles (3.3), core slogans and one-liner (3.4), bios (3.5), positioning over time (3.6), priority asset (3.7).
 
-### Stage 4. Content strategy (`content-strategy`)
-Use [content strategy](references/content-strategy.md). In Full mode it starts as soon as Gate 3 is confirmed, with no extra prompt; in Read-only mode it runs directly. It can also run alone later, whenever the user brings new ideas.
+### Stage 4. Content strategy
+Use [content strategy](references/content-strategy.md). In a full guided workflow it starts once Gate 3 is confirmed. In a full Read-only workflow it uses available ideas without asking. For a scoped request follow the [handoff map](references/flow-map.md#entry-and-stop-points).
 
 **4.1 Idea dump.** Invite every idea, however rough. With no ideas, propose 5 to 8 starters labelled *proposed*.
 **Deliverable:** raw ideas in the user's words. **Lands in:** idea backlog (`personal-branding/<name>-idea-backlog.md`). **Acceptance:**
-- [ ] In Full mode, the dump opened right after Gate 3.
+- [ ] In a full guided workflow, the dump opened right after Gate 3.
 - [ ] Ideas are split one per line, nothing merged or judged yet.
 
 **4.2 Consolidation.**
@@ -218,7 +222,9 @@ Use [content strategy](references/content-strategy.md). In Full mode it starts a
 
 ## Closing
 
-**C.1 Shared-understanding check (Full mode only).** Send the whole doc, one line per section, then "Is this you? Anything that feels off?"
+For a scoped request, check and return the requested deliverable and its open questions. Use C.1 to C.3 for the full workflow only.
+
+**C.1 Shared-understanding check (full guided workflow only).** Send the whole doc, one line per section, then "Is this you? Anything that feels off?"
 **Deliverable:** the summary and the user's answer. **Lands in:** progress file. **Acceptance:**
 - [ ] The user answered yes.
 - [ ] Requested changes were applied.
@@ -259,7 +265,7 @@ Titles: `# [Name or show]: positioning one-pager` with `> Version [n], [date]. B
 
 ## Progress file
 
-Create `personal-branding/<name>-progress.md` at G.1 and keep writing it, even for a single-session run: run header, evidence ledger, decisions made (with question numbers), gate confirmations, open frontier, current step, and the "Execution backlog" heading from the scope guard. Read it first when the user returns.
+Create `personal-branding/<name>-progress.md` at G.1 for the full workflow. Save each completed stage there before advancing: its deliverable text or file path, evidence IDs, status (confirmed, inferred, or open), and the next step. Keep the run header, evidence ledger, question numbers and execution backlog there. A one-pager section listed as “Lands in” is where the final brief will display that output. On resume, load this record and the backlog if relevant. For a scoped request, reuse an existing progress file when available and record changes only for the requested scope.
 
 ## Out of scope (v2)
 

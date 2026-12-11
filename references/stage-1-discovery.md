@@ -1,6 +1,6 @@
 # Stage 1. Discovery
 
-Find the recurring strengths, interests, values, and ways of working behind a person's choices, form a brand core, and connect it to a reader it would help. Runs alone as `brand-discovery`. Input: the evidence ledger from `brand-audit` ([intake](intake.md); run it first if there is none). Output: Gate 1. Step IDs match the [flow map](flow-map.md).
+Find the recurring strengths, interests, values, and ways of working behind a person's choices, form a brand core, and connect it to a reader it would help. It can run on its own within `personal-branding`. Input: the evidence ledger from Intake ([intake](intake.md); run it first if there is none). Output: Gate 1. Step IDs match the [flow map](flow-map.md).
 
 In Read-only mode, ask nothing: describe visible patterns, label inferences `inferred from E#`, leave private motives open, and list the questions you would ask.
 
@@ -8,7 +8,7 @@ Shared house rules live in [SKILL.md](../SKILL.md). Ask only at the frontier and
 
 ## 1.1 Moments and traits
 
-1. Collect real moments: a choice they made, a task people turn to them for, a skill they practise voluntarily, a project that joined two interests. In Full mode, if material is sparse, ask for one concrete episode. Audience size and publishing history are optional.
+1. Collect real moments: a choice they made, a task people turn to them for, a skill they practise voluntarily, a project that joined two interests. In guided mode, if material is sparse, ask for one concrete episode. Audience size and publishing history are optional.
 2. Separate what happened from what it suggests. Record the action, a possible strength, interest, value, or way of working, and another plausible reading. Look for the pattern in a second context before calling it recurring.
 
 Starter question (asked at 0.4 when no decision needs confirming):
@@ -66,4 +66,4 @@ Research online for two or three real creators a reader might turn to for the sa
 - 1.3 Reader, situation, axis type, example piece
 - 1.4 Creator table and difference line
 
-Then hand off to `brand-positioning` ([Stage 2](stage-2-positioning.md)).
+In a full workflow, hand off to [Positioning](stage-2-positioning.md). Stop here for a Discovery request.

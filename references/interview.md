@@ -8,7 +8,7 @@ Default order. Skip any node the evidence already settled; note it as "settled b
 
 ```
 Opening
-  G.1 Name, language, account or brand in scope (Q1 to Q3, one question each)
+  G.1 Name, language, account or brand in scope (ask only where needed)
 Step 0  Intake
   0.1 Sources (one request for whatever is missing)
   0.4 Hand-off (summary, then one question: confirm decisions already made, or the 1.1 question)
@@ -41,7 +41,7 @@ Stage 4  Content strategy
   4.6 Monetization (types, hypotheses, money rungs with energy check)
   4.7 First series and first pieces
 Closing
-  C.1 Shared-understanding check (Full mode only)
+  C.1 Shared-understanding check (full guided workflow only)
 ```
 
 Steps 0.2, 0.3, C.2, and C.3 are your work, not questions. The frontier is the set of open nodes whose parents are resolved. Ask only at the frontier.
@@ -56,7 +56,7 @@ Each round is one message containing exactly:
 4. Optionally `Other options: (a) ... (b) ...`, each one line.
 5. Stop. Wait for the reply.
 
-Number questions continuously from Q1 in the opening, through intake and every stage, even across sittings. The intake request (0.1) and the idea dump (4.1) take the next number like any other round.
+Number actual questions continuously from Q1, including across sittings. The intake request (0.1) and the idea dump (4.1) take the next number like any other round.
 
 ## Rules
 
@@ -77,12 +77,12 @@ At the end of each stage, send a gate message instead of a question:
 - anything still `inferred`
 - "Confirm, or tell me what to change."
 
-In Full mode, do not start the next stage until the user confirms. Once Gate 3 is confirmed, start Stage 4 right away without asking whether to continue: its first round invites the idea dump.
+In a full guided workflow, confirm each gate before continuing. After Gate 3, proceed to Stage 4. In a scoped run, stop after the requested output and any applicable confirmation.
 
 ## Stopping rule
 
-Stop asking when the frontier is empty: every node is `evidence`, `decided`, or explicitly `deferred` by the user. In Full mode, send the shared-understanding check (C.1): the whole doc in summary (one line per section) and "Is this you? Anything that feels off?" Then run the final checklist in [quality](quality.md) (C.2) and write the one-pager (C.3) only after a yes.
+Stop asking when the frontier is empty: every node is `evidence`, `decided`, or explicitly `deferred` by the user. In a full guided workflow, send the shared-understanding check (C.1): the whole doc in summary (one line per section) and "Is this you? Anything that feels off?" Then run the final checklist in [quality](quality.md) (C.2) and write the one-pager (C.3) only after a yes.
 
 ## Read-only mode
 
-No questions and no confirmations: skip every gate confirmation and C.1. For each node, take the decision the evidence best supports, label it `inferred from E#`, and list the question you would have asked as `Open question`. Run Stage 4 directly on ideas already in the ledger or backlog, labelling any starter ideas *proposed*. Then run C.2 and write C.3. Read-only output must still name its weakest fields.
+No questions and no confirmations: skip every gate confirmation and C.1. For each node, take the decision the evidence best supports, label it `inferred from E#`, and list the question you would have asked as `Open question`. Run Stage 4 directly on ideas already in the ledger or backlog, labelling any starter ideas *proposed*. For a full workflow, run C.2 and write C.3. For a scoped run, return the requested output only. Read-only output must still name its weakest fields.

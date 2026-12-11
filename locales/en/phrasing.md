@@ -4,11 +4,11 @@
 Ask one at a time, each with a recommendation. Links and files come later, in the intake request.
 
 ```
-Q1: What should I call you?
+Q<n>: What should I call you?
 Recommended: [name from the request or profile].
-Q2: Which language should we work in?
+Q<n>: Which language should we work in?
 Recommended: [the language you wrote in]. The one-liner is always written in two languages (for English output, the second is Traditional Chinese). Other options: (a) [second language] (b) both languages for the whole run.
-Q3: Which account or brand is this work for?
+Q<n>: Which account or brand is this work for?
 Recommended: [main account]. Other options: (a) [second account] (b) both, with [main account] leading.
 ```
 

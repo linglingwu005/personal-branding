@@ -1,19 +1,19 @@
 # Step 0. Intake (brand audit)
 
-Read what already exists about a person, build an evidence ledger, and flag where their platforms disagree. It needs no interview, so it also runs alone as `brand-audit`. As Step 0 of the full flow, the goal is to arrive at the first Discovery question already knowing everything that is public or written down, so the user only spends time on what only they can answer.
+Read what already exists about a person, build an evidence ledger, and flag where their platforms disagree. It can run on its own within `personal-branding`. As Step 0 of the full flow, the goal is to arrive at the first Discovery question already knowing everything that is public or written down, so the user only spends time on what only they can answer.
 
 Shared house rules live in [SKILL.md](../SKILL.md).
 
 ## Modes
 
-- **Read-only:** no questions, no gates. Work from available evidence. Label each inference `inferred from E#` and mark unsupported decisions as open. As a standalone audit (`brand-audit`), stop after intake with the questions you would ask next and the weakest fields; the user may limit it to the fields they want audited. As part of a Read-only full run, continue after 0.4 (see 0.4).
+- **Read-only:** no questions, no gates. Work from available evidence. Label each inference `inferred from E#` and mark unsupported decisions as open. When only an audit was requested, stop after intake with the questions you would ask next and the weakest fields; the user may limit it to the fields they want audited. As part of a Read-only full run, continue after 0.4 (see 0.4).
 - **Full (as Step 0):** same reading, with one request for missing materials. The 0.4 hand-off message ends with exactly one numbered question (see 0.4).
 
 ## 0.1 Sources
 
 Start from what you already have: the run header from G.1 in [getting started](getting-started.md) and anything the user has pasted or attached. If a context dump is pasted, extract it silently. Never re-ask a name, language, scope, or anything a dump already answers.
 
-In Full mode, ask once, as the next numbered question, for what is still missing: CV or LinkedIn URL; site, portfolio, newsletter, or blog URLs; every platform handle (IG, Threads, X, YouTube, TikTok, LinkedIn, Substack, podcast, others); 3 to 10 works they are proud of or that performed best; earlier positioning notes, about pages, or decks; numbers they are happy to share (optional). Offer to read public pages yourself.
+In guided mode, ask once, as the next numbered question, for what is still missing: CV or LinkedIn URL; site, portfolio, newsletter, or blog URLs; every platform handle (IG, Threads, X, YouTube, TikTok, LinkedIn, Substack, podcast, others); 3 to 10 works they are proud of or that performed best; earlier positioning notes, about pages, or decks; numbers they are happy to share (optional). Offer to read public pages yourself.
 
 Suggested wording, as a numbered round with a recommendation: the intake message in `locales/<lang>/phrasing.md`.
 
@@ -28,7 +28,7 @@ Suggested wording, as a numbered round with a recommendation: the intake message
 
 - Fetch every URL. For each platform record: bio verbatim, display name, link in bio, follower count, posting cadence from the last 10 posts.
 - Read key works in full, not titles. Note which ones the person calls foundational.
-- If a page is inaccessible, mark it missing. In Full mode ask for a pasted excerpt only if the gap matters; this is the only second ask allowed after 0.1.
+- If a page is inaccessible, mark it missing. In guided mode ask for a pasted excerpt only if the gap matters; this is the only second ask allowed after 0.1.
 - Date every item. Old bios are evidence of past positions, not the current one.
 - If the person has no public brand yet, start from projects, actions, and choices. Record platforms and bios as "not yet" and mark that evidence weak; this is not a failure.
 
@@ -67,7 +67,7 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 
 Summarise in a few lines: sources used, the strongest patterns, inconsistencies found, the weakest fields, and the missing detail most likely to change your reading. Treat early interpretations as tentative.
 
-- In Full mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]." Then end the message with exactly one numbered question, so the turn never ends with nothing to answer:
+- In guided mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]." Then end the message with exactly one numbered question, so the turn never ends with nothing to answer:
   - If decisions were already made (prices, refusals, a show name), ask one confirm question that lists them, with "keep them as decided" as the recommendation, and stop.
   - If there are none, do not stop: ask the [1.1](stage-1-discovery.md) moments question in the same message.
 - In Read-only mode, return the ledger, the drift table, and the open questions. As a standalone audit, stop here. In a Read-only full run, continue through Stage 1 to C.3 without asking; draft positioning only after the 1.2 brand core exists.

@@ -1,6 +1,6 @@
 # Stage 2. Positioning
 
-Turn the brand core into one position a stranger can repeat, then test it, back it with proof, price it in refusals, and name it. Runs alone as `brand-positioning`. Adapted from positioning-with-ekram (soheilmomeniii/positioning-with-ekram), narrowed from company positioning to one person. Input: Gate 1 from `brand-discovery` ([Stage 1](stage-1-discovery.md)) and the ledger. Output: Gate 2. Step IDs match the [flow map](flow-map.md). In Read-only mode, ask nothing: label `inferred from E#` and list open questions.
+Turn the brand core into one position a stranger can repeat, then test it, back it with proof, price it in refusals, and name it. It can run on its own within `personal-branding`. Adapted from positioning-with-ekram (soheilmomeniii/positioning-with-ekram), narrowed from company positioning to one person. Input: Gate 1 from Discovery ([Stage 1](stage-1-discovery.md)) and the ledger. Output: Gate 2. Step IDs match the [flow map](flow-map.md). In Read-only mode, ask nothing: label `inferred from E#` and list open questions.
 
 Shared house rules live in [SKILL.md](../SKILL.md).
 
@@ -107,4 +107,4 @@ One named idea readers repeat. Look for: a phrase in 3 or more works or bios; a 
 - 2.5 Owned concept
 - 2.6 Container choice
 
-Then hand off to `brand-messaging` ([Stage 3](stage-3-messaging.md)).
+In a full workflow, hand off to [Messaging](stage-3-messaging.md). Stop here for a Positioning request.

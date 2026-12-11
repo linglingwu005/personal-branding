@@ -2,13 +2,13 @@
 
 Take every content idea the user has thought of, however rough, and consolidate it into an idea backlog tied to the position and the audience's worries, with content angles, the reader and paying ICP, money rungs, the first pieces, and an optional series. Input: Gates 1 to 3 and the ledger (or a position the user supplies). Step IDs match the [flow map](flow-map.md). Output: Gate 4, which fills one-pager sections 5, 9 and 11, and a backlog file the user keeps adding to.
 
-**When it runs.** In Full mode, automatically right after Gate 3 in [Stage 3](stage-3-messaging.md) is confirmed; no extra prompt. In Read-only mode there are no questions or confirmations: run this stage directly on the ideas already in the ledger, mark every deliverable *inferred* (`inferred from E#`), and list open questions. It can also run alone later, whenever the user brings new ideas.
+**When it runs.** In a full guided workflow, start right after Gate 3 in [Stage 3](stage-3-messaging.md) is confirmed; no extra prompt. In Read-only mode there are no questions or confirmations: run this stage directly on the ideas already in the ledger, mark every deliverable *inferred* (`inferred from E#`), and list open questions. For a scoped idea-sorting request, do 4.1, 4.2, and 4.4, grouping by provisional angle where useful. Use a supplied position, keep missing platform or audience data open, and stop after delivering the backlog. Add 4.3 and 4.5–4.7 only where needed for what the user asked for.
 
 Shared house rules live in [SKILL.md](../SKILL.md).
 
 ## 4.1 Idea dump
 
-In Read-only mode, ask nothing: take the ideas already in the ledger. In Full mode, open with the idea dump invitation in `locales/<lang>/phrasing.md`: a numbered question with a recommendation, inviting every idea in any form (raw list, half sentences, titles, links, screenshots, things already made).
+In Read-only mode, ask nothing: take the ideas already in the ledger. In guided mode, if no ideas were supplied, use the idea dump invitation in `locales/<lang>/phrasing.md`: a numbered question with a recommendation, inviting every idea in any form (raw list, half sentences, titles, links, screenshots, things already made).
 
 Split the dump into single ideas in the user's own words; do not judge or merge yet.
 
@@ -22,7 +22,7 @@ If the user has no ideas yet, propose 5 to 8 starter ideas from the ledger, audi
 
 1. **Dedupe:** merge ideas that are the same piece; note near-duplicates as variants or a series.
 2. **Note candidate angles:** where an idea clearly belongs with others, note it; 4.3 decides the angles. Propose a new angle only when several ideas share a worry that no angle covers.
-3. **Map platform and format:** suggest where and how each idea lives (short post, newsletter essay, video, thread, carousel, podcast, tool), using the platform roles from [Stage 3](stage-3-messaging.md).
+3. **Map platform and format:** suggest where and how each idea lives (short post, newsletter essay, video, thread, carousel, podcast, tool), using the platform roles from [Stage 3](stage-3-messaging.md) if available. Mark an unconfirmed platform or format as proposed or open.
 4. **Flag:** ideas that do not fit the position or tone boundaries (say why, and offer a reframe); ideas missing proof; sensitive or off-limit topics the user named (park them without asking why).
 5. **Find gaps:** reader worries with no ideas and platforms with nothing mapped; note ideas the user clearly has energy for.
 
@@ -60,7 +60,7 @@ Status: idea, shortlisted, drafting, published, parked, dropped. Priority: speak
 **Append mode (later dumps).** Load the existing backlog first. Give new ideas the next IDs and the next dump number, merge them with existing ideas instead of restarting, keep earlier statuses and the user's decisions, and report only what changed: new ideas, merges, new or reshaped angles, new flags and gaps. Never delete an idea; mark it dropped.
 
 **Deliverable:** backlog table with IDs, angle, priority, status, and a summary (counts per angle, top priorities). **Lands in:** `personal-branding/<name>-idea-backlog.md`; top priorities in one-pager section 9. **Acceptance:**
-- [ ] Every dumped idea has a row with ID, angle, priority, status, and dump number.
+- [ ] Every original idea remains traceable to a row or a merge note. Each row has an ID, priority, status, and dump number. An angle can stay provisional or open in a scoped run.
 - [ ] Final priorities are the user's (Full), or proposed and marked *inferred* (Read-only).
 - [ ] On a later dump, earlier rows and statuses are kept and only changes are reported.
 
@@ -130,4 +130,4 @@ A series is optional: plan one only for a long arc worth telling, same beats per
 
 The deliverables of 4.1 to 4.7: idea dump; consolidation with flags and gaps; content angles in content lines; idea backlog with top priorities; two-layer ICP with reach audience; monetization (path to payment, chosen monetization types, a hypothesis per content line, money rungs with energy check); first series and pieces.
 
-In Full mode, confirm, then return to [the skill instructions](../SKILL.md) for the closing. In Read-only mode, mark them *inferred* and go straight to the closing.
+For a scoped run, return the requested output and stop. For the full workflow, confirm in guided mode, then return to [the skill instructions](../SKILL.md) for the closing. In Read-only mode, mark them *inferred* and go straight to the closing.

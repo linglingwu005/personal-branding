@@ -8,7 +8,7 @@ Bring a few projects you’ve worked on and decisions you’ve made. This Agent 
 
 ## How it works
 
-The agent first asks three things: what to call you, which language to use, and what is in scope, and saves them as the run header. Then, in intake, it reads what you share and what it can find publicly, records each fact in an evidence ledger, and flags where your profiles disagree; this Step 0 output needs no confirmation. Then it runs four stages, each closed by a gate where you confirm or change what was decided.
+The agent starts with the work you share and uses any name, language, and scope you’ve already given. Then, in intake, it reads what you share and what it can find publicly, records each fact in an evidence ledger, and flags where your profiles disagree; this Step 0 output needs no confirmation. Then it runs four stages, each closed by a gate where you confirm or change what was decided.
 
 1. **Discovery.** Look for strengths, interests, and habits that recur across your work. Put them together into a brand core, then use it to choose who you want to reach, whether you lead with a subject or a lens, and how you differ from nearby creators.
 2. **Positioning.** Decide how you want people to describe your work when they recommend it. Pin down the promise you can support, what you’re willing to turn down to keep it, the one concept you want to own, and which name leads.
@@ -17,7 +17,7 @@ The agent first asks three things: what to call you, which language to use, and 
 
 To close, the agent sums up the whole brief one line per section, runs a final quality check, and writes the one-pager. Every step has a deliverable you can check and a place it lands: a section of the brief, or, for the opening, intake, and early discovery work, the progress file or the idea backlog. [Flow map](references/flow-map.md)
 
-In the guided interview, the agent recommends an answer, asks one decision question at a time, and pauses for confirmation at the end of each stage. Say **“just draft it”** for a first pass that marks inferences and leaves open questions for later. Each stage also works alone, for example a quick bio audit or sorting a new batch of ideas. [Getting started](references/getting-started.md)
+In the guided interview, the agent recommends an answer, asks one decision question at a time, and pauses for confirmation at the end of each stage. Say **“just draft it”** for a first pass that marks inferences and leaves open questions for later. Use the same skill for a single stage or deliverable. Try “Only do Discovery” or “Use this position to sort my content ideas into a backlog.” The agent stops after the result you ask for. [Getting started](references/getting-started.md)
 
 The brief follows your language and includes a one-liner in two languages. Specify a pair if you have one in mind. [English template](locales/en/one-pager.md) · [Traditional Chinese template](locales/zh-TW/one-pager.md)
 
@@ -66,6 +66,10 @@ cp -R personal-branding "$HOME/.claude/skills/"
 Start a new session and type `/personal-branding` followed by your request. For a project-only install, put the folder under `.claude/skills/` in the project. [Claude Code skill documentation](https://code.claude.com/docs/en/skills#choose-where-skills-load)
 
 Both clients can select the skill when the request matches its description. To try it, share a résumé, work sample, or a few stories about what you did and why. A link or pasted excerpt works.
+
+### Grok Bot
+
+A public `personal-branding-bot` template is planned as another way to use this workflow. Once published, you’ll be able to add a copy from Grok Bot and start with your own work. This repository is the source for the template’s workflow and language files.
 
 ## Case studies and evaluation
 

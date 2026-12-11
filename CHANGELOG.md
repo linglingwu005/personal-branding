@@ -2,7 +2,7 @@
 
 ## 1.2.0 (2026-12-11)
 
-Seven-skill split: `getting-started` opens a run, `personal-branding` orchestrates `brand-audit`, `brand-discovery`, `brand-positioning`, `brand-messaging`, and `content-strategy`, and each also runs alone.
+One installable skill with independently selectable stages and scoped outputs. Stage handoffs preserve the output, evidence, and decision status across sessions.
 - One flow, in order: opening (G.1), intake (0.1 to 0.4), four gated stages (discovery, positioning, messaging, content strategy with monetization), shared-understanding check (C.1), final quality check (C.2), and the one-pager (C.3).
 - Every step ends with a **Deliverable**, where it **Lands in** (a one-pager section, the progress file, or the idea backlog), and yes/no **Acceptance** checks. Every gate lists exactly its steps' deliverables. Add `references/flow-map.md`: each step's deliverable, acceptance, landing spot, and consumer, plus every one-pager field mapped to its producing step.
 - The opening asks only name, language, and scope; links go to intake. Questions are numbered continuously from Q1, and every round has a recommended answer.

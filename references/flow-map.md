@@ -4,7 +4,7 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 
 | Step | Deliverable | Acceptance (short) | Lands in | Consumed by |
 |---|---|---|---|---|
-| **G.1** Opening ([getting started](getting-started.md)) | Run header: name, language, scope (account or brand; off-limit topics, none until named; full run or one part, from the request), mode | Full: three single questions, each with a recommendation; Read-only: none asked; mode set | Progress | all steps (language, scope); 0.1 |
+| **G.1** Opening ([getting started](getting-started.md)) | Run header: name, language, scope (account or brand; off-limit topics, none until named; full run or one part, from the request), mode | Ask only about missing decisions; Read-only asks none; mode set | Progress | all steps (language, scope); 0.1 |
 | **0.1** Sources ([intake](intake.md)) | Source list: every URL, handle, file, and work, fetched or marked missing | one request only; each source dated | Progress | 0.2 |
 | **0.2** Evidence ledger | Ledger rows E1... with source, date, cost, type | every row has a source; proof rows name a cost | Progress | every later step; C.2 |
 | **0.3** Bio drift and patterns | Drift table per platform; repeated words, costly thread, energy signal, decisions already made | each contradiction cites two rows | Progress | 2.2, 2.5 (repeated words), 3.5, 4.3 (content-line candidates) |
@@ -42,7 +42,19 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 | **C.2** Final quality check ([quality](quality.md)) | Checklist result; open questions (deferred items, failures marked open, execution backlog) | every check passed or marked open | Open questions | C.3 |
 | **C.3** One-pager | `personal-branding/<name>-positioning.md` | sections 1 to 13 and open questions in order; confirmed decisions only, readings marked *inferred* | the file itself | the user |
 
-A field-scoped run (Read-only, limited to some fields) only runs the steps that produce those fields in the table below. In Read-only mode there are no questions or confirmations: G.1 takes name, language, and scope from the request, 0.1 asks for nothing, gates and C.1 are skipped, Stage 4 runs directly on ideas already in the ledger, and every deliverable is marked *inferred*, with the questions you would have asked carried into C.2.
+## Entry and stop points
+
+“Lands in” identifies the destination in the final brief. During the run, save completed handoffs in the progress file with their text or file path, sources, status, and next step. Use the evidence and decisions already supplied before asking for missing inputs.
+
+| Request | Minimum input | Handoff and stopping point |
+|---|---|---|
+| Intake / audit | Profiles, work, or stories supplied or available | Evidence ledger, bio drift where applicable, and gaps. Stop after the audit summary in a scoped run. |
+| Discovery | Concrete moments from work or life | Evidence-backed traits, brand core, and a proposed reader. Stop after returning Discovery in a scoped run. |
+| Positioning | Brand core or supplied position, reader situation, and relevant proof | Promise, difference, and supported claims. Leave an owned concept or trade-off open if evidence or a decision is missing. |
+| Messaging / one bio | Position and any proof used in copy. For one bio, use the named platform or ask in guided mode if needed. | Return the requested copy. A single bio needs a core message and applicable platform constraints. Skip other bios, slogan sets, and channels unless requested. |
+| Content Strategy / sort ideas | Existing ideas and enough context to judge fit. A supplied position is enough to begin. | Return a deduped backlog with useful groupings and priorities. Treat missing reader, channel, and angle decisions as provisional. Only extend into paying audiences, monetization, or series when in scope. |
+
+For scoped requests, skip the full-workflow closing and return the requested output with any open decisions. For a full run, proceed through successive stages and assemble the brief. Read-only skips questions and confirmations in either scope.
 
 ## One-pager fields by producing step
 
