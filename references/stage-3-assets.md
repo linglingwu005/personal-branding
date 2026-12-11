@@ -1,105 +1,58 @@
-# Stage 3. Assets: messaging, voice, pillars, money
+# Stage 3. Messaging: communication strategy, core slogans, bios
 
-Adapted from the personal-brand skill in arnabbagxd/Brand-building-skills (brand statement, POV, voice, pillars, bios), with the one-liner formula from StoryBrand (via wondelai/skills). The 90-day launch plan is intentionally dropped.
+Adapted from the personal-brand skill in arnabbagxd/Brand-building-skills (brand statement, POV, voice, bios), with the one-liner formula from StoryBrand (via wondelai/skills). The 90-day launch plan is intentionally dropped.
 
-Everything here is assembled from Stages 1 and 2. If a line could have been written before the diagnosis, rewrite it.
+Turn the confirmed position into (A) the brand's communication strategy: what it says, in what order, how it sounds, and what each platform says; and (B) a few core slogans built as short blocks, which (C) fill the unified bio table. Then assemble the one-pager. Input: Gate 2 and the ledger. Rewrite any line that could predate the diagnosis. In Read-only mode, ask nothing: return drafts with sources and open questions.
 
-## Use the positioning to make editorial choices
+## Part A. Communication strategy
 
-Carry the category, reader promise, method, and brand impression into the assets. For each primary asset, state the reader's immediate question, the part of the promise it answers, and the next action it earns. Show a complete example for at least one priority channel. Label proposed copy separately from observed copy.
+**A1. Message hierarchy.** What the reader meets first, second, third:
 
-## 1. Persona
+| Level | Message (one sentence) | E# | Reader asks |
+|---|---|---|---|
+| 1. Core message | what every platform should leave behind | | what is this? |
+| 2. Support | what they do, and how | | why listen to them? |
+| 3. Give | what the reader gets, and how often | | what is in it for me? |
+| 4. Call to action | the one owned channel or offer | | what next? |
 
-### Proof
-List 3 to 5 proof points from the ledger, strongest first. Each: what happened, the cost, the source. These are the only facts bios may use.
+Draw it from Gate 2 (needed sentence, owned concept, promise). Bios cite only 3 to 5 ledger facts, strongest first (what happened, the cost, the source).
 
-### Tone of voice
-- **Three words** for how they sound at their best (e.g. dry, exact, warm).
-- **Never sounds like:** three things that are off-brand (e.g. hustle-guru, corporate, falsely humble).
-- **Style dials** (pick a side for each): long or short form; stories or frameworks; data or belief; formal or conversational; first person or reader-centred; serious or wry.
-- **Relationship to the reader:** peer, guide a few steps ahead, analyst, coach, companion. This sets every other dial.
-- Turn each voice word into an editing rule. Specify how it changes the opening, sentence structure, level of challenge, or kind of evidence used. Include a before/after edit of the same idea and state what changed. Carry over any boundaries from Stage 2, such as how hard to push a reader without promising a guaranteed outcome.
+**A2. Key narrative.** A few sentences a reader could retell: where this person came from, what they noticed, what they now do and believe, where they head. Ledger rows and Gate 1 moments only.
 
-### POV
-3 or 4 beliefs. For each:
-- the belief, one bold sentence
-- the convention it challenges
-- why this person can say it (ledger row)
+**A3. Voice, tone, POV.**
+- **Voice:** three words for the person at their best; three never-sounds-like; style dials (long or short, stories or frameworks, data or belief, formal or conversational, first person or reader-centred, serious or wry); relationship to the reader (peer, guide a few steps ahead, analyst, coach, companion), which sets the dials. Turn each voice word into an editing rule and show one before/after edit. Carry over tone boundaries from positioning.
+- **POV:** 3 or 4 beliefs, each with the convention it challenges and why this person can say it (E#). A belief nobody disputes is not a POV; one the record cannot back is borrowed.
 
-A belief nobody disagrees with is not a POV. A belief the person cannot back with their own record is borrowed.
+**A4. Platform roles.** Per kept platform: job (reach, depth, professional trust, home base), which message levels it carries, its language, its CTA target. Ask which language each platform uses; languages may differ by platform.
 
-## 2. Messaging
+## Part B. Core slogans
 
-### One-liner (bilingual)
-Use the language pair in [the skill instructions](../SKILL.md). Write each natively; do not translate word for word.
+Three or four blocks every platform recombines:
+1. **Identity line:** who this person is, often the owned concept or a phrase from it.
+2. **What-you-do line:** the craft or field in a few words.
+3. **What-you-give tagline:** what the reader gets from following.
+4. **Newsletter or stance line (optional):** the home channel's promise, or how the work is made.
 
-Patterns (pick the one that fits the container):
-- Identity: `[Name/Show]: [what] for [reader].`
-- Problem to result (StoryBrand): `I help [reader] who [struggle] [do what] so they can [result].`
-- Promise: `[Concept]. [what they get], [cadence].`
+- Punchy, low comprehension cost: few words, concrete nouns, no jargon, one idea per line.
+- Each line carries one specific noun from the diagnosis and traces to the ledger or Gate 2. Write each language natively. Keep the user's own phrasing when offered.
+- One block per round: 2 or 3 options, a recommendation, the reason; the user picks or rewrites. If they reject a line, ask what is wrong, then offer two options that differ on that axis.
+- **One-liner:** join the blocks into one sentence per language, or use `[Name or show]: [what] for [reader].` / `I help [reader] who [struggle] [do what] so they can [result].` / `[Concept]. [what they get], [cadence].` Test: someone else can repeat it after hearing it once.
 
-Tests: someone else could say it after hearing it once; it carries one specific noun from the diagnosis; putting a reference creator's name on it makes it false.
+## Part C. Unified bio table
 
-### Bios per platform
-Write one per platform the user keeps, within that platform's current limit (verify; typical: X 160 chars, Instagram and Threads 150, TikTok 80, LinkedIn headline 220, YouTube and Substack descriptions longer). Each bio has: the one-liner core, one proof point, one call to action. Also write a short bio (50 to 70 words, third person) and a long bio (150 to 200 words).
+Build every bio from the same blocks in the same order; vary only language and length. Respect current limits (verify; typical: X 160 characters, Instagram and Threads 150, TikTok 80, LinkedIn headline 220). Add a CTA where there is room. Mark temporary status text (such as "currently ...") for later removal.
 
-### Cross-platform consistency check
-Make a table: platform, current bio (verbatim), proposed bio, shared core phrase present (yes/no), container name used, CTA target. Rules:
-- Mark whether a reader can recover the same promise on every primary platform. Record where the core phrase appears verbatim and where a channel-specific line carries the meaning.
-- Platform-specific angles are allowed; contradictory identities are not.
-- Every CTA points to the same owned channel or the same offer, unless the user decided otherwise.
+| Platform | Current bio (verbatim) | Proposed bio (blocks used) | Core block present | Name used | CTA target |
+|---|---|---|---|---|---|
 
-## 3. Content pillars
+Same promise everywhere; wording may differ, identities may not; every CTA points to one owned channel or offer unless the user decided otherwise. Mark undecided or unchanged bios as such.
 
-Derive 3 or 4 pillars from the Stage 1 difference line, not from a topic brainstorm.
+## Part D. Positioning over time
 
-For each pillar:
-- name
-- which part of the difference it expresses (proof, POV, or hands-on material)
-- format and cadence on the main platform
-- 3 example pieces, each with a working title, a reader problem, and the takeaway. For the strongest idea, sketch the opening, the exercise or example, and the next action.
-- how it leads to money (which ladder rung)
-- **next format (v1.1):** one hypothesis for the format this pillar could grow into (podcast, video, interviews, a tool, live events), based on what the person already does for research or production. The biggest channel often arrives a year or two in.
+Past shifts: dated positions in the ledger (old bios, offers), one line each on why. Revisit trigger: a date (default 90 days) or event (new job, launch, an offer test result) that reopens [Stage 2](stage-2-positioning.md).
 
-Suggested mix, adjust to the person: about 40 percent practical, 30 percent POV, 20 percent personal story, 10 percent offers.
+## Gate 3 and the final one-pager
 
-## 4. Monetization
+Gate 3: message hierarchy, key narrative, voice and POV, platform roles, core slogans, bio table and consistency verdict, time notes. On confirmation, hand off straight to [Stage 4: content strategy](content-strategy.md) without asking whether to continue; it opens by inviting the user to dump their content ideas, then supplies the content and money sections. After its gate, send the shared-understanding check: "Here is the whole picture, one line per section: [...]. Is this you? Anything that feels off before I write the final page?" Write only after a yes, and after the final quality check in [the skill instructions](../SKILL.md).
 
-The goal at this stage is to find which content line can make money, not to monetize everything now.
-
-### Hypotheses
-For each pillar, one line: "Readers of [pillar] would pay for [offer] because [evidence]." Mark evidence strength.
-
-### Ladder
-From free to highest tier. Typical rungs; keep only those that fit.
-
-| Rung | Example offers |
-|---|---|
-| Free reach | social posts, free essays, clips |
-| Owned list | newsletter, podcast feed |
-| Low ticket | paid subscription, template, small digital product |
-| Mid ticket | course, cohort, community membership |
-| High ticket | consulting, workshops, speaking, sponsorship (with disclosure) |
-| Bundle | more formats or partner perks inside one subscription (podcasts, tools, discounts) |
-| Own product | a tool, app, book, or software built for the same audience |
-| Network | products that use the audience as a network: job board, directory, marketplace, events |
-
-For each kept rung: offer, price hypothesis, who buys, and the cheapest test.
-
-- **Service rungs are a trade-off.** Consulting and done-for-you work cap time and can conflict with independence (see the incentive-conflict scan). Recommend them only if the person wants a service business or needs cash flow now; mark them as "temporary" otherwise.
-- **Energy check.** In Full mode, ask whether making the offer gives or drains energy. In Read-only mode, note this as an open question unless the evidence answers it. An offer that pays but drains gets a "test once, keep only if it energises you" label.
-- Later rungs (bundle, own product, network) are usually hypotheses for year two or later. Keep them on the ladder so the position leaves room for them.
-
-### Validation
-Each rung gets a test with a pass bar set before running it, and a timebox. Prefer signals that cost the buyer something: pre-orders, deposits, booked calls, replies. Likes are not demand.
-
-Examples: "Offer 10 paid 45-minute calls at [price]; pass if 5 book within 14 days." "Waitlist for a cohort; pass if 3 percent of the list joins and 10 pay a deposit."
-
-## 5. Positioning over time
-
-- **Past shifts:** a dated list of previous positions visible in the ledger (old bios, old offers). Explain each shift in one line. This tells readers the current position is a step, not a costume.
-- **Revisit trigger:** a date (default 90 days) or an event (a new job, a big launch, an offer passing or failing its test) that reopens Stage 2.
-
-## Gate 3
-
-In Full mode, send the shared-understanding check (see [the interview guide](interview.md)). On a yes, fill the one-pager and save it. In Read-only mode, return the draft with sources and open questions.
+Templates: use the compact en and zh-TW one-pager templates in [the skill instructions](../SKILL.md), or the full `locales/<lang>/one-pager.md` (en, zh-TW; otherwise en, translated) with `locales/<lang>/phrasing.md`. Fields in order: 1 filed-as vs. needed; 2 one-liner, core slogans, communication strategy; 3 bios; 4 persona; 5 target audience; 6 refuse list; 7 owned concept; 8 reference creators; 9 content lines and idea backlog; 10 brand container; 11 monetization; priority asset; 12 positioning over time; open questions. Mark inferred fields *inferred*.
