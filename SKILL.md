@@ -80,7 +80,7 @@ Use [content strategy](references/content-strategy.md) for detailed checks and e
 - Invite a dump of every content idea the user has, however rough, then consolidate it: dedupe, group into angles, map platform and format, flag what does not fit, and find gaps. Save it as an idea backlog the user keeps adding to (default `personal-branding/<name>-idea-backlog.md`). Later dumps append to it; they never restart it.
 - Content angles: each a repeatable way of looking at one shared reader panic, traced to the Stage 1 difference and grouped into 2 or 3 content lines.
 - Two-layer ICP: reader ICP (primary) and paying ICP (hypothesis), plus the reach audience.
-- Path to payment: for each money rung kept, the offer, the cheapest test, a pass bar, and a timebox. Likes are not demand.
+- Path to payment: for each money rung kept, the offer, the cheapest test, a pass bar, a timebox, and an energy check. Likes are not demand.
 - First series and the first 3 to 5 pieces from high-priority backlog rows.
 
 Gate 4: backlog summary (counts per angle, top priorities), flags and gaps, angle and panic table, ICP table with reach audience, path to payment, first series and pieces.
