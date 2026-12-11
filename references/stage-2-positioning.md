@@ -1,10 +1,10 @@
 # Stage 2. Positioning
 
-Turn the brand core into one position a stranger can repeat, then test it, back it with proof, price it in refusals, and name it. Runs alone as `brand-positioning`. Adapted from positioning-with-ekram (soheilmomeniii/positioning-with-ekram), narrowed from company positioning to one person. Input: Gate 1 from `brand-discovery` ([Stage 1](stage-1-discovery.md)) and the ledger. Output: Gate 2. In Read-only mode, ask nothing: label `inferred from E#` and list open questions.
+Turn the brand core into one position a stranger can repeat, then test it, back it with proof, price it in refusals, and name it. Runs alone as `brand-positioning`. Adapted from positioning-with-ekram (soheilmomeniii/positioning-with-ekram), narrowed from company positioning to one person. Input: Gate 1 from `brand-discovery` ([Stage 1](stage-1-discovery.md)) and the ledger. Output: Gate 2. Step IDs match the [flow map](flow-map.md). In Read-only mode, ask nothing: label `inferred from E#` and list open questions.
 
 Shared house rules live in [SKILL.md](../SKILL.md).
 
-## 1. Brand description
+## 2.1 Brand description
 
 Write a short description a reader could recognise without the account name.
 
@@ -22,10 +22,10 @@ Anchor in several independent pieces; mark single-source readings provisional. I
 - [ ] Single-source readings are marked provisional.
 - [ ] The description would not fit a reference creator from Stage 1 unchanged.
 
-## 2. Filed-as vs. needed
+## 2.2 Filed-as vs. needed
 
-- **Filed-as:** what a distracted stranger calls them four seconds after seeing the profile. Write it from current bios and top posts, not intentions. It is often unflattering.
-- **Needed:** what a fan must say when recommending them. Draft it from the Stage 1 reader sentence with this template:
+- **Filed-as:** what a distracted stranger calls them four seconds after seeing the profile. Write it from current bios, top posts, and the drift table (0.3), not intentions. It is often unflattering.
+- **Needed:** what a fan must say when recommending them. Draft it from the brand core (1.2) and the reader (1.3) with this template:
 
   ```
   [Name] is the [what] who [why it matters] for [reader], unlike [substitute], because [why now or proof].
@@ -41,7 +41,7 @@ Anchor in several independent pieces; mark single-source readings provisional. I
 - [ ] Needed fits in one breath and names the reader.
 - [ ] The gap is stated in one line.
 
-## 3. Legible, desirable, inevitable
+## 2.3 Legible, desirable, inevitable, and proof
 
 Test the needed sentence in this order and fix the first failure before moving on.
 
@@ -49,24 +49,17 @@ Test the needed sentence in this order and fix the first failure before moving o
 2. **Desirable:** does the target reader want it for a real reason they already feel? Cite comments, DMs, best work.
 3. **Inevitable:** does it feel like where things are going? Name the shift that makes this person more relevant each month.
 
-**Deliverable:** legible, desirable, inevitable verdict (yes, weak, or no for each, one line).
-**Lands in:** one-pager section 1 (Legible / desirable / inevitable).
+Then check proof. The needed sentence needs 3 or more ledger rows of costly proof: years spent, money risked, a public failure, a named employer or client on record, a measured result. If it has fewer, label the position provisional and make the next action "produce the missing proof", not "write better copy".
+
+**Deliverable:** legible, desirable, inevitable verdict (yes, weak, or no for each, with a one-line reason), and a proof list (3 to 5 E# rows) or the label "provisional".
+**Lands in:** one-pager section 1 (verdict) and section 4 (Proof). If provisional, the missing proof goes in Open questions.
 **Acceptance:**
-- [ ] Each test has a verdict and a one-line reason.
-- [ ] Desirable cites reader evidence, or is marked weak.
-- [ ] Inevitable names a specific shift.
-
-## 4. Proof gate
-
-The needed sentence needs 3 or more ledger rows of costly proof: years spent, money risked, a public failure, a named employer or client on record, a measured result. If it has fewer, label the position provisional and make the next action "produce the missing proof", not "write better copy".
-
-**Deliverable:** proof list (3 to 5 E# rows) and proof status: confirmed or provisional.
-**Lands in:** one-pager section 4 (Proof). If provisional, the missing proof goes in Open questions.
-**Acceptance:**
+- [ ] The first failing test was fixed before the next was run.
+- [ ] Desirable cites reader evidence, and Inevitable names a specific shift.
 - [ ] Every proof point is a `proof` row in the ledger with a source.
-- [ ] Status is provisional when fewer than 3 rows qualify.
+- [ ] The position is labelled provisional when fewer than 3 rows qualify.
 
-## 5. Refuse list
+## 2.4 Refuse list and incentive scan
 
 Ask the user to choose at least one that hurts from each applicable line: topics, formats or platforms, audiences (named in the target reader's words), money (revenue or client types, sponsors, ads), tone. Never invent a refusal; a recurring belief is only a proposed trade-off until chosen or backed by a dated source. "Not for everyone" is a label, not a sacrifice; a refusal that fits under another creator's name is not theirs. Give each a revisit rule; disclose later reversals.
 
@@ -79,7 +72,7 @@ Ask the user to choose at least one that hurts from each applicable line: topics
 - [ ] Each refusal has a cost and a revisit rule.
 - [ ] Every possible income was checked for conflict.
 
-## 6. Owned concept
+## 2.5 Owned concept
 
 One named idea readers repeat. Look for: a phrase in 3 or more works or bios; a method or lens the best work keeps using; a contrarian belief compressed into a phrase. If the best candidate is generic ("productivity"), ask what this person's version claims that the generic term does not and coin 2 or 3 short names plus the plain fallback. Test: does it explain, compress, or provoke? Can a fan use it unexplained? Is the search space free? Recommend one.
 
@@ -90,7 +83,7 @@ One named idea readers repeat. Look for: a phrase in 3 or more works or bios; a 
 - [ ] It passes at least one of explain, compress, or provoke.
 - [ ] Its source is a repeated phrase, a method, or a belief with E#.
 
-## 7. Brand container
+## 2.6 Brand container
 
 | Choice | Good when | Cost |
 |---|---|---|
@@ -107,12 +100,11 @@ One named idea readers repeat. Look for: a phrase in 3 or more works or bios; a 
 
 ## Gate 2 output
 
-- Brand description
-- Filed-as, needed, and the gap
-- Legible, desirable, inevitable verdict
-- Proof list and proof status
-- Refuse list and income conflicts
-- Owned concept
-- Container choice
+- 2.1 Brand description
+- 2.2 Filed-as, needed, and the gap
+- 2.3 Legible, desirable, inevitable verdict, and proof list or "provisional"
+- 2.4 Refuse list and income conflicts
+- 2.5 Owned concept
+- 2.6 Container choice
 
 Then hand off to `brand-messaging` ([Stage 3](stage-3-messaging.md)).

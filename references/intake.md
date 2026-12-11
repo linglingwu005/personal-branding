@@ -9,22 +9,22 @@ Shared house rules live in [SKILL.md](../SKILL.md).
 - **Read-only (standalone audit):** no questions, no gates. Work from available evidence. Label each inference `inferred from E#` and mark unsupported decisions as open. Finish with the questions you would ask next and the weakest fields. The user may limit it to the fields they want audited.
 - **Full (as Step 0):** same reading, with one request for missing materials. Then hand the first open Discovery decision to `brand-discovery` ([Stage 1](stage-1-discovery.md)) as the next numbered question.
 
-## 1. Get the materials
+## 0.1 Sources
 
-Start from what you already have: the opening record from [getting started](getting-started.md) and anything the user has pasted or attached. If a context dump is pasted, extract it silently. Never re-ask a name, language, scope, or anything a dump already answers.
+Start from what you already have: the run header from G.1 in [getting started](getting-started.md) and anything the user has pasted or attached. If a context dump is pasted, extract it silently. Never re-ask a name, language, scope, or anything a dump already answers.
 
 In Full mode, ask once, as the next numbered question, for what is still missing: CV or LinkedIn URL; site, portfolio, newsletter, or blog URLs; every platform handle (IG, Threads, X, YouTube, TikTok, LinkedIn, Substack, podcast, others); 3 to 10 works they are proud of or that performed best; earlier positioning notes, about pages, or decks; numbers they are happy to share (optional). Offer to read public pages yourself.
 
 Suggested wording: "Before I ask you anything else, let me read what already exists. Send me whatever you have: CV or LinkedIn, your site, every handle you post from, 3 to 10 pieces you are proud of or that did best, and any notes from earlier attempts. I will read it all and then only ask about the gaps."
 
-**Deliverable:** source list: every URL, handle, and file, with its date.
+**Deliverable:** source list: every URL, handle, file, and work, fetched or marked missing, with its date.
 **Lands in:** `personal-branding/<name>-progress.md`.
 **Acceptance:**
 - [ ] Materials were requested at most once (Full) or not at all (Read-only).
-- [ ] Nothing from the opening record or a pasted dump was asked again.
+- [ ] Nothing from the run header or a pasted dump was asked again.
 - [ ] Every source has a date, or is marked undated.
 
-## 2. Build the evidence ledger
+## 0.2 Evidence ledger
 
 - Fetch every URL. For each platform record: bio verbatim, display name, link in bio, follower count, posting cadence from the last 10 posts.
 - Read key works in full, not titles. Note which ones the person calls foundational.
@@ -48,7 +48,7 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 - [ ] Inaccessible sources are marked missing, not guessed.
 - [ ] `proof` rows name what the fact cost.
 
-## 3. Read the patterns
+## 0.3 Bio drift and patterns
 
 - **Bio drift:** do the platforms describe the same person? Build a table: platform, bio verbatim, core promise, name used, link target, date. List each contradiction with its two ledger rows.
 - **Repeated words:** nouns and phrases in three or more places are candidate axis words or an owned phrase.
@@ -57,30 +57,30 @@ Types: `proof` (costly, checkable), `bio`, `work`, `metric`, `belief` (stated op
 - **Already-made decisions:** prices, refusals, a show name, a cadence. Treat as decided and confirm instead of re-asking.
 
 **Deliverable:** bio drift table, plus a candidate list (axis words or owned phrase, proof candidates, content-line candidates, already-made decisions), each with E#.
-**Lands in:** `personal-branding/<name>-progress.md`. The drift table feeds the consistency verdict in one-pager section 3.
+**Lands in:** `personal-branding/<name>-progress.md`. Used by 2.2 (filed-as) and 3.5 (bios).
 **Acceptance:**
 - [ ] Every platform appears in the drift table.
 - [ ] Each contradiction cites two ledger rows.
 - [ ] Each candidate cites at least one E#.
 
-## 4. Hand off
+## 0.4 Hand-off
 
 Summarise in a few lines: sources used, the strongest patterns, inconsistencies found, the weakest fields, and the missing detail most likely to change your reading. Treat early interpretations as tentative.
 
 - In Full mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]. Let's start there." Then ask the first open Discovery question with the next question number.
 - In Read-only mode, return the ledger, the drift table, and the open questions. Do not draft positioning or assets until a brand core exists.
 
-**Deliverable:** intake summary with the weakest fields and the next open question.
+**Deliverable:** hand-off summary: strongest observations, weakest fields ranked, and the first Discovery question (for 1.1).
 **Lands in:** `personal-branding/<name>-progress.md` (open frontier).
 **Acceptance:**
-- [ ] The summary names at least one weakest field.
-- [ ] The next question continues the numbering from the opening (Full), or open questions are listed (Read-only).
+- [ ] The weakest fields are ranked.
+- [ ] The first Discovery question continues the numbering from G.1 (Full), or open questions are listed (Read-only).
 
 ## Step 0 output
 
 No confirmation gate; intake hands straight to Discovery.
 
-- Source list
-- Evidence ledger
-- Bio drift table and candidate list
-- Intake summary and next open question
+- 0.1 Source list
+- 0.2 Evidence ledger
+- 0.3 Bio drift table and candidate list
+- 0.4 Hand-off summary and first Discovery question

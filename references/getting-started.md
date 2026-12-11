@@ -4,21 +4,23 @@ Use this to open a run, or as the starting prompt when the skills run as a bot. 
 
 The skills: `personal-branding` runs the full flow by calling `brand-audit`, `brand-discovery`, `brand-positioning`, `brand-messaging`, and `content-strategy` in order. Each one can also run alone, for example a quick bio audit or just sorting content ideas. In this repository they map to [SKILL.md](../SKILL.md), [intake](intake.md), [Stage 1](stage-1-discovery.md), [Stage 2](stage-2-positioning.md), [Stage 3](stage-3-messaging.md), and [Stage 4](content-strategy.md).
 
-## Opening
+## G.1 Opening
 
 Ask three questions, one per round, in the house format from [SKILL.md](../SKILL.md). These are Q1 to Q3; numbering continues from here through every later stage. Do not ask for links or materials yet: intake asks for them once.
 
 1. **Q1: What should I call you?** Recommended: the name on their main account, if one is visible.
 2. **Q2: Which language should we work in?** Recommended: the language they wrote their first message in.
-3. **Q3: What is in scope?** Which account or brand this is for, anything they do not want to discuss (topics, projects, private matters), and whether they want the full guided run or one part (audit, discovery, positioning, messaging, content strategy). Recommended: the full run for their main account, with nothing off limits until they name it.
+3. **Q3: What is in scope?** Which accounts or brands this is for and which stay out, anything they do not want to discuss (topics, projects, private matters), and whether they want the full guided run or one part (audit, discovery, positioning, messaging, content strategy). Recommended: the full run for their main account, with nothing off limits until they name it.
 
-**Deliverable:** opening record: name, language, accounts in scope, off-limit topics, part to run.
+Set the mode from the request: Read-only if they asked for a quick audit or "just draft it", otherwise Full. In Read-only mode, ask nothing and take name, language, and scope from the request.
+
+**Deliverable:** run header: name, language, scope (accounts in and out, off-limit topics, full run or one part), mode.
 **Lands in:** `personal-branding/<name>-progress.md`, or memory if the client has one.
 **Acceptance:**
-- [ ] Exactly three questions were asked, each with a Recommended answer.
+- [ ] At most three questions were asked, each with a Recommended answer.
 - [ ] No links, CV, or work samples were requested.
-- [ ] All five fields are recorded, with "none" where the user named nothing.
+- [ ] Every field is recorded, with "none" where the user named nothing, and the mode is set.
 
 ## Then
 
-Run the part they chose. For the full run, start [intake](intake.md) in Full mode with the next question number (Q4). Keep the decision log in the progress file so the run can resume across sessions, and finish with the one-pager in their language.
+Run the part they chose. For the full run, start [intake](intake.md) with the next question number (Q4). The [flow map](flow-map.md) lists every step after this one. Keep the decision log in the progress file so the run can resume across sessions, and finish with the one-pager in their language.
