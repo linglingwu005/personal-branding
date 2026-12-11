@@ -15,11 +15,13 @@ Every locale's `one-pager.md` is the same deliverable in a different language. `
 A pull request breaks this check when, after the change:
 
 1. A `locales/<lang>/one-pager.md` has a different set or order of `<!-- field: ... -->` keys, or a different set or order of `##` sections, than `locales/en/one-pager.md`. Unkeyed sections such as "Priority asset" must also be present and in the same position.
-2. A field, table column, or prompt was added, removed, or renamed in one locale's one-pager and not in the others. For example, a new "Next format" column in the `en` pillars table needs a matching column in `zh-TW`.
+2. A field, table column, or prompt was added, removed, or renamed in one locale's one-pager and not in the others. For example, a new "Next format" column in the `en` pillars table needs a matching column in `zh-TW`, and a new `- **Audience fit:** [...]` line in the `en` target-audience section needs a matching line in the `zh-TW` one.
 3. A stage guide, the final checklist, or a gate in `SKILL.md` now asks for a new output, drops one, or changes its shape (for example, a ladder rung now needs a timebox), but the one-pager templates were not updated to collect it. The reverse also counts: a template field with no stage that produces it.
 4. A new locale folder lacks `one-pager.md` or `phrasing.md`, or uses a folder name that is not a BCP 47 code.
 
-A pull request satisfies this check when every locale's template has the same keys, sections, and columns in the same order, and each one maps to an output a stage produces. Translated wording, native example lines, and language-specific length limits (for example, "50 to 70 words" in `en` and "80 到 120 字" in `zh-TW`) may differ. Do not ask for literal translation.
+A prompt is a line inside a section that asks for its own output: a line with a bold label (`- **Gap:** [...]`, `**Brand core:** [...]`), a plain labeled line (`Short bio (50 to 70 words): [text]`, `Difference line: "..."`, `Axis type: [...]`), or a bracketed slot that stands alone (`[One specific person: ...]`). Prompts match across locales by meaning and position, not by wording: `**Gap:**` and `**落差：**` are the same prompt, and so are `**[Language 1]:**` and `**中文：**`.
+
+A pull request satisfies this check when every locale's template has the same keys, sections, columns, and prompts in the same order, and each one maps to an output a stage produces. Translated wording, native example lines, and language-specific length limits (for example, "50 to 70 words" in `en` and "80 到 120 字" in `zh-TW`) may differ. Do not ask for literal translation.
 
 ## Why it matters
 
@@ -47,4 +49,4 @@ Correct: both templates carry the column in the same position.
 | 支柱 | 表達的是 | 格式與頻率 | 下一個格式 | 對應變現階梯 |
 ```
 
-When reporting, name the locale file, the missing or misplaced key, section, or column, and the stage or template that requires it.
+When reporting, name the locale file, the missing or misplaced key, section, column, or prompt, and the stage or template that requires it.
