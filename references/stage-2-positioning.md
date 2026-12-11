@@ -1,106 +1,110 @@
 # Stage 2. Positioning
 
-Adapted from positioning-with-ekram (soheilmomeniii/positioning-with-ekram), narrowed from company positioning to one person. Category games, launch architecture, and narrative layers are dropped; the fork test is reduced to a short check.
+Turn the brand core into one position a stranger can repeat, then test it, back it with proof, price it in refusals, and name it. It can run on its own within `personal-branding`. Adapted from positioning-with-ekram (soheilmomeniii/positioning-with-ekram), narrowed from company positioning to one person. Input: Gate 1 from Discovery ([Stage 1](stage-1-discovery.md)) and the ledger. Output: Gate 2. Step IDs match the [flow map](flow-map.md). In Read-only mode, ask nothing: label `inferred from E#` and list open questions.
 
-## 1. Filed-as vs. needed sentence
+Shared house rules live in [SKILL.md](../SKILL.md).
 
-- **Reality:** what the person actually does, in one plain line.
-- **Filed-as sentence:** what a distracted stranger calls them four seconds after seeing their profile. Write it from the current bios and top posts, not from their intentions. It is often unflattering ("another productivity guy", "a PM newsletter").
-- **Needed sentence:** what a fan must say when recommending them, for the position to exist. It must be sayable by someone else, in one breath.
-- **Gap:** the distance between the two. This is the work. If the user is fine with the filed-as sentence, they may not need to reposition.
+## 2.1 Brand description
 
-## Describe the brand before judging the position
+Write a short description a reader could recognise without the account name.
 
-Write a short description a reader could recognise without seeing the account name. Start with a familiar category and explain the particular version of it this person offers.
+- **Category and role:** a familiar category, and the particular version offered. Separate self-description, actual services, and your reading of the public brand.
+- **Areas of focus:** 3 to 5 recurring terms a reader would use to find the work, and how each relates to the central promise (method, application, or occasional topic).
+- **Promise and method:** the before and after a reader recognises, the practice offered, and what the evidence shows it can deliver.
+- **Brand impression:** 2 to 4 adjectives, each tied to an observable choice in the work (framing, headline, format). Replace interchangeable words.
 
-- **Category and role.** Name the category readers would recognise and what they come to this person for. Distinguish observed self-description, actual services, and your interpretation of the public brand. If two labels fit, say which best explains why people follow and what the other label explains.
-- **Areas of focus.** Pick 3 to 5 recurring terms a reader would use to find or describe the work. Show how they relate to the central promise. Identify which areas are methods, applications, or occasional topics. Use the person's own language where it carries meaning.
-- **Promise and method.** Describe a before-and-after the reader can recognise, what change the content asks of them, and the practice or mechanism the creator offers. Distinguish what the brand promises from what the evidence shows it can deliver.
-- **Brand impression.** Pick 2 to 4 adjectives. For each, cite an observable choice in the work, such as a recurring framing, headline, exercise, or format, and explain what it leads a reader to expect. Replace interchangeable words with adjectives that explain a real difference.
+Anchor in several independent pieces; mark single-source readings provisional. If the same adjectives, topics, and promise describe a nearby brand, sharpen the method or feeling.
 
-Anchor the description in multiple independent pieces of work when available. Mark single-source readings as provisional. Compare the description with a plausible nearby brand: if the same adjectives, topics, and promise describe both, sharpen the method or the feeling. Keep category labels broad enough to accommodate new topics.
+**Deliverable:** brand description: category and role, areas of focus, promise and method, brand impression.
+**Lands in:** one-pager section 1 (Brand description).
+**Acceptance:**
+- [ ] Each adjective and focus area cites a specific piece of work.
+- [ ] Single-source readings are marked provisional.
+- [ ] The description would not fit a reference creator from Stage 1 unchanged.
 
-## 2. Legible, desirable, inevitable
+## 2.2 Filed-as vs. needed
 
-Test the needed sentence in this order. Fix the first failure before moving on.
+- **Filed-as:** what a distracted stranger calls them four seconds after seeing the profile. Write it from current bios, top posts, and the drift table (0.3), not intentions. It is often unflattering.
+- **Needed:** what a fan must say when recommending them. Draft it from the brand core (1.2) and the reader (1.3) with this template:
 
-1. **Legible:** can a smart stranger repeat what this person does after one read? If not, simplify. Do not make an unclear thing more emotional.
-2. **Desirable:** does the target reader want this for a real reason they already feel? Point to evidence: comments, DMs, best-performing work.
-3. **Inevitable:** does it feel like where things are going for that reader? Name the shift (a technology, a job-market change, a cultural mood) that makes this person more relevant every month.
+  ```
+  [Name] is the [what] who [why it matters] for [reader], unlike [substitute], because [why now or proof].
+  ```
 
-## 3. The positioning statement
+  Substitutes are what the reader does instead (a bigger creator, a course, a book, nothing). Then cut the draft until someone else could say it in one breath.
+- **Gap:** the distance between the two. That is the work. If the user is happy with filed-as, they may not need to reposition.
 
-Answer the four questions, then write one internal sentence:
+**Deliverable:** filed-as sentence, needed sentence, and the gap.
+**Lands in:** one-pager section 1 (Filed-as, Needed, Gap).
+**Acceptance:**
+- [ ] Filed-as is written from current bios and posts, with E#; with no public page yet, it reads "not yet" and the evidence is marked weak.
+- [ ] Needed fits in one breath and names the reader.
+- [ ] The gap is stated in one line.
 
-What is it? Why does it matter? Why this person, not the substitute? Why now?
+## 2.3 Legible, desirable, inevitable, and proof
 
-```
-[Name] is the [what] who [why it matters] for [reader], unlike [substitute], because [why now / proof].
-```
+Test the needed sentence in this order and fix the first failure before moving on.
 
-Substitutes are what the reader does instead: a bigger creator, a course, a book, asking friends, doing nothing.
+1. **Legible:** can a smart stranger repeat it after one read? If not, simplify; do not add emotion to an unclear thing.
+2. **Desirable:** does the target reader want it for a real reason they already feel? Cite comments, DMs, best work.
+3. **Inevitable:** does it feel like where things are going? Name the shift that makes this person more relevant each month.
 
-## 4. Proof gate
+Then check proof. The needed sentence needs 3 or more ledger rows of costly proof: years spent, money risked, a public failure, a named employer or client on record, a measured result. If it has fewer, label the position provisional and make the next action "produce the missing proof", not "write better copy".
 
-Score the statement: Differentiated (vs. the reference creators), Relevant (to the reader), Authentic (provable). Yes, weak, or no. Weak counts as no.
+**Deliverable:** legible, desirable, inevitable verdict (yes, weak, or no for each, with a one-line reason), and a proof list (3 to 5 E# rows) or the label "provisional".
+**Lands in:** one-pager section 1 (verdict) and section 4 (Proof). If provisional, the missing proof goes in Open questions.
+**Acceptance:**
+- [ ] The first failing test was fixed before the next was run.
+- [ ] Desirable cites reader evidence, and Inevitable names a specific shift.
+- [ ] Every proof point is a `proof` row in the ledger with a source; with no public record yet, proof may come from private work, marked weak.
+- [ ] The position is labelled provisional when fewer than 3 rows qualify.
 
-Authentic needs 3 or more ledger rows of costly proof: years spent, money risked, a public failure, a named employer or client on record, a measured result. Generated praise, self-description, and "passionate about" cost nothing and prove nothing. If Authentic is weak, the position is provisional: label it, and make the next action "produce the missing proof", not "write better copy".
+## 2.4 Refuse list and incentive scan
 
-## 5. Forced sacrifice: the refuse list
+Ask the user to choose at least one that hurts from each applicable line: topics, formats or platforms, audiences (named in the target reader's words), money (revenue or client types, sponsors, ads), tone. Never invent a refusal; a recurring belief is only a proposed trade-off until chosen or backed by a dated source. "Not for everyone" is a label, not a sacrifice; a refusal that fits under another creator's name is not theirs. Give each a revisit rule; disclose later reversals.
 
-A position is defined by what it refuses. Ask the user to choose at least one from each line that applies. Each must hurt.
+**Incentive-conflict scan:** list every income the person could take and ask whether the reader would trust the work less knowing it (paid opinions, ads beside recommendations, equity in what they review, consulting for companies they cover, undisclosed affiliates). Each is refused or publicly disclosed. The written list is itself proof.
 
-- **Topics** they will stop covering even though they could.
-- **Formats or platforms** they will drop or not start.
-- **Audiences** they are not for, named in the same words used for the target reader.
-- **Money** they will turn down (a revenue type, a client type, sponsors, ads, consulting).
-- **Tone** they will never use.
+**Deliverable:** refuse list (refusal, what it costs, revisit rule) and income conflicts (refused or disclosed).
+**Lands in:** one-pager section 6.
+**Acceptance:**
+- [ ] The user chose each refusal; proposed ones are marked.
+- [ ] Each refusal has a cost and a revisit rule.
+- [ ] Every possible income was checked for conflict.
 
-**Incentive-conflict scan (v1.1).** List every income the person could take, then ask: would the target reader trust the work less if they knew about it? Typical conflicts: payment for opinions, ads next to recommendations, equity or stock in what they review, consulting or speaking for the companies or products they cover, affiliate links they do not disclose. Each conflict is either refused or publicly disclosed. A written list of these is itself proof.
+## 2.5 Owned concept
 
-A recurring belief may suggest a refusal. Record it as a proposed trade-off until the user chooses it or a dated source shows an explicit policy or decision. Preserve time limits such as “currently.”
+One named idea readers repeat. Look for: a phrase in 3 or more works or bios; a method or lens the best work keeps using; a contrarian belief compressed into a phrase. If the best candidate is generic ("productivity"), ask what this person's version claims that the generic term does not and coin 2 or 3 short names plus the plain fallback. Test: does it explain, compress, or provoke? Can a fan use it unexplained? Is the search space free? Recommend one.
 
-**Refusals change.** Give each refusal a revisit rule (a date or a condition). When one is dropped later, disclose it rather than hide it.
+**Deliverable:** one owned concept with its meaning, test result, and source.
+**Lands in:** one-pager section 7.
+**Acceptance:**
+- [ ] Exactly one concept, chosen by the user (Full), or one recommended concept marked *inferred* (Read-only).
+- [ ] It passes at least one of explain, compress, or provoke.
+- [ ] Its source is a repeated phrase, a method, or a belief with E#.
 
-"Not for everyone" is a label, not a sacrifice. If a refusal could be pasted under another creator's name unchanged, it is not this person's refusal.
-
-## 6. Owned concept or repeatable phrase
-
-One named idea that readers repeat back and that points to this person. Look in this order:
-
-1. A phrase already repeated in three or more of their works or bios.
-2. A method or lens their best work keeps using, especially a piece they call "foundational" or keep linking back to.
-3. A contrarian belief, compressed into a phrase. Treat a stray remark that contradicts common advice as a serious candidate; it is often the seed.
-
-**Coin your version (v1.1).** If the best candidate is a generic term ("value chains", "productivity", "side income"), it explains but does not belong to the person. Ask what their specific version claims that the generic term does not, and coin a short name for that. Offer 2 or 3 coined options plus the plain generic fallback.
-
-Test each candidate: does it explain, compress, or provoke? Could a fan use it in a sentence without explaining it? Is the search space free? Recommend one; the user decides.
-
-## 7. Brand container
-
-Decide what the audience subscribes to.
+## 2.6 Brand container
 
 | Choice | Good when | Cost |
 |---|---|---|
-| Personal name leads | the person is the product; topics will shift; consulting or speaking matter | harder to sell or hand off; every change is personal |
-| Show or publication name leads | a defined format and promise; may add hosts or writers; the name compresses the axis | the person must still be visible; the name needs years to mean something |
-| Both (show by person) | a format inside a personal brand, e.g. "[Show] by [Name]" | two names to keep consistent |
+| Personal name leads | the person is the product; topics will shift | harder to hand off |
+| Show or publication name leads | a defined format and promise | needs years to mean something |
+| Both ("[Show] by [Name]") | a format inside a personal brand | two names to keep consistent |
 
-Record: which name leads on each platform, and the rule for when a new project gets its own name.
-
-## 8. Fork test (light)
-
-Two lines only:
-- **Copyable in a month:** formats, topics, hooks, platform tactics.
-- **Compounds:** the proof record, the named concept, trust with a specific reader, taste, cadence kept for years.
-
-If everything listed is copyable, the position rests on effort alone. Say so.
+**Deliverable:** container choice, which name leads on each platform, and the rule for new projects.
+**Lands in:** one-pager section 10.
+**Acceptance:**
+- [ ] One of the three choices is picked.
+- [ ] Every kept platform has a leading name.
+- [ ] The new-project rule is one line.
 
 ## Gate 2 output
 
-- category, areas of focus, reader promise and method, and brand impression with evidence
-- filed-as vs. needed sentence and the gap
-- LDI verdict, proof status
-- refuse list
-- owned concept
-- container choice
+- 2.1 Brand description
+- 2.2 Filed-as, needed, and the gap
+- 2.3 Legible, desirable, inevitable verdict, and proof list or "provisional"
+- 2.4 Refuse list and income conflicts
+- 2.5 Owned concept
+- 2.6 Container choice
+
+In a full workflow, hand off to [Messaging](stage-3-messaging.md). Stop here for a Positioning request.

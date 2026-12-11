@@ -4,7 +4,7 @@ The project’s [MIT license](LICENSE) covers its original material. The section
 
 ## arnabbagxd/Brand-building-skills
 
-Stage 3 adapts the personal-brand skill’s messaging, bios, voice, point of view, and content pillars. The upstream copyright line omits a holder name.
+Stage 3 adapts the personal-brand skill’s messaging, bios, voice, and point of view. Stage 4’s content lines build on its content pillars. The upstream copyright line omits a holder name.
 
 [Upstream license at `4a0a8b5`](https://github.com/arnabbagxd/Brand-building-skills/blob/4a0a8b5b7a0f64bf0fc551978a18a591670a5223/LICENSE)
 

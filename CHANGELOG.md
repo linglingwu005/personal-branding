@@ -1,11 +1,25 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 (2026-12-11)
 
+One installable skill with independently selectable stages and scoped outputs. Stage handoffs preserve the output, evidence, and decision status across sessions.
+- One flow, in order: opening (G.1), intake (0.1 to 0.4), four gated stages (discovery, positioning, messaging, content strategy with monetization), shared-understanding check (C.1), final quality check (C.2), and the one-pager (C.3).
+- Every step ends with a **Deliverable**, where it **Lands in** (a one-pager section, the progress file, or the idea backlog), and yes/no **Acceptance** checks. Every gate lists exactly its steps' deliverables. Add `references/flow-map.md`: each step's deliverable, acceptance, landing spot, and consumer, plus every one-pager field mapped to its producing step.
+- The opening reuses the name, language, and scope already supplied. Only questions actually asked are numbered.
+- Stage 2 describes the brand before filed-as vs. needed; the needed sentence is drafted from the internal statement. The fork test is removed.
+- Stage 3 becomes messaging (`references/stage-3-messaging.md`, renamed from `stage-3-assets.md`): message hierarchy and narrative, voice and POV, platform roles, core slogans and one-liner, bios with a 50 to 70 word short bio, positioning over time, and a priority asset. Gate 3 includes the one-liner.
+- Stage 4 is new (`references/content-strategy.md`): idea dump, consolidation, content angles, an idea backlog the user keeps adding to, a two-layer ICP, monetization (types, one hypothesis per content line, money rungs with an energy check: still want to do it weekly 6 months from now), and a first series. Content angles and lines replace content pillars. It starts automatically after Gate 3.
+- Read-only mode asks nothing and confirms nothing: Stage 4 runs directly and every deliverable is marked inferred.
+- The one-pager has 13 sections (12 Priority asset, 13 Positioning over time) plus Open questions; each names its producing steps. zh-TW section 11 is 變現與渴望.
+- Every final check in `references/quality.md` names the step, gate, or rule that produces what it checks.
+- Shared house rules live once in `SKILL.md`, including a new scope guard that parks execution-layer topics in an execution backlog.
+- The axis type is "subject or lens" everywhere.
+- Audit fixes: the opening's Q3 is one question (which account or brand); 4.2 no longer assigns angles (4.3 does); the section 9 table gains a "Difference it expresses" column; section 5 names the example work; quality checks name their real producers (interview rule, gates, C.1, C.2); the short bio states equivalent lengths per language.
+- Run-flow fixes so no turn stalls: 0.4 stops after an Intake-only audit or hands off to Discovery when in scope; a Read-only full run continues through C.3 while the standalone audit stops after intake; the progress file is created at G.1, even for one sitting; "not yet" is accepted, with weak evidence, for people with no public page or platform; Read-only marks choices *inferred* or lists them in Open questions; a scoped run reuses existing decisions, fills only necessary dependencies, and stops at the requested result; 4.2 gaps list only worries and platforms, 4.3 quotes ideas without I# numbers, and 4.4 priority uses the 1.3 reader and the user's energy; a series is optional, while the first pieces are not; monetization types read ad-network ads and paid newsletter or membership, compared on fit, hours, and energy; section 8 adds a source column, section 12 a before/after of the same sentence; zh-TW templates use full-width placeholder brackets and 『』 for nested quotes. After the dry runs: the full Messaging stage includes a two-language one-liner, the slogan and monetization rounds use the Q<n> format with one question each, and Read-only exceptions are stated where Full-only rules appear.
 - Add brand analysis and asset examples for Chloe Shih and Tina Huang.
 - Replace the early niche exercise with a trait-first Discovery guide.
 - Describe the brand’s category, focus areas, promise, and impression before drafting positioning.
-- Turn voice into editing rules and draft a complete asset for one priority channel.
+- Turn voice into editing rules with a before/after edit.
 - Keep each creator’s analysis and historical exercise together in `examples/`.
 
 ## 1.1.0 (2026-12-10)
