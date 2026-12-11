@@ -1,9 +1,10 @@
 # [Name or show]: positioning one-pager
 
-> Version [n], [date]. Built with the personal-branding skill. Fields marked *inferred* are readings, not decisions.
+> Version [n], [date]. Built with the personal-branding skill. Fields marked *inferred* are readings, not decisions. Each section names the steps that produced it (see `references/flow-map.md` in the skill).
 
 <!-- field: second_existence -->
 ## 1. How you are filed vs. how you need to be repeated
+Steps 2.1 to 2.3.
 - **Filed-as (today):** "[what a stranger calls you after four seconds]"
 - **Needed (target):** "[what a fan says when recommending you]"
 - **Brand description:** [category, areas of focus, reader promise and method, 2 to 4 adjectives with evidence]
@@ -12,6 +13,7 @@
 
 <!-- field: one_liner -->
 ## 2. One-liner and core slogans
+Steps 3.1, 3.3, and 3.4.
 - **[Language 1]:** [one-liner]
 - **[Language 2]:** [one-liner]
 
@@ -45,6 +47,7 @@
 
 <!-- field: bios -->
 ## 3. Bios and consistency check
+Step 3.5.
 Every bio uses the same blocks in the same order; only language and length change.
 
 | Platform | Current bio (verbatim) | Proposed bio (blocks used) | Core block present | Name used | CTA target |
@@ -57,6 +60,7 @@ Consistency verdict: [one line; mark undecided or unchanged bios]
 
 <!-- field: persona -->
 ## 4. Persona
+Steps 3.2 and 2.3 (proof).
 - **Proof:** [3 to 5 costly facts, each with source]
 - **Voice:** [three words]. Never sounds like: [three things]. Relationship to reader: [peer / guide a few steps ahead / analyst / coach / companion]
 - **Style dials:** [long or short, stories or frameworks, data or belief, formal or conversational, first person or reader-centred, serious or wry]
@@ -67,6 +71,7 @@ Consistency verdict: [one line; mark undecided or unchanged bios]
 
 <!-- field: audience -->
 ## 5. Target audience
+Steps 1.2, 1.3, and 4.5.
 **Brand core:** [2 to 4 recurring traits or tensions with examples, and one sentence explaining what they enable together].
 
 Axis type: [subject / lens].
@@ -85,15 +90,18 @@ Axis type: [subject / lens].
 
 <!-- field: refuse_list -->
 ## 6. Refuse list
+Step 2.4.
 - [topic, format, audience, money, or tone you refuse, and what it costs you]. Revisit: [date or condition]
 - Income conflicts: [refused or disclosed, one line each]
 
 <!-- field: owned_concept -->
 ## 7. Owned concept
+Step 2.5.
 **[Concept name or phrase]:** [one-line meaning]. Test: [explains / compresses / provokes]. Source: [repeated phrase / method / contrarian belief].
 
 <!-- field: reference_creators -->
 ## 8. Reference creators
+Step 1.4.
 | Creator | Main axis | Where they win | How you differ | What to borrow |
 |---|---|---|---|---|
 | [name] | [axis] | [honest win] | [your open axis] | [one thing] |
@@ -102,6 +110,7 @@ Difference line: "Unlike [A], [B], [C], you [difference]."
 
 <!-- field: content_lines -->
 ## 9. Content lines and idea backlog
+Steps 4.2 to 4.4 and 4.7.
 **Umbrella narrative (optional):** [one sentence naming the shared feeling and the move you make]
 
 | Content line | Angle | Shared panic (reader's words) | Ideas in backlog | Why you (E#) |
@@ -127,35 +136,39 @@ Status: idea, shortlisted, drafting, published, parked, dropped.
 
 <!-- field: container -->
 ## 10. Brand container
+Step 2.6.
 [Personal name / show or publication name / both]. Leads on: [platforms]. Rule for new projects: [one line].
 
 <!-- field: monetization -->
 ## 11. Monetization and desirability
+Step 4.6.
 **Path to payment:** resonance [hooks that voice the panic], trust [evidence-based long-form], desire [what makes readers want this way of seeing], pay [the packaged offer]. Desire levers: [signature ritual / ongoing story / takeaway tools].
 
 **Types chosen:** [from ads, email (newsletter or sequences), sponsorships, online courses, digital products, coaching, consulting, or services; one line each on why it fits]
 
 **Hypotheses:** [one line per content line]
 
-| Rung | Offer | Cheapest test | Pass bar | Timebox | Energy check |
+| Rung | Offer | Cheapest test | Pass bar | Timebox | Energy check (weekly, 6 months from now) |
 |---|---|---|---|---|---|
-| [rung] | [offer] | [test] | [bar] | [date] | [would you still want to do this every week?] |
+| [rung] | [offer] | [test] | [bar] | [date] | [still want to do it weekly 6 months from now? yes / no] |
 
 Likes are not demand.
 
 <!-- field: priority_asset -->
-## Priority asset
-
-From stage 3, Part E. [Ready-to-use copy for one channel. Name the reader’s question, how the brand impression shaped the editing choices, and the next action.]
+## 12. Priority asset
+Step 3.7.
+[Ready-to-use copy for one channel. State the reader’s current problem, how the brand impression shaped the editing choices, and the next action.]
 
 <!-- field: evolution -->
-## 12. Positioning over time
+## 13. Positioning over time
+Step 3.6.
 - **Past shifts:** [date: position, why it changed]
 - **Revisit when:** [date (default 90 days) or event]
 - This position is a current step. Expect it to move as proof and offers change.
 
 <!-- field: open -->
 ## Open questions
+Step C.2.
 - [anything deferred]
 - **Execution backlog:** [execution-layer topics noted during the run, one line each, or none]
 - Full competitor map: v2.

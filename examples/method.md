@@ -1,5 +1,7 @@
 # Evaluating the skill
 
+> **Note:** This is the v1.1 rubric. In v1.2, stage 3 is messaging and stage 4 is content strategy (see the [flow map](../references/flow-map.md)), and monetization uses money rungs with an energy check. Where the rubric says "topic or lens", read "subject or lens". Score the Assets dimension against stage 3 messaging and its priority asset.
+
 ## Established-brand rubric
 
 Use a creator case file as a reference answer. Give the runner the skill and dated public sources. Hold back the case analysis until the runner finishes. Score the output using the observable work and the case’s source links. Record valid alternative readings and update the case only when the evidence warrants it.

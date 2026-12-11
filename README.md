@@ -1,4 +1,4 @@
-![Four steps from left to right. Intake collects your stories. Discovery finds your brand core. Positioning defines the narratives. Assets builds your brand strategy.](assets/brand-building-journey.png)
+![Four stages from left to right. Discovery finds your brand core. Positioning decides how you are repeated. Messaging says it the same way everywhere. Content strategy sorts your ideas and tests what pays.](assets/brand-building-journey.png)
 
 <sub>Illustrations by Pablo Stanley · <a href="https://www.opendoodles.com/about">Open Doodles</a> (CC0)</sub>
 
@@ -8,12 +8,14 @@ Bring a few projects you’ve worked on and decisions you’ve made. This Agent 
 
 ## How it works
 
-Before the first question, the agent reads what you share and what it can find publicly, records each fact in an evidence ledger, and flags where your profiles disagree. Then it runs four stages, each closed by a gate where you confirm or change what was decided.
+The agent first asks three things: what to call you, which language to use, and what is in scope. Then it reads what you share and what it can find publicly, records each fact in an evidence ledger, and flags where your profiles disagree. Then it runs four stages, each closed by a gate where you confirm or change what was decided.
 
-1. **Discovery.** Look for strengths, interests, and habits that recur across your work. Put them together into a brand core, then use it to choose who you want to reach and whether you lead with a subject or a lens.
-2. **Positioning.** Decide how you want people to describe your work when they recommend it. Pin down the promise you can support, what you’re willing to turn down to keep it, and the one concept you want to own.
+1. **Discovery.** Look for strengths, interests, and habits that recur across your work. Put them together into a brand core, then use it to choose who you want to reach, whether you lead with a subject or a lens, and how you differ from nearby creators.
+2. **Positioning.** Decide how you want people to describe your work when they recommend it. Pin down the promise you can support, what you’re willing to turn down to keep it, the one concept you want to own, and which name leads.
 3. **Messaging.** Set the communication strategy: what readers meet first, the story they could retell, your voice and point of view, and what each platform is for. Write a few core slogans, build every bio from them, and draft one priority asset for your main channel that shows how your brand impression shapes the copy.
-4. **Content strategy.** Starts right after the messaging gate. Dump every content idea you have, however rough, and the agent sorts it into a backlog tied to your angles and your readers’ worries, with a reader and paying audience and a first series. Then pick the ways you want to earn and turn them into money rungs, each with a cheap test, a pass bar, a timebox, and an energy check.
+4. **Content strategy.** Starts right after the messaging gate. Dump every content idea you have, however rough, and the agent sorts it into a backlog tied to your angles and your readers’ worries, with a reader and paying audience. Then pick the ways you want to earn and turn them into money rungs, each with a cheap test, a pass bar, a timebox, and an energy check. Last, plan a first series and the first pieces.
+
+To close, the agent sums up the whole brief one line per section, runs a final quality check, and writes the one-pager. Every step has a deliverable you can check and a section of the brief it fills. [Flow map](references/flow-map.md)
 
 In the guided interview, the agent recommends an answer, asks one decision question at a time, and pauses for confirmation at the end of each stage. Say **“just draft it”** for a first pass that marks inferences and leaves open questions for later. Each stage also works alone, for example a quick bio audit or sorting a new batch of ideas. [Getting started](references/getting-started.md)
 
@@ -85,16 +87,17 @@ The project’s original material is under MIT. The notices list the sources and
 personal-branding/
 ├── README.md            This guide
 ├── SKILL.md             Skill entry point, modes, and workflow
-├── assets/              README illustration
+├── assets/              README illustration of the four stages
 ├── references/
-│   ├── getting-started.md       First questions and how to start a run
-│   ├── intake.md                Before stage 1: evidence ledger and bio drift
-│   ├── interview.md             Question format and design tree
-│   ├── stage-1-discovery.md     Stage 1: brand core, reader, difference
+│   ├── flow-map.md              Every step: deliverable, acceptance check, one-pager section
+│   ├── getting-started.md       Opening: name, language, scope
+│   ├── intake.md                Step 0: sources, evidence ledger, bio drift
+│   ├── stage-1-discovery.md     Stage 1: brand core, reader, subject or lens, difference
 │   ├── stage-2-positioning.md   Stage 2: filed-as vs. needed, refuse list, owned concept
-│   ├── stage-3-assets.md        Stage 3: communication strategy, core slogans, bios, priority asset
+│   ├── stage-3-messaging.md     Stage 3: communication strategy, core slogans, bios, priority asset
 │   ├── content-strategy.md      Stage 4: idea backlog, angles, ICP, money rungs with energy check
-│   └── quality.md               Final quality checks
+│   ├── quality.md               Closing: final quality checks
+│   └── interview.md             Question format and design tree for every stage
 ├── locales/             English and Traditional Chinese one-pager templates and phrasing
 ├── examples/            Five creator cases and the evaluation rubric
 ├── .github/             Issue template
