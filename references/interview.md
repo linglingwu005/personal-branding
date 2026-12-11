@@ -77,7 +77,7 @@ Do not start the next stage until the user confirms. Once Gate 3 is confirmed, s
 
 ## Stopping rule
 
-Stop asking when the frontier is empty: every node is `evidence`, `decided`, or explicitly `deferred` by the user. Then send the shared-understanding check: the whole doc in summary (one line per section) and "Is this you? Anything that feels off?" Run the final checklist in `references/quality.md`, and write the final doc only after a yes.
+Stop asking when the frontier is empty: every node is `evidence`, `decided`, or explicitly `deferred` by the user. In Full mode, then send the shared-understanding check: the whole doc in summary (one line per section) and "Is this you? Anything that feels off?" Run the final checklist in `references/quality.md`, and write the final doc only after a yes. Read-only mode skips this check (see below).
 
 ## Read-only mode
 
