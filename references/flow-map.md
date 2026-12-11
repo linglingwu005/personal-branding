@@ -8,8 +8,8 @@ Every step in order, what it hands over, how to accept it, where it lands, and w
 | **0.1** Sources ([intake](intake.md)) | Source list: every URL, handle, file, and work, fetched or marked missing | one request only; each source dated | Progress | 0.2 |
 | **0.2** Evidence ledger | Ledger rows E1... with source, date, cost, type | every row has a source; proof rows name a cost | Progress | every later step; C.2 |
 | **0.3** Bio drift and patterns | Drift table per platform; repeated words, costly thread, energy signal, decisions already made | each contradiction cites two rows | Progress | 2.2, 2.5 (repeated words), 3.5, 4.3 (content-line candidates) |
-| **0.4** Hand-off | Summary: strongest observations, filed-as today, weakest fields; then one question (confirm decisions already made, or the 1.1 question) | weakest fields ranked; Full: ends with one question; Read-only: continues to Stage 1 | Progress | 1.1 |
-| **Step 0 output** | 0.1 to 0.4 deliverables | no confirmation gate | Progress | Stage 1 |
+| **0.4** Hand-off | Summary: strongest observations, filed-as today, weakest fields, open questions | weakest fields ranked; Intake-only stops; guided mode asks only if Discovery is in scope and a decision remains open | Progress | 1.1 if in scope |
+| **Step 0 output** | 0.1 to 0.4 deliverables | no confirmation gate | Progress | Stage 1 if in scope, otherwise the user |
 | **1.1** Moments and traits ([stage 1](stage-1-discovery.md)) | 2 to 4 traits or tensions, each from two contexts | each trait cites moments (E#); alternative reading noted | Progress, §5 (with the brand core) | 1.2 |
 | **1.2** Brand core | One-sentence brand core | uses the 1.1 traits; user corrected or confirmed it | §5 | 1.3, 2.1, 3.1 |
 | **1.3** Reader and axis | Reader, situation, axis type (subject or lens), one example work | axis backed by evidence; reader named concretely | §5 | 1.4, 4.5 |

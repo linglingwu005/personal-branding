@@ -55,7 +55,7 @@ Use [getting started](references/getting-started.md).
 - [ ] Mode (Guided or Read-only) recorded, and the progress file created.
 
 ### Step 0. Intake
-Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 output (0.1 to 0.4 deliverables) hands straight to Stage 1.
+Use [intake](references/intake.md). Intake has no confirmation gate. Hand off to Stage 1 only if Discovery is in scope.
 
 **0.1 Sources.** One request for whatever is missing (CV or LinkedIn, site, every handle, 3 to 10 proud or best works, earlier notes), then fetch it all.
 **Deliverable:** source list. **Lands in:** progress file. **Acceptance:**
@@ -72,10 +72,10 @@ Use [intake](references/intake.md). Intake has no confirmation gate; its Step 0 
 - [ ] Each contradiction cites two ledger rows.
 - [ ] Decisions already made are listed for confirmation, not re-asked.
 
-**0.4 Hand-off.** Report what you read, how people file the person today, and the weakest fields, then end with one numbered question: if decisions were already made, one confirm question, and stop; if not, the 1.1 moments question in the same message. On resume, skip any handoff question with an answer already recorded. In Read-only mode, continue to Stage 1 for a full run or stop after the audit when it is the requested output.
-**Deliverable:** hand-off summary and one numbered question. **Lands in:** progress file. **Acceptance:**
+**0.4 Hand-off.** Report what you read, how people file the person today, and the weakest fields. For an Intake-only audit, return the ledger, drift table where applicable, and open questions, then stop in either mode. If Discovery is in scope, ask the next unresolved decision in guided mode or continue without questions in Read-only mode. On resume, skip answered questions.
+**Deliverable:** hand-off summary and open questions. Ask one numbered question only if Discovery is in scope and guided mode needs an answer. **Lands in:** progress file. **Acceptance:**
 - [ ] Weakest fields are ranked.
-- [ ] Full: the message ends with one question (confirm, or 1.1), never with nothing to answer. Read-only: continue only within the requested scope.
+- [ ] Intake-only: stop after the audit. Discovery in scope: continue according to the mode, without repeating answered questions.
 
 ### Stage 1. Discovery
 Use [stage 1 discovery](references/stage-1-discovery.md).

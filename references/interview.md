@@ -11,7 +11,7 @@ Opening
   G.1 Name, language, account or brand in scope (ask only where needed)
 Step 0  Intake
   0.1 Sources (one request for whatever is missing)
-  0.4 Hand-off (summary, then one question: confirm decisions already made, or the 1.1 question)
+  0.4 Hand-off (summary; stop after an Intake-only audit; ask the next unresolved question when Discovery is in scope and guided)
 Stage 1  Discovery
   1.1 Moments and traits
   1.2 Brand core

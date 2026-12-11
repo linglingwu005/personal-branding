@@ -7,7 +7,7 @@ Shared house rules live in [SKILL.md](../SKILL.md).
 ## Modes
 
 - **Read-only:** no questions, no gates. Work from available evidence. Label each inference `inferred from E#` and mark unsupported decisions as open. When only an audit was requested, stop after intake with the questions you would ask next and the weakest fields; the user may limit it to the fields they want audited. As part of a Read-only full run, continue after 0.4 (see 0.4).
-- **Full (as Step 0):** same reading, with one request for missing materials. The 0.4 hand-off message ends with exactly one numbered question (see 0.4).
+- **Full (as Step 0):** same reading, with one request for missing materials. At 0.4, ask a follow-up only when Discovery is in scope (see 0.4).
 
 ## 0.1 Sources
 
@@ -69,16 +69,17 @@ On resume, reuse the recorded summary and skip any handoff question that already
 
 Summarise in a few lines: sources used, the strongest patterns, inconsistencies found, the weakest fields, and the missing detail most likely to change your reading. Treat early interpretations as tentative.
 
-- In guided mode, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]." Then end the message with exactly one numbered question, so the turn never ends with nothing to answer:
+- For an Intake-only audit in either mode, deliver the summary, evidence ledger, drift table where applicable, and open questions. Stop at 0.4.
+- When Discovery is in scope and the run is guided, say what the sources suggest, e.g. "I read: [list]. People currently file you as '[filed-as]'. The weakest parts are [1], [2], [3]." Then end the message with exactly one numbered question, so the turn never ends with nothing to answer:
   - If decisions were already made (prices, refusals, a show name), ask one confirm question that lists them, with "keep them as decided" as the recommendation, and stop.
   - If there are none, do not stop: ask the [1.1](stage-1-discovery.md) moments question in the same message.
 - In Read-only mode, return the ledger, the drift table, and the open questions. As a standalone audit, stop here. In a Read-only full run, continue through Stage 1 to C.3 without asking; draft positioning only after the 1.2 brand core exists.
 
-**Deliverable:** hand-off summary (strongest observations, filed-as today, weakest fields ranked) and one numbered question: a confirm question for decisions already made, or the 1.1 moments question.
+**Deliverable:** hand-off summary (strongest observations, filed-as today, weakest fields ranked) and open questions. When Discovery is in scope and a guided decision is missing, ask the applicable confirmation or 1.1 moments question.
 **Lands in:** `personal-branding/<name>-progress.md` (open frontier).
 **Acceptance:**
 - [ ] The weakest fields are ranked.
-- [ ] Full: the message ends with one numbered question (a confirm question if decisions exist, otherwise the 1.1 question). Read-only: open questions are listed.
+- [ ] Intake-only audits stop at 0.4. Guided runs proceed with a question only if Discovery is in scope and a decision is still open. Read-only runs list open questions without asking them.
 - [ ] Decisions already made are confirmed, not re-asked.
 
 ## Step 0 output
