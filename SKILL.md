@@ -88,7 +88,7 @@ Gate 4: backlog summary (counts per angle, top priorities), flags and gaps, angl
 
 ## Closing
 
-When the interview frontier is empty (every node evidenced, decided, or deferred), send the shared-understanding check: the whole doc, one line per section, then "Is this you? Anything that feels off?" Then run the final quality check in [quality](references/quality.md) silently and fix any failure or mark it open. Write the final one-pager only after a yes, from `locales/<lang>/one-pager.md` with `locales/<lang>/phrasing.md`, or the compact templates below. Save it where the user wants (default `personal-branding/<name>-positioning.md`).
+In Full mode, when the interview frontier is empty (every node evidenced, decided, or deferred), send the shared-understanding check: the whole doc, one line per section, then "Is this you? Anything that feels off?" Then run the final quality check in [quality](references/quality.md) silently and fix any failure or mark it open. Write the final one-pager only after a yes. In Read-only mode, skip the check, run the quality check, and deliver the draft with inferred fields and open questions marked. Write from `locales/<lang>/one-pager.md` with `locales/<lang>/phrasing.md`, or the compact templates below. Save it where the user wants (default `personal-branding/<name>-positioning.md`).
 
 ## Compact one-pager templates
 

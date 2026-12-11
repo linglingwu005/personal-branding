@@ -24,7 +24,7 @@ Run after the shared-understanding check and before writing the one-pager. Fix a
 - Was everything findable found before asking?
 - Did every interview round ask exactly one question with a recommended answer?
 - In Full mode, did each stage get a confirmed gate? In Read-only mode, were open decisions marked?
-- Was the shared-understanding check answered yes?
+- In Full mode, was the shared-understanding check answered yes?
 - Is the axis type (subject or lens) stated with its evidence?
 - Are filed-as and needed sentences both written, and is the gap named?
 - Does the refuse list hurt, did the user choose it, and was the incentive-conflict scan run? Is an inferred refusal clearly marked?
