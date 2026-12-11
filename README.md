@@ -12,8 +12,8 @@ Before the first question, the agent reads what you share and what it can find p
 
 1. **Discovery.** Look for strengths, interests, and habits that recur across your work. Put them together into a brand core, then use it to choose who you want to reach and whether you lead with a subject or a lens.
 2. **Positioning.** Decide how you want people to describe your work when they recommend it. Pin down the promise you can support, what you’re willing to turn down to keep it, and the one concept you want to own.
-3. **Messaging.** Set the communication strategy: what readers meet first, the story they could retell, your voice and point of view, and what each platform is for. Write a few core slogans and build every bio from them.
-4. **Content strategy.** Starts right after the messaging gate. Dump every content idea you have, however rough, and the agent sorts it into a backlog tied to your angles and your readers’ worries, with a reader and paying audience, a path to a first paid test, and a first series.
+3. **Messaging.** Set the communication strategy: what readers meet first, the story they could retell, your voice and point of view, and what each platform is for. Write a few core slogans, build every bio from them, and draft one priority asset for your main channel that shows how your brand impression shapes the copy.
+4. **Content strategy.** Starts right after the messaging gate. Dump every content idea you have, however rough, and the agent sorts it into a backlog tied to your angles and your readers’ worries, with a reader and paying audience and a first series. Then pick the ways you want to earn and turn them into money rungs, each with a cheap test, a pass bar, a timebox, and an energy check.
 
 In the guided interview, the agent recommends an answer, asks one decision question at a time, and pauses for confirmation at the end of each stage. Say **“just draft it”** for a first pass that marks inferences and leaves open questions for later. Each stage also works alone, for example a quick bio audit or sorting a new batch of ideas. [Getting started](references/getting-started.md)
 
@@ -92,8 +92,8 @@ personal-branding/
 │   ├── interview.md             Question format and design tree
 │   ├── stage-1-discovery.md     Stage 1: brand core, reader, difference
 │   ├── stage-2-positioning.md   Stage 2: filed-as vs. needed, refuse list, owned concept
-│   ├── stage-3-assets.md        Stage 3: communication strategy, core slogans, bios
-│   ├── content-strategy.md      Stage 4: idea backlog, angles, ICP, first series
+│   ├── stage-3-assets.md        Stage 3: communication strategy, core slogans, bios, priority asset
+│   ├── content-strategy.md      Stage 4: idea backlog, angles, ICP, money rungs with energy check
 │   └── quality.md               Final quality checks
 ├── locales/             English and Traditional Chinese one-pager templates and phrasing
 ├── examples/            Five creator cases and the evaluation rubric

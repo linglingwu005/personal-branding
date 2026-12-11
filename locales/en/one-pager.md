@@ -133,17 +133,20 @@ Status: idea, shortlisted, drafting, published, parked, dropped.
 ## 11. Monetization and desirability
 **Path to payment:** resonance [hooks that voice the panic], trust [evidence-based long-form], desire [what makes readers want this way of seeing], pay [the packaged offer]. Desire levers: [signature ritual / ongoing story / takeaway tools].
 
+**Types chosen:** [from ads, email (newsletter or sequences), sponsorships, online courses, digital products, coaching, consulting, or services; one line each on why it fits]
+
 **Hypotheses:** [one line per content line]
 
-| Rung kept | Offer | Cheapest test | Pass bar | Timebox | Energy |
+| Rung | Offer | Cheapest test | Pass bar | Timebox | Energy check |
 |---|---|---|---|---|---|
-| [rung] | [offer] | [test] | [bar] | [date] | [yes / no] |
+| [rung] | [offer] | [test] | [bar] | [date] | [would you still want to do this every week?] |
 
 Likes are not demand.
 
+<!-- field: priority_asset -->
 ## Priority asset
 
-[Ready-to-use copy for one channel. Name the reader’s question, the editing choices behind the copy, and the next action.]
+From stage 3, Part E. [Ready-to-use copy for one channel. Name the reader’s question, how the brand impression shaped the editing choices, and the next action.]
 
 <!-- field: evolution -->
 ## 12. Positioning over time

@@ -31,6 +31,11 @@ If they have none yet: "No problem. Here are [5 to 8] starter ideas from your re
 ## Backlog update (later dumps)
 "I added [n] new ideas (I[x] to I[y], dump [n]). Merged: [list]. New or reshaped angles: [list]. New flags and gaps: [list]. Nothing was deleted; dropped ideas stay marked dropped."
 
+## Monetization round
+"Six ways creators earn: (a) ads, (b) email (newsletter or sequences), (c) sponsorships, (d) online courses, (e) digital products, (f) coaching, consulting, or services. I recommend [types] because [E# or reader evidence]. Which fit you, and which would you rule out?"
+
+Energy check, per rung kept: "If this worked, would you still want to do it every week a year from now?"
+
 ## Execution topic noted
 "Noted in the execution backlog: [topic]. We'll stay on positioning and messaging for now; say so if you want to switch to execution."
 
