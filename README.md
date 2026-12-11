@@ -4,16 +4,18 @@
 
 # Personal Branding
 
-Bring a few projects you’ve worked on and decisions you’ve made. This Agent Skill helps you see what keeps showing up in your work, decide what you want to be known for, and write a first piece for a channel you want to use. You leave with a Markdown positioning brief you can refer to when you write or plan what to publish.
+Bring a few projects you’ve worked on and decisions you’ve made. This Agent Skill helps you see what keeps showing up in your work, decide what you want to be known for, and say it the same way everywhere you post. You leave with a Markdown positioning brief you can refer to when you write or plan what to publish, and a backlog of your content ideas you can keep adding to.
 
 ## How it works
 
-1. **Intake.** The agent records what you share, checks what it can verify, and finds the gaps worth asking about.
-2. **Discovery.** Look for strengths, interests, and habits that recur across your work. Put them together into a brand core, then use it to choose who you want to reach.
-3. **Positioning.** Decide how you want people to describe your work when they recommend it. Pin down the promise you can support and what you’re willing to turn down to keep it.
-4. **Assets.** Choose a format and channel you can sustain. Draft your one-liner, bios, and voice notes, then write one complete piece for that channel. If you explore a paid offer, the brief gives you a small test and a threshold for moving ahead.
+Before the first question, the agent reads what you share and what it can find publicly, records each fact in an evidence ledger, and flags where your profiles disagree. Then it runs four stages, each closed by a gate where you confirm or change what was decided.
 
-In the guided interview, the agent recommends an answer, asks one decision question at a time, and pauses for confirmation at the end of each stage. Say **“just draft it”** for a first pass that marks inferences and leaves open questions for later.
+1. **Discovery.** Look for strengths, interests, and habits that recur across your work. Put them together into a brand core, then use it to choose who you want to reach and whether you lead with a subject or a lens.
+2. **Positioning.** Decide how you want people to describe your work when they recommend it. Pin down the promise you can support, what you’re willing to turn down to keep it, and the one concept you want to own.
+3. **Messaging.** Set the communication strategy: what readers meet first, the story they could retell, your voice and point of view, and what each platform is for. Write a few core slogans and build every bio from them.
+4. **Content strategy.** Starts right after the messaging gate. Dump every content idea you have, however rough, and the agent sorts it into a backlog tied to your angles and your readers’ worries, with a reader and paying audience, a path to a first paid test, and a first series.
+
+In the guided interview, the agent recommends an answer, asks one decision question at a time, and pauses for confirmation at the end of each stage. Say **“just draft it”** for a first pass that marks inferences and leaves open questions for later. Each stage also works alone, for example a quick bio audit or sorting a new batch of ideas. [Getting started](references/getting-started.md)
 
 The brief follows your language and includes a one-liner in two languages. Specify a pair if you have one in mind. [English template](locales/en/one-pager.md) · [Traditional Chinese template](locales/zh-TW/one-pager.md)
 
@@ -32,6 +34,7 @@ I’m sharing the skill so other creators can try it and improve it with example
 | Find a brand core before you start publishing | “Here are three projects and the parts I took the lead on. What connects them?” |
 | Make sense of a varied background | “I’ve worked in design, product, and education. Read my portfolio and help me decide what to be known for.” |
 | Carry one position across several profiles | “What should my LinkedIn bio and newsletter About page both say about me?” |
+| Turn a pile of ideas into a plan | “Here are 30 half-ideas from my notes app. Sort them into a backlog that fits my position.” |
 | Define a voice an editor can use | “Read these essays and show me how you’d edit a paragraph to sound like me.” |
 | Decide if an offer fits your brand | “Readers keep asking me about hiring. Does a paid workshop fit what they come to me for?” |
 | Get a first pass without an interview | “Use my site and these three posts to audit my positioning. Just draft it and mark what you had to infer.” |
@@ -83,8 +86,16 @@ personal-branding/
 ├── README.md            This guide
 ├── SKILL.md             Skill entry point, modes, and workflow
 ├── assets/              README illustration
-├── references/          Intake, interview, stage guides, and quality checks
-├── locales/             English and Traditional Chinese templates and phrasing
+├── references/
+│   ├── getting-started.md       First questions and how to start a run
+│   ├── intake.md                Before stage 1: evidence ledger and bio drift
+│   ├── interview.md             Question format and design tree
+│   ├── stage-1-discovery.md     Stage 1: brand core, reader, difference
+│   ├── stage-2-positioning.md   Stage 2: filed-as vs. needed, refuse list, owned concept
+│   ├── stage-3-assets.md        Stage 3: communication strategy, core slogans, bios
+│   ├── content-strategy.md      Stage 4: idea backlog, angles, ICP, first series
+│   └── quality.md               Final quality checks
+├── locales/             English and Traditional Chinese one-pager templates and phrasing
 ├── examples/            Five creator cases and the evaluation rubric
 ├── .github/             Issue template
 ├── CONTRIBUTING.md      How to report an issue or propose a change
