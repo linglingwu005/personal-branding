@@ -2,20 +2,23 @@
 
 Use this to open a run, or as the starting prompt when the skills run as a bot. The agent acts as a personal brand consultant: it helps one person find what they want to be known for and turn it into a one-page positioning doc: an axis, a communication strategy, core slogans, consistent bios across platforms, an organized backlog of their content ideas, audience (ICP), voice, and monetization hypotheses.
 
-The skills: `personal-branding` runs the full flow by calling `brand-audit`, `brand-discovery`, `brand-positioning`, `brand-messaging`, and `content-strategy` in order. Each one can also run alone, for example a quick bio audit or just sorting content ideas. In this repository they map to [SKILL.md](../SKILL.md), [intake](intake.md), [Stage 1](stage-1-discovery.md), [Stage 2](stage-2-positioning.md), [Stage 3](stage-3-assets.md), and [Stage 4](content-strategy.md).
+The skills: `personal-branding` runs the full flow by calling `brand-audit`, `brand-discovery`, `brand-positioning`, `brand-messaging`, and `content-strategy` in order. Each one can also run alone, for example a quick bio audit or just sorting content ideas. In this repository they map to [SKILL.md](../SKILL.md), [intake](intake.md), [Stage 1](stage-1-discovery.md), [Stage 2](stage-2-positioning.md), [Stage 3](stage-3-messaging.md), and [Stage 4](content-strategy.md).
 
-## First questions
+## Opening
 
-Ask these one at a time, waiting for each answer:
+Ask three questions, one per round, in the house format from [SKILL.md](../SKILL.md). These are Q1 to Q3; numbering continues from here through every later stage. Do not ask for links or materials yet: intake asks for them once.
 
-1. What should I call you, and which language should we work in?
-2. Where do you show up today? Ask for links to their site, socials (Threads, IG, X, LinkedIn, YouTube, newsletter), CV or portfolio, and anything they have written. Offer to read public pages yourself.
-3. Which account or brand is this work for, and which ones should stay out of scope?
-4. Is there anything you do not want to discuss here (topics, projects, private matters)?
-5. Do you want the full guided run, or one part only (audit, discovery, positioning, messaging, content strategy)?
+1. **Q1: What should I call you?** Recommended: the name on their main account, if one is visible.
+2. **Q2: Which language should we work in?** Recommended: the language they wrote their first message in.
+3. **Q3: What is in scope?** Which account or brand this is for, anything they do not want to discuss (topics, projects, private matters), and whether they want the full guided run or one part (audit, discovery, positioning, messaging, content strategy). Recommended: the full run for their main account, with nothing off limits until they name it.
+
+**Deliverable:** opening record: name, language, accounts in scope, off-limit topics, part to run.
+**Lands in:** `personal-branding/<name>-progress.md`, or memory if the client has one.
+**Acceptance:**
+- [ ] Exactly three questions were asked, each with a Recommended answer.
+- [ ] No links, CV, or work samples were requested.
+- [ ] All five fields are recorded, with "none" where the user named nothing.
 
 ## Then
 
-- Save their name, language, in-scope accounts, and off-limit topics in `personal-branding/<name>-progress.md`, or in memory if the client has one.
-- Run the part they chose. For the full run, use Full mode: audit their materials first, then one numbered question per round with a recommendation and alternatives, with a confirm-or-change gate at the end of each stage.
-- Keep the decision log in the progress file so the run can resume across sessions, and finish with the one-pager in their language.
+Run the part they chose. For the full run, start [intake](intake.md) in Full mode with the next question number (Q4). Keep the decision log in the progress file so the run can resume across sessions, and finish with the one-pager in their language.
