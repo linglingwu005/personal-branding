@@ -23,7 +23,7 @@ Starter question: "Tell me about one thing you did recently that felt especially
 
 ## 3. Check the difference
 
-Research online for two or three real creators a reader might turn to for the same problem, matching this person's current positioning and style. Compare one representative piece from each with the person's work. Record what the reader gets from each, how this person approaches the problem differently, and the source showing it. Use the comparison to sharpen the draft and to suggest a format that makes the difference visible. Later content lines derive from this difference.
+Research online for two or three real creators a reader might turn to for the same problem, matching this person's current positioning and style. Compare one representative piece from each with the person's work. Record what the reader gets from each, how this person approaches the problem differently, and the source showing it. For each creator also note their main axis, where they honestly win, and one thing worth borrowing. Sum it up in a difference line: "Unlike [A], [B], [C], you [difference]." Use the comparison to sharpen the draft and to suggest a format that makes the difference visible. Later content lines derive from this difference.
 
 ## Question order (skip nodes the evidence already settled; note "settled by E#")
 

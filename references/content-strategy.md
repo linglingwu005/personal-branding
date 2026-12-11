@@ -77,6 +77,8 @@ Resonance (hooks voice the panic), then trust (evidence-based long-form), then d
 
 ### Money rungs
 
+**Hypotheses:** one line per content line on whether and how it could earn. They stay hypotheses until a rung's test passes.
+
 The person picks types from the table; each kept type becomes a rung with one row.
 
 | Rung | Offer | Cheapest test | Pass bar | Timebox | Energy check |

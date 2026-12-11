@@ -47,6 +47,8 @@ Build every bio from the same blocks in the same order; vary only language and l
 
 Same promise everywhere; wording may differ, identities may not; every CTA points to one owned channel or offer unless the user decided otherwise. Mark undecided or unchanged bios as such.
 
+Also write one short bio (50 to 70 words) from the same blocks, for about pages, speaker intros, and guest posts.
+
 ## Part D. Positioning over time
 
 Past shifts: dated positions in the ledger (old bios, offers), one line each on why. Revisit trigger: a date (default 90 days) or event (new job, launch, an offer test result) that reopens [Stage 2](stage-2-positioning.md).
