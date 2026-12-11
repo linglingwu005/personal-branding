@@ -51,8 +51,14 @@ Same promise everywhere; wording may differ, identities may not; every CTA point
 
 Past shifts: dated positions in the ledger (old bios, offers), one line each on why. Revisit trigger: a date (default 90 days) or event (new job, launch, an offer test result) that reopens [Stage 2](stage-2-positioning.md).
 
+## Part E. Priority asset
+
+Pick the one channel that matters most now (usually the home base from A4). Draft one complete asset for it: the bio plus a pinned post, an about page, or a newsletter welcome. Use the core slogans and the hierarchy order, and end on the A1 call to action.
+
+Then show how the brand impression shapes the copy: for each adjective from Gate 2, point to the line it changed and how (the opening, sentence length, level of challenge, kind of evidence). Add one before/after of the same line. Label proposed copy separately from observed copy.
+
 ## Gate 3 and the final one-pager
 
-Gate 3: message hierarchy, key narrative, voice and POV, platform roles, core slogans, bio table and consistency verdict, time notes. On confirmation, hand off straight to [Stage 4: content strategy](content-strategy.md) without asking whether to continue; it opens by inviting the user to dump their content ideas, then supplies the content and money sections. After its gate, send the shared-understanding check: "Here is the whole picture, one line per section: [...]. Is this you? Anything that feels off before I write the final page?" Write only after a yes, and after the final quality check in [the skill instructions](../SKILL.md).
+Gate 3: message hierarchy, key narrative, voice and POV, platform roles, core slogans, bio table and consistency verdict, time notes, priority asset. On confirmation, hand off straight to [Stage 4: content strategy](content-strategy.md) without asking whether to continue; it opens by inviting the user to dump their content ideas, then supplies the content and money sections. After its gate, send the shared-understanding check: "Here is the whole picture, one line per section: [...]. Is this you? Anything that feels off before I write the final page?" Write only after a yes, and after the final quality check in [the skill instructions](../SKILL.md).
 
 Templates: use the compact en and zh-TW one-pager templates in [the skill instructions](../SKILL.md), or the full `locales/<lang>/one-pager.md` (en, zh-TW; otherwise en, translated) with `locales/<lang>/phrasing.md`. Fields in order: 1 filed-as vs. needed; 2 one-liner, core slogans, communication strategy; 3 bios; 4 persona; 5 target audience; 6 refuse list; 7 owned concept; 8 reference creators; 9 content lines and idea backlog; 10 brand container; 11 monetization; priority asset; 12 positioning over time; open questions. Mark inferred fields *inferred*.

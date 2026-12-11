@@ -60,9 +60,29 @@ Status: idea, shortlisted, drafting, published, parked, dropped. Priority: can o
 - **Reach audience:** the group with the sharpest worry who share most but have little spending power now. They spread the work; they are not an ICP.
 - The paying ICP stays a hypothesis until someone pays or asks. The user may first learn which content line can earn rather than monetize now.
 
-## 6. Path to payment
+## 6. Path to payment and money rungs
 
-Resonance (hooks voice the panic), then trust (evidence-based long-form), then desire (readers want this way of seeing), then pay (something packaged). Desire is the weak link; levers: a signature ritual, an ongoing story, takeaway tools. Per money rung kept: offer, cheapest test, pass bar and timebox. Likes are not demand.
+Resonance (hooks voice the panic), then trust (evidence-based long-form), then desire (readers want this way of seeing), then pay (something packaged). Desire is the weak link; levers: a signature ritual, an ongoing story, takeaway tools. Likes are not demand.
+
+### Monetization types
+
+| Type | What it is | Fits (audience stage or size) | Effort and energy |
+|---|---|---|---|
+| Ads | Paid placements sold against views | Large, steady traffic | Low per piece; readers may trust picks less |
+| Email (newsletter or sequences) | Paid tier or sales emails to your own list | Small but engaged list | Steady writing rhythm; you own the channel |
+| Sponsorships | A brand pays to reach your readers | Clear niche, a few thousand engaged | Sales and fit checks; disclose every one |
+| Online courses | A structured path to one result | Proven demand on one topic | Heavy to build, then launch cycles |
+| Digital products | Templates, guides, tools sold as files | Repeated "how do you do X" asks | Build once; light upkeep |
+| Coaching, consulting, or services | Your time, applied to their problem | Works early, even with few followers | Fast cash; capped by hours |
+
+### Money rungs
+
+The person picks types from the table; each kept type becomes a rung with one row.
+
+| Rung | Offer | Cheapest test | Pass bar | Timebox | Energy check |
+|---|---|---|---|---|---|
+
+**Energy check:** would you still want to do this weekly in 6 months? Drop or redesign rungs that drain you. Set the pass bar before running the test, and prefer signals that cost the buyer something (pre-orders, deposits, booked calls).
 
 ## 7. First series and first pieces
 
@@ -73,7 +93,7 @@ For a long arc worth telling, plan a series from the backlog and ledger, same be
 - backlog summary (counts per angle, top priorities), flags and gaps
 - angle and panic table
 - ICP table with reach audience
-- path to payment
+- path to payment, and money rungs with test, pass bar, timebox, and energy check
 - first series and pieces
 
 Then return to [the skill instructions](../SKILL.md) for the closing check.
