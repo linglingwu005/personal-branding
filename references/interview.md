@@ -1,6 +1,6 @@
 # Interview protocol (grilling)
 
-The interview resolves decisions, not facts. It walks a design tree: upstream decisions (who is this for, what is the axis) constrain downstream ones (bios, pillars, prices), so resolve upstream first.
+The interview resolves decisions, not facts. It walks a design tree: upstream decisions (who is this for, what is the axis) constrain downstream ones (slogans, bios, angles, prices), so resolve upstream first. The round format and the house rules are in `SKILL.md`; this file covers how to walk the tree.
 
 ## The design tree
 
@@ -11,7 +11,7 @@ Stage 1  Discovery
   1.1 Concrete moments (actions and choices)
   1.2 Recurring strengths, interests, values, ways of working, and tensions
   1.3 Brand core (how the strongest traits fit together)
-  1.4 Target reader and topic or lens
+  1.4 Target reader and subject or lens
   1.5 Draft how the brand core helps that reader
   1.6 Reference creators (2 or 3) and the difference
 Stage 2  Positioning
@@ -21,12 +21,21 @@ Stage 2  Positioning
   2.4 Refuse list (sacrifice), incentive-conflict scan
   2.5 Owned concept or repeatable phrase (coin your version if generic)
   2.6 Brand container (personal name vs. show or publication name)
-Stage 3  Assets
-  3.1 Tone of voice (three words, never-sounds-like)
-  3.2 POV beliefs
-  3.3 Content pillars and next-format hypotheses
-  3.4 Monetization hypotheses, ladder, energy check
-  3.5 One-liner and bios (written by you, approved by them)
+Stage 3  Messaging
+  3.1 Message hierarchy (core message, support, give, call to action)
+  3.2 Key narrative
+  3.3 Voice and tone (three words, never-sounds-like, relationship to the reader)
+  3.4 POV beliefs
+  3.5 Platform roles and languages
+  3.6 Core slogans and one-liner (one block per round)
+  3.7 Bios (written by you, approved by them)
+Stage 4  Content strategy
+  4.1 Idea dump
+  4.2 Idea backlog (dedupe, flags, gaps, priorities)
+  4.3 Content angles and shared panics
+  4.4 Two-layer ICP (reader, paying) and reach audience
+  4.5 Path to payment and money rungs (offer, test, pass bar, timebox)
+  4.6 First series and first pieces
 ```
 
 The frontier is the set of open nodes whose parents are resolved. Ask only at the frontier.
@@ -38,7 +47,7 @@ Each round is one message containing exactly:
 1. A one-line recap of what the last answer settled (skip on round 1).
 2. `Q<n>:` one question. Plain words, no stacked sub-questions.
 3. `Recommended:` your answer, specific enough to be wrong, with the evidence row or reason behind it.
-4. Optionally 2 alternatives, each one line.
+4. Optionally `Other options: (a) ... (b) ...`, each one line.
 5. Stop. Wait for the reply.
 
 Number questions continuously across the whole session (Q1, Q2, ...), even across sittings.
@@ -51,6 +60,7 @@ Number questions continuously across the whole session (Q1, Q2, ...), even acros
 - **Proof and sacrifice cannot be assumed.** You may assume audience, substitutes, and timing with a label. You may not invent proof or a refusal: an invented sacrifice costs the user nothing.
 - **When the user picks your recommendation, move on.** Do not re-confirm.
 - **When the user rejects a draft line**, ask what is wrong with it in one question, then offer two new options that differ on that axis. Do not defend the old line.
+- **Execution-layer topics are not nodes.** Log them under the progress file's "Execution backlog" heading per the scope guard and return to the frontier.
 - **Record every decision** in the progress file with its question number.
 
 ## Stage gates
@@ -61,12 +71,12 @@ At the end of each stage, send a gate message instead of a question:
 - anything still `inferred`
 - "Confirm, or tell me what to change."
 
-Do not start the next stage until the user confirms.
+Do not start the next stage until the user confirms. Once Gate 3 is confirmed, start Stage 4 right away without asking whether to continue: its first message invites the idea dump instead of asking a `Q<n>`.
 
 ## Stopping rule
 
-Stop asking when the frontier is empty: every node is `evidence`, `decided`, or explicitly `deferred` by the user. Then send the shared-understanding check: the whole doc in summary (one line per section) and "Is this you? Anything that feels off?" Write the final doc only after a yes.
+Stop asking when the frontier is empty: every node is `evidence`, `decided`, or explicitly `deferred` by the user. Then send the shared-understanding check: the whole doc in summary (one line per section) and "Is this you? Anything that feels off?" Run the final checklist in `references/quality.md`, and write the final doc only after a yes.
 
 ## Read-only mode
 
-No questions. For each node, take the decision the evidence best supports, label it `inferred from E#`, and list the question you would have asked as `Open question`. Read-only output must still name its weakest fields.
+No questions. For each node, take the decision the evidence best supports, label it `inferred from E#`, and list the question you would have asked as `Open question`. In Stage 4, work only from ideas already in the ledger or backlog and label any starter ideas *proposed*. Read-only output must still name its weakest fields.

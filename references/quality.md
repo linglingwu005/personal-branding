@@ -19,18 +19,24 @@ In zh-TW and other languages, apply the same intent: no hype adjectives, no moti
 
 ## Final checklist (run silently)
 
+Run after the shared-understanding check and before writing the one-pager. Fix any failure before delivering, or mark it open.
+
 - Was everything findable found before asking?
 - Did every interview round ask exactly one question with a recommended answer?
 - In Full mode, did each stage get a confirmed gate? In Read-only mode, were open decisions marked?
-- Is the axis type (topic or lens) stated with its evidence?
+- Was the shared-understanding check answered yes?
+- Is the axis type (subject or lens) stated with its evidence?
 - Are filed-as and needed sentences both written, and is the gap named?
-- Does the refuse list hurt, did the user choose it, and was the incentive-conflict scan run?
+- Does the refuse list hurt, did the user choose it, and was the incentive-conflict scan run? Is an inferred refusal clearly marked?
+- Can you trace every proof point, the category, focus areas, and each brand adjective to specific work?
 - Is there one owned concept, tested for explain, compress, or provoke?
 - Is the one-liner present in two languages, each written natively?
-- Can you trace the category, focus areas, and each brand adjective to specific work? Is an inferred refusal clearly marked?
+- Are the core slogans punchy and easy to grasp, each carrying one specific noun from the diagnosis?
 - Does each primary bio convey the shared promise in language that fits the channel?
 - Does the priority asset show how the brand impression affects the actual copy?
-- Do the pillars trace to the reference-creator difference, and does each have a next-format hypothesis?
-- Does each ladder rung have a test, a pass bar, a timebox, and an energy check?
+- Did content strategy start right after Gate 3? Is every dumped idea in the backlog, deduped and tied to an angle?
+- Do the content angles trace to the reference-creator difference, each tied to a reader panic?
+- Does each money rung have an offer, a cheapest test, a pass bar, and a timebox?
 - Are past shifts and a revisit trigger recorded?
+- Are execution-layer topics only in the execution backlog?
 - Would the target reader recognise themselves in the doc, and could a stranger repeat the needed sentence after one read?
